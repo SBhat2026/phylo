@@ -121,9 +121,12 @@ Single shell, one stats store. No Easy/Medium/Hard split.
 | **Daily** | One animal per local calendar date, same for everyone. 15 moves. | ✅ yes |
 | **Archive** | Replay any past daily (puzzle #1 → yesterday), calendar grid. Free. | ⬜ no; shows "archive" badge; own tally |
 | **Practice** | Random animal. Filters: class pack (Mammals, Birds, Reptiles & Amphibians, Fish, Bugs & Spiders, Sea life), continent, fame (Familiar / Known / Obscure / Anything). "Endless": new round immediately. | ⬜ no; separate tally |
+| **Niche** (P1.5, after Daily/Archive/Practice work) | see below | its own streak |
 | **Closer?** (P2) | 5 triplets/day: target + 2 candidates, tap the one more closely related; reveal shared clade name. Auto-generated from the taxonomy. Own share line, own streak. Ships only after P1 acceptance (§8) passes. | its own streak |
 
 Weekday rhythm (Daily): the schedule builder (§5.4) assigns difficulty targets by weekday: Mon–Thu familiar (fame 1, par ≤ 6), Fri–Sat known (fame 2), Sun "weird day" (fame 1–2 but isolated lineages: sponge, tardigrade-class cases, lone orders). Players see a small day label ("Familiar day") so a hard Sunday never feels unfair.
+
+**Niche mode (added by Siddhant, 2026-11-28).** Inspired by Krillion (krillion.io, a current popular game). **⚠️ Krillion's rules are unverified**: our fetch of krillion.io failed (ECONNRESET, twice) and the viral research could not identify it. Do **not** copy or assume Krillion mechanics; build the mechanic below and let Siddhant correct it. Spec: each round gives a **quality filter** drawn from shared animal qualities (e.g. "nocturnal · mammal · Asia", "marine · carnivore · large"). The player names any animal that matches the filter; score = that animal's **nicheness percentile within the filtered set** (100 = the rarest/most obscure matching animal, 0 = the most familiar). 5 rounds per day, one share line, own streak; Practice variant with chosen qualities. `niche` per animal = combination of (a) inverse `fame`, (b) rarity of its trait-combination across the dataset (fewer animals share its class+diet+habitat+size), (c) conservation `status`. Filters are only generated if ≥ 12 animals match (so percentiles mean something). Acceptance: every generated filter has a unique top-niche answer, and nicheness is computed offline into `data/niche.json` (A) from enriched fields, so this mode depends on the data fix landing first.
 
 Hard mode toggle (setting, not a mode): after any guess, further guesses must lie in the narrowest clade already revealed. Off by default. Does not change streaks; share card gets a 🎯.
 
@@ -268,6 +271,7 @@ Rule: **append fields, never drop entries or rename existing fields.** Existing 
 | `status` | `LC|NT|VU|EN|CR|EW|EX|DD` | Wikidata `P141` (CC0) as free proxy; IUCN API only if terms allow | |
 | `image` | `{file, w, h, author, license, source, credit}` | Wikimedia Commons / Wikipedia lead image, **allow-list PD/CC0/CC BY/CC BY-SA** [E5]; Wikidata `P18` | self-hosted 480 px WebP in `/img/`, **answer pool only**; `null` otherwise |
 | `fact` | `{text, src}` | computed (mass percentile within class, status, range, diet) with source codes; falls back to `notes` | arithmetic facts per audio-birdle's discipline [V] |
+| `niche` | 0–100 | derived (see Niche mode); computed after enrichment into `data/niche.json` | |
 | `isolation` | int | derived: number of other animals in the same order | difficulty knob [F8] |
 | `par` | number | derived by the solver (§6.6) | avg guesses for the reference bot; stored for answer-pool animals only |
 | `notes` | existing | **keep**; fill the 154 under-60-char notes from Wikipedia REST summary (CC BY-SA; attribution via `THIRD_PARTY_NOTICES.md`) | |
@@ -493,5 +497,8 @@ Owns: `src/meta/*`, `manifest.webmanifest`, `sw.js`, `tests/meta/*`, `docs/a11y.
 - ⬜ axe-core: 0 serious/critical on Daily, End card, Settings.
 
 ### Housekeeping
-- ⬜ Close stale PR #1 (Cloudflare Workers) as superseded; confirm with Siddhant that the host is Vercel and `CNAME`/domain config remain valid.
-- ⬜ Open question for Siddhant (not blocking): was "Krillion" meant as a specific reference game? The viral research could not identify it.
+- ✅ Hosting: Siddhant confirms the live site playphylo.org runs on Vercel. Leave `CNAME`/domain config alone; PR #1 (Cloudflare Workers) is superseded and may be closed.
+- ⬜ Krillion (krillion.io) rules still unverified; Niche mode is built from the spec above, to be corrected by Siddhant.
+
+### Data-fix protocol (all three implementers, first phase)
+Before feature work, all three audit and fix `animals.json`, partitioned by class so edits don't collide. Each writes **patch files only** (`data/fixes/<a|b|c>_<class>.json`, `{id: {field: value}}`, plus `data/review/<x>.md` for unresolved items); A's merge script `tools/apply_fixes.mjs` applies them to `animals.json` (idempotent). Nobody hand-edits `animals.json` except A's script. Partitions: **A**: Mammalia, Amphibia, Chondrichthyes, and any class not named below. **B**: Aves, Insecta, Arachnida, Chelicerata, Malacostraca. **C**: Reptilia, Actinopterygii, Cephalopoda, Gastropoda, Bivalvia. Fix: ids (A, first, pushed within an hour so B/C can key patches), ranks vs GBIF, wrong/empty `continents`, empty `diet`, short `notes`, aliases, fame, trait fields (§5.2) with sources and licenses recorded.
