@@ -1,0 +1,5980 @@
+{
+ "vipera-berus": {
+  "gbif": 5960862,
+  "diet": "carnivore",
+  "sitelinks": 90,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "common European viper",
+   "common European adder",
+   "common adder",
+   "common viper",
+   "viper",
+   "hure"
+  ]
+ },
+ "tiliqua-adelaidensis": {
+  "family": "Scincidae",
+  "gbif": 2462520,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "activity": "diurnal",
+  "sitelinks": 16,
+  "fame": 3,
+  "status": "EN",
+  "aliases": [
+   "Adelaide pygmy bluetongue skink",
+   "Adelaide Pigmy Blue-tongue Skink",
+   "Adelaide Pygmy Blue-tongue Skink",
+   "Adelaide Pygmy Bluetongue",
+   "Pygmy Blue-tongue",
+   "Pygmy Blue-tongue Lizard"
+  ]
+ },
+ "erythrolamprus-aesculapii": {
+  "family": "Colubridae",
+  "gbif": 2456090,
+  "continents": [
+   "South America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 16,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Aesculapian False Coral",
+   "False Coral Snake",
+   "South American False Coralsnake"
+  ]
+ },
+ "zamenis-longissimus": {
+  "gbif": 2458538,
+  "diet": "carnivore",
+  "sitelinks": 52,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Aesculapean Snake",
+   "Aesculapian Ratsnake"
+  ]
+ },
+ "osteolaemus-tetraspis": {
+  "gbif": 2441385,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 48,
+  "fame": 1,
+  "status": "VU",
+  "aliases": [
+   "West African dwarf crocodile",
+   "broad-snouted crocodile",
+   "bony crocodile",
+   "Broad-nosed Crocodile",
+   "Dwarf Crocodile",
+   "Orange Cave Crocodile"
+  ]
+ },
+ "malacochersus-tornieri": {
+  "gbif": 2441842,
+  "diet": "herbivore",
+  "sitelinks": 36,
+  "fame": 2,
+  "status": "CR",
+  "aliases": [
+   "Crevice Tortoise",
+   "Pancake Tortoise",
+   "Soft-shelled Tortoise",
+   "Softshell Tortoise",
+   "Tornier's Tortoise"
+  ]
+ },
+ "python-sebae": {
+  "gbif": 2465346,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 45,
+  "fame": 1,
+  "status": "NT",
+  "aliases": [
+   "Central African rock python",
+   "African (Rock) Python",
+   "Northern African python",
+   "rock python"
+  ]
+ },
+ "psammobates-tentorius": {
+  "gbif": 9590668,
+  "diet": "herbivore",
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "NT",
+  "aliases": [
+   "South African Starred Tortoise",
+   "Tent Tortoise"
+  ]
+ },
+ "psammodromus-algirus": {
+  "family": "Lacertidae",
+  "gbif": 2469763,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 25,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Algerian Sand Racer",
+   "Lagartija colilarga",
+   "Large Psammodromus"
+  ]
+ },
+ "macrochelys-temminckii": {
+  "gbif": 5220318,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 45,
+  "fame": 1,
+  "status": "EN",
+  "aliases": [
+   "Alligator Snapper",
+   "Apalachicola Alligator Snapping Turtle",
+   "Swamp Chomper",
+   "Western Alligator Snapping Turtle"
+  ]
+ },
+ "xenodon-severus": {
+  "family": "Colubridae",
+  "gbif": 5959587,
+  "diet": "carnivore",
+  "sitelinks": 11,
+  "fame": 3,
+  "status": "LC"
+ },
+ "alligator-mississippiensis": {
+  "gbif": 2441370,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 62,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "common alligator",
+   "gator",
+   "Alligator",
+   "Florida Alligator",
+   "Louisiana Alligator",
+   "Louisiana alligator."
+  ]
+ },
+ "crocodylus-acutus": {
+  "gbif": 2441329,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 51,
+  "fame": 1,
+  "status": "VU",
+  "aliases": [
+   "Central American Alligator"
+  ]
+ },
+ "morelia-amethistina": {
+  "gbif": 9250194,
+  "diet": "carnivore",
+  "sitelinks": 23,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Neuguinea-Amethystpython",
+   "Amethystpython",
+   "Amethystine python",
+   "Amethystine or scrub python",
+   "Scrub Python"
+  ]
+ },
+ "eunectes-murinus": {
+  "gbif": 5225712,
+  "diet": "carnivore",
+  "sitelinks": 68,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "giant anaconda",
+   "emerald anaconda",
+   "common anaconda",
+   "common water boa",
+   "southern green anaconda",
+   "Green Anaconda"
+  ]
+ },
+ "stendoactylus-petrii": {
+  "scientific_name": "Stenodactylus petrii",
+  "genus": "Stenodactylus",
+  "species": "petrii",
+  "gbif": 5221504,
+  "continents": [
+   "Africa",
+   "Asia"
+  ],
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "aliases": [
+   "Anderson's Short-fingered Gecko",
+   "Petrie's Gecko"
+  ]
+ },
+ "acrochordus-arafurae": {
+  "gbif": 2472756,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "elephant trunk snake",
+   "wrinkle file snake",
+   "Arafura Filesnake",
+   "Filesnake"
+  ]
+ },
+ "heosemys-depressa": {
+  "gbif": 2443329,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 27,
+  "fame": 3,
+  "status": "CR"
+ },
+ "micruroides-euryxanthus": {
+  "gbif": 2470302,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 27,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Sonoran Coralsnake",
+   "Western Coral Snake"
+  ]
+ },
+ "acanthosaura-armata": {
+  "family": "Agamidae",
+  "gbif": 9079185,
+  "diet": "herbivore",
+  "activity": "diurnal",
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "LC",
+  "mass_kg": 0.0474,
+  "size": "tiny",
+  "aliases": [
+   "peninsular horned tree lizard",
+   "Agama armata",
+   "Lophyurus armatus",
+   "Gonyocephalus (Acanthosaurus) armatus",
+   "Goniocephalus armatus armatus",
+   "Goniocephalus armatus"
+  ]
+ },
+ "eirenes-modestus": {
+  "scientific_name": "Eirenis modestus",
+  "genus": "Eirenis",
+  "species": "modestus",
+  "gbif": 2455751,
+  "diet": "carnivore",
+  "aliases": [
+   "Ring-Headed Dwarf Snake",
+   "Ringheaded dwarf snake"
+  ]
+ },
+ "takydromus-sexlineatus": {
+  "family": "Lacertidae",
+  "gbif": 2468614,
+  "diet": "carnivore",
+  "activity": "diurnal",
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC",
+  "mass_kg": 0.0044,
+  "size": "tiny",
+  "aliases": [
+   "Six-lined Long-tailed Lizard",
+   "Oriental Long-tailed Grass Lizard",
+   "Oriental Long-tailed Racerunner",
+   "Six-striped Long-tailed Grass Lizard",
+   "Six-striped Long-tailed Lizard"
+  ]
+ },
+ "carettochelys-insculpta": {
+  "gbif": 2442506,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 43,
+  "fame": 2,
+  "status": "EN",
+  "aliases": [
+   "pitted-shelled turtle",
+   "Fly River turtle",
+   "pig-nosed turtle",
+   "New Guinea Plateless Turtle",
+   "Pig-nose Turtle",
+   "Pignose turtle"
+  ]
+ },
+ "lacerta-trilineata": {
+  "family": "Lacertidae",
+  "gbif": 6159197,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Balkan Green Lizard",
+   "Three lined lizard"
+  ],
+  "notes": "The Balkan green lizard is a species of lizard in the family Lacertidae."
+ },
+ "python-regius": {
+  "gbif": 2465380,
+  "diet": "carnivore",
+  "sitelinks": 55,
+  "fame": 1,
+  "status": "NT",
+  "aliases": [
+   "royal python",
+   "P. regius"
+  ]
+ },
+ "laudakia-stellio": {
+  "gbif": 7504253,
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 6,
+  "fame": 3,
+  "aliases": [
+   "starred agama",
+   "Roughtail Rock Agama"
+  ]
+ },
+ "diploglossus-fasciatus": {
+  "family": "Diploglossidae",
+  "gbif": 2468213,
+  "diet": "insectivore",
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "LC"
+ },
+ "coleonyx-variegatus": {
+  "gbif": 2447244,
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "western banded gecko"
+  ]
+ },
+ "bungarus-fasciatus": {
+  "gbif": 5226830,
+  "diet": "carnivore",
+  "sitelinks": 49,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Shankhini shap"
+  ]
+ },
+ "crotalus-lepidus": {
+  "gbif": 9142689,
+  "diet": "carnivore",
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "rock rattlesnake",
+   "lepidus"
+  ]
+ },
+ "anolis-transversalis": {
+  "gbif": 2467186,
+  "continents": [
+   "South America"
+  ],
+  "diet": "insectivore",
+  "habitat": [
+   "forest"
+  ],
+  "activity": "diurnal",
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Transverse Anole"
+  ]
+ },
+ "vermicella-annulata": {
+  "gbif": 2449802,
+  "diet": "carnivore",
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Bandy bandy",
+   "Eastern Bandy Bandy",
+   "Eastern Bandy-bandy"
+  ]
+ },
+ "elaphe-taeniura": {
+  "gbif": 8889878,
+  "diet": "carnivore",
+  "sitelinks": 0,
+  "fame": 3,
+  "status": "VU",
+  "aliases": [
+   "Stripe-tailed ratsnake",
+   "Yunnanese Striped Trinket Snake",
+   "Striped-tailed ratsnake",
+   "Beauty Snake",
+   "Cave Racer",
+   "Cave-dwelling Ratsnake"
+  ]
+ },
+ "kinixis-belliana": {
+  "scientific_name": "Kinixys belliana",
+  "genus": "Kinixys",
+  "species": "belliana",
+  "gbif": 2441686,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "herbivore",
+  "aliases": [
+   "Bell's Hinge-back Tortoise",
+   "Bell's eastern hinged tortoise",
+   "Bells hinge-back tortoise",
+   "Bell’s Hingeback Tortoise",
+   "Bell’s hinged tortoise",
+   "Common Hinge Tortoise"
+  ]
+ },
+ "platysternon-megacephalum": {
+  "gbif": 2441884,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 37,
+  "fame": 2,
+  "status": "CR",
+  "aliases": [
+   "Large-headed Terrapin"
+  ]
+ },
+ "melanosuchus-niger": {
+  "gbif": 2441409,
+  "continents": [
+   "South America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 46,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "M. fisheri"
+  ]
+ },
+ "ctenosaura-similis": {
+  "gbif": 2459603,
+  "continents": [
+   "North America"
+  ],
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 35,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "black spiny-tailed iguana",
+   "Black Ctenosaur",
+   "Common Spiny-tailed Iguana",
+   "Gray's Spiny-tailed Iguana"
+  ]
+ },
+ "dendroaspis-polylepis": {
+  "gbif": 8054654,
+  "diet": "carnivore",
+  "sitelinks": 70,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "D. polylepis",
+   "Black Current",
+   "Common Black Mamba",
+   "Ethiopian Black Mamba"
+  ]
+ },
+ "pseudechis-australis": {
+  "gbif": 2449557,
+  "diet": "carnivore",
+  "sitelinks": 25,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Pilbara Snake",
+   "Mulga Snake",
+   "King Brown",
+   "King brown snake"
+  ]
+ },
+ "elaphe-porphyracea": {
+  "gbif": 7775827,
+  "diet": "carnivore",
+  "aliases": [
+   "Red Bamboo Snake",
+   "Red Bamboo Trinket Snake",
+   "Red Mountain Ratsnake"
+  ]
+ },
+ "geoemyda-spengleri": {
+  "gbif": 8481449,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 25,
+  "fame": 3,
+  "status": "EN",
+  "aliases": [
+   "Black-breasted Hill Turtle"
+  ]
+ },
+ "aspidites-melanocephalus": {
+  "gbif": 5225722,
+  "diet": "carnivore",
+  "sitelinks": 32,
+  "fame": 2,
+  "status": "LC"
+ },
+ "naja-nigricollis": {
+  "gbif": 7580657,
+  "diet": "carnivore",
+  "sitelinks": 40,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Spitting Cobra"
+  ]
+ },
+ "simoselaps-calonotus": {
+  "gbif": 2450027,
+  "diet": "carnivore",
+  "sitelinks": 0,
+  "fame": 3,
+  "aliases": [
+   "Western Black-striped Snake"
+  ]
+ },
+ "crotalus-molossus": {
+  "gbif": 2444473,
+  "diet": "carnivore",
+  "sitelinks": 24,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Black Tailed Rattlesnake",
+   "Blacktail Rattlesnake",
+   "Western Black-tailed Rattlesnake"
+  ]
+ },
+ "python-curtus": {
+  "gbif": 2465382,
+  "diet": "carnivore",
+  "sitelinks": 32,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "matapatos",
+   "Short-tailed Python",
+   "Sumatra Python",
+   "Sumatran Short-tailed Python"
+  ]
+ },
+ "maticora-bivirgata": {
+  "diet": "carnivore"
+ },
+ "laticauda-laticauda": {
+  "gbif": 5222167,
+  "diet": "carnivore",
+  "aliases": [
+   "Black-banded Sea Krait",
+   "Blackbanded Sea Krait",
+   "Blue-banded Sea Krait",
+   "Brown-lipped Sea Krait",
+   "Common Sea Krait",
+   "brown lipped sea krait"
+  ]
+ },
+ "macropisthodon-rhodomelas": {
+  "family": "Colubridae",
+  "gbif": 11050072,
+  "diet": "carnivore",
+  "sitelinks": 4,
+  "fame": 3,
+  "aliases": [
+   "Blueneck Keelback"
+  ]
+ },
+ "norops-nitens": {
+  "gbif": 7438626,
+  "diet": "insectivore",
+  "habitat": [
+   "forest"
+  ],
+  "activity": "diurnal",
+  "aliases": [
+   "Goldenscale Anole"
+  ]
+ },
+ "algyroides-nigropunctatus": {
+  "family": "Lacertidae",
+  "gbif": 2469363,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Blue-throated Keeled Lizard",
+   "Dalmatian Algyroides"
+  ]
+ },
+ "imantodes-cenchoa": {
+  "family": "Colubridae",
+  "gbif": 8960303,
+  "diet": "carnivore",
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Blunt-headed Treesnake",
+   "Blunthead Treesnake",
+   "Common Blunt-headed Tree Snake",
+   "Common Blunt-headed Vine Snake",
+   "Common Blunthead",
+   "Fiddle-string Snake"
+  ]
+ },
+ "boa-constrictor": {
+  "gbif": 2464899,
+  "continents": [
+   "North America",
+   "South America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 65,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "red-tailed boa",
+   "common boa",
+   "Atlantic Boa [atlantica]",
+   "Dominican Boa Constrictor [pnebulosa]",
+   "Orton’s Boa Constrictor [ortonii]",
+   "Short-Tailed Boa [amarali]"
+  ]
+ },
+ "clemmys-muhlenbergii": {
+  "gbif": 2443122,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 0,
+  "fame": 3,
+  "aliases": [
+   "Glyptemys muhlenbergii",
+   "Marsh Turtle",
+   "Mud Turtle",
+   "Snapper",
+   "Yellowhead Turtle"
+  ]
+ },
+ "dispholidus-typus": {
+  "gbif": 2452959,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 45,
+  "fame": 1,
+  "status": "LC"
+ },
+ "lanthanotus-borneensis": {
+  "gbif": 4287471,
+  "diet": "carnivore",
+  "habitat": [
+   "forest",
+   "wetland"
+  ],
+  "sitelinks": 38,
+  "fame": 2,
+  "status": "EN",
+  "aliases": [
+   "Earless monitor lizard",
+   "Bornean Earless Monitor"
+  ]
+ },
+ "hypsilurus-boydii": {
+  "gbif": 9275928,
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 7,
+  "fame": 3
+ },
+ "bothrops-brazil": {
+  "gbif": 7446358,
+  "diet": "carnivore",
+  "aliases": [
+   "Brazil's Lancehead"
+  ]
+ },
+ "mabuya-vittata": {
+  "family": "Scincidae",
+  "gbif": 10910391,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "aliases": [
+   "Bridled Skink"
+  ]
+ },
+ "phelsuma-laticauda": {
+  "gbif": 2447506,
+  "continents": [
+   "Africa",
+   "Australia"
+  ],
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 28,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Phelsuma laticauda laticauda",
+   "Gold Dust Day Gecko",
+   "Gold-dust Day Gecko"
+  ]
+ },
+ "oxybelis-aeneus": {
+  "gbif": 2453632,
+  "diet": "carnivore",
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Brown Vinesnake",
+   "Mexican Vine Snake",
+   "Neotropical Vine Snake"
+  ]
+ },
+ "pituophis-melanoleucus": {
+  "gbif": 9187223,
+  "diet": "carnivore",
+  "sitelinks": 18,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Bullsnake",
+   "Eastern Pine Snake",
+   "Eastern Pinesnake",
+   "Pine Snake",
+   "Pinesnake"
+  ]
+ },
+ "kachuga-trivittata": {
+  "gbif": 5789401,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "aliases": [
+   "Myanmar Roofed Turtle"
+  ]
+ },
+ "geochelone-platynota": {
+  "gbif": 2441526,
+  "diet": "herbivore",
+  "sitelinks": 34,
+  "fame": 2,
+  "status": "CR",
+  "aliases": [
+   "Burmese starred tortoise",
+   "Flatback Tortoise"
+  ]
+ },
+ "lialis-burtonis": {
+  "gbif": 2472838,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Burton’s legless lizard",
+   "Burton's Legless Lizard",
+   "Burton's Snake-lizard"
+  ]
+ },
+ "lachesis-muta": {
+  "gbif": 8486323,
+  "diet": "carnivore",
+  "sitelinks": 34,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "South American Bushmaster"
+  ]
+ },
+ "calabaria-reinhardtii": {
+  "gbif": 2465262,
+  "diet": "carnivore",
+  "sitelinks": 32,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "African burrowing python",
+   "African Burrowing Boa",
+   "Calabar Boa",
+   "Calabar Ground Boa"
+  ]
+ },
+ "agkistrodon-bilineatus": {
+  "gbif": 2444632,
+  "diet": "carnivore",
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "NT",
+  "aliases": [
+   "Mexican cantil",
+   "Black Moccasin",
+   "Cantil Viper",
+   "Mexican Ground Pit Viper",
+   "Mexican Moccasin",
+   "Mexican Yellow-lipped Viper"
+  ]
+ },
+ "aspidelaps-lubricus": {
+  "gbif": 2469995,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 26,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Coral Shield Cobra"
+  ]
+ },
+ "thelotornis-capensis": {
+  "gbif": 2456346,
+  "diet": "carnivore",
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Bird Snake",
+   "Savanna Vine Snake",
+   "Southern Twig Snake",
+   "Twig Snake",
+   "Vine Snake"
+  ]
+ },
+ "glaphyromorphus-crassicauda": {
+  "family": "Scincidae",
+  "gbif": 2462598,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "aliases": [
+   "Cape York Mulch-skink",
+   "Cape York Skink",
+   "Northern Mulch Skink",
+   "Spotted-flank Ground Skink",
+   "Stout-tailed Skink"
+  ]
+ },
+ "norops-carpenteri": {
+  "gbif": 2467538,
+  "diet": "insectivore",
+  "habitat": [
+   "forest"
+  ],
+  "activity": "diurnal",
+  "sitelinks": 4,
+  "fame": 3
+ },
+ "furcifer-lateralis": {
+  "gbif": 5221969,
+  "diet": "insectivore",
+  "habitat": [
+   "forest"
+  ],
+  "activity": "diurnal",
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Jewel chameleon",
+   "white-lined chameleon",
+   "Jeweled Chameleon"
+  ]
+ },
+ "morelia-spilota": {
+  "gbif": 5225659,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 36,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Carpet python, Diamond Python",
+   "Carpet/Diamond Python",
+   "Diamond Python",
+   "Papuan Carpet Python",
+   "Western Australian Carpet Python"
+  ]
+ },
+ "mauremys-caspica": {
+  "gbif": 2443374,
+  "continents": [
+   "Asia",
+   "Europe"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 32,
+  "fame": 2,
+  "aliases": [
+   "Caspian Terrapin",
+   "Stripe-necked Terrapin"
+  ]
+ },
+ "dipsas-catesbyi": {
+  "family": "Colubridae",
+  "gbif": 5223468,
+  "diet": "carnivore",
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Catesby's Snail-Eater"
+  ]
+ },
+ "dermatemys-mawii": {
+  "gbif": 2442495,
+  "continents": [
+   "North America"
+  ],
+  "diet": "herbivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 35,
+  "fame": 2,
+  "status": "CR",
+  "aliases": [
+   "Hicatee"
+  ]
+ },
+ "tiliqua-multifasciata": {
+  "family": "Scincidae",
+  "gbif": 2462540,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "activity": "diurnal",
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Centralian Blue-tongued Skink",
+   "Centralian Bluetongue"
+  ]
+ },
+ "aspidoscelis-tesselatus": {
+  "family": "Teiidae",
+  "gbif": 2472276,
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "aliases": [
+   "Common Checkered Whiptail",
+   "Diploid Checkered Whiptail",
+   "Diploid Colorado checkered whiptail",
+   "Gray Checkered Whiptail"
+  ]
+ },
+ "alligator-sinensis": {
+  "gbif": 2441368,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 58,
+  "fame": 1,
+  "status": "CR",
+  "aliases": [
+   "China Alligator",
+   "Muddy Dragon",
+   "T'o",
+   "Yangtze Alligator",
+   "Yangtze River Alligator",
+   "Yow Lung"
+  ]
+ },
+ "shinisaurus-crocodilurus": {
+  "gbif": 2448242,
+  "diet": "carnivore",
+  "habitat": [
+   "forest",
+   "wetland"
+  ],
+  "sitelinks": 34,
+  "fame": 2,
+  "status": "EN",
+  "mass_kg": 0.0466,
+  "size": "tiny",
+  "aliases": [
+   "Crocodile Lizard"
+  ]
+ },
+ "ptyas-korros": {
+  "gbif": 5224050,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "NT",
+  "aliases": [
+   "Indo-chinese ratsnake",
+   "Chinese Ratsnake",
+   "Indo-Chinese Rat Snake",
+   "Javan Rat Snake"
+  ]
+ },
+ "pareas-chinensis": {
+  "family": "Pareidae",
+  "gbif": 2453026,
+  "diet": "carnivore",
+  "sitelinks": 10,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Chinese slug-eating snake"
+  ]
+ },
+ "cuora-trifasciata": {
+  "gbif": 2443499,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 29,
+  "fame": 2,
+  "status": "CR",
+  "aliases": [
+   "Golden Coin Turtle",
+   "Philippen's Stripeneck Turtle",
+   "Three-banded Box Turtle",
+   "Three-banded Box Turtle [trifasciata]"
+  ]
+ },
+ "physignathus-cocincinus": {
+  "gbif": 2465402,
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 36,
+  "fame": 2,
+  "status": "VU",
+  "aliases": [
+   "Asian water dragon",
+   "Green Water Dragon",
+   "Thai Water Dragon",
+   "Water Dragon"
+  ]
+ },
+ "claudius-angustatus": {
+  "gbif": 5220399,
+  "continents": [
+   "North America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 25,
+  "fame": 3,
+  "status": "NT",
+  "aliases": [
+   "Narrow-bridged Musk Turtle"
+  ]
+ },
+ "lygosoma-bowringii": {
+  "family": "Scincidae",
+  "gbif": 2464291,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 1,
+  "fame": 3,
+  "aliases": [
+   "Himalayan Forest Skink",
+   "Indian Forest Skink"
+  ]
+ },
+ "sauromalus-obesus": {
+  "gbif": 2459705,
+  "diet": "herbivore",
+  "activity": "diurnal",
+  "sitelinks": 4,
+  "fame": 3,
+  "aliases": [
+   "Common Chuckwalla",
+   "Northern Chuckwalla",
+   "Peninsular Chuckwalla"
+  ]
+ },
+ "crotaphytus-collaris": {
+  "gbif": 2470616,
+  "diet": "carnivore",
+  "sitelinks": 28,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Eastern Collared Lizard",
+   "Mountain Boomer",
+   "common collared lizard"
+  ]
+ },
+ "uma-notata": {
+  "gbif": 2451135,
+  "diet": "insectivore",
+  "sitelinks": 8,
+  "fame": 3,
+  "status": "NT",
+  "aliases": [
+   "Yuman Desert Fringe-toed Lizard"
+  ]
+ },
+ "agama-agama": {
+  "gbif": 5226308,
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 35,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Red-headed rock agama",
+   "Rainbow agama",
+   "A. agama",
+   "Bocourt's Agama",
+   "Rainbow Lizard",
+   "Red-headed (rock) agama"
+  ]
+ },
+ "dendrelaphis-pictus": {
+  "family": "Colubridae",
+  "gbif": 2459346,
+  "diet": "carnivore",
+  "sitelinks": 18,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Painted Bronzeback Tree Snake",
+   "Common bronzeback",
+   "Common Bronze-back",
+   "Indonesian Bronze-back",
+   "Painted Bronzeback",
+   "Painted Bronzeback/Common Bronzeback"
+  ]
+ },
+ "acanthophis-antarcticus": {
+  "gbif": 2449648,
+  "diet": "carnivore",
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Death Adder",
+   "Southern Death Adder"
+  ]
+ },
+ "calotes-calotes": {
+  "family": "Agamidae",
+  "gbif": 2465877,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Green Forest Lizard",
+   "Green Forest Calotes",
+   "Green Garden Lizard"
+  ]
+ },
+ "eublepharis-macularius": {
+  "gbif": 5221283,
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 45,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Gecko leopardo comum",
+   "Leopard gecko",
+   "Spotted fat-tailed gecko"
+  ]
+ },
+ "chamaeleo-chamaeleon": {
+  "family": "Chamaeleonidae",
+  "gbif": 2449051,
+  "diet": "insectivore",
+  "habitat": [
+   "forest"
+  ],
+  "activity": "diurnal",
+  "sitelinks": 40,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Mediterranean chameleon",
+   "Common Chameleon",
+   "European chameleon"
+  ]
+ },
+ "polychrus-marmoratus": {
+  "gbif": 2468050,
+  "diet": "carnivore",
+  "habitat": [
+   "forest"
+  ],
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Many-Colored Bush Anole"
+  ]
+ },
+ "kinosternon-subrubrum": {
+  "gbif": 9195555,
+  "continents": [
+   "North America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 24,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Eastern Mud Turtle",
+   "Mississippi Mud Turtle"
+  ]
+ },
+ "chelodina-longicollis": {
+  "family": "Chelidae",
+  "gbif": 9268496,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 35,
+  "fame": 2,
+  "aliases": [
+   "Common Snake-necked Turtle",
+   "Eastern Long-necked Turtle",
+   "Eastern Snake-necked Turtle"
+  ]
+ },
+ "chelydra-serpentina": {
+  "gbif": 2441905,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 40,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Common Snapper",
+   "Eastern Snapping Turtle",
+   "North American Snapping Turtle",
+   "Snapper",
+   "Snapping Turtle",
+   "Tartaruga-mordedora-comum"
+  ]
+ },
+ "tarentola-mauritanica": {
+  "gbif": 2445034,
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 35,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Moorish gecko",
+   "Crocodile Gecko",
+   "European Common Gecko",
+   "Maurita Naca Gecko",
+   "Moorish Wall Gecko",
+   "Salamanquesa"
+  ]
+ },
+ "podarcis-muralis": {
+  "family": "Lacertidae",
+  "gbif": 2469188,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 40,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "European Wall Lizard",
+   "Lazarus Lizard",
+   "Wall Lizard"
+  ]
+ },
+ "teratoscincus-scincus": {
+  "gbif": 2447091,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "mass_kg": 0.012,
+  "size": "tiny",
+  "aliases": [
+   "frog-eyed gecko",
+   "Turkestan Plate-tailed Gecko"
+  ]
+ },
+ "corallus-cookii": {
+  "family": "Boidae",
+  "gbif": 2464948,
+  "diet": "carnivore",
+  "sitelinks": 18,
+  "fame": 3,
+  "status": "NT",
+  "aliases": [
+   "Cook's tree boa",
+   "Cooke's tree boa",
+   "Neotropical Tree Boa",
+   "Saint Vincent Treeboa",
+   "Saint Vincent Tree Boa"
+  ]
+ },
+ "abronia-aurita": {
+  "family": "Anguidae",
+  "gbif": 2468141,
+  "diet": "omnivore",
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "EN",
+  "aliases": [
+   "Cope's arboreal alligator lizard"
+  ]
+ },
+ "anilius-scytale": {
+  "gbif": 2451673,
+  "diet": "carnivore",
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Burrowing False Coral",
+   "Coral Cylinder Snakes",
+   "Coral pipe snakes",
+   "False Coral Snake",
+   "Pipe Snake"
+  ]
+ },
+ "pachydactylus-geitje": {
+  "gbif": 5221135,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Ocellated Gecko",
+   "Ocellated Thick-Toed Gecko",
+   "Ocellated Thicktoe Gecko"
+  ]
+ },
+ "varanus-salvadorii": {
+  "gbif": 2470727,
+  "diet": "carnivore",
+  "activity": "diurnal",
+  "sitelinks": 37,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "New Guinea Monitor",
+   "Papua Monitor",
+   "Salvadori's Monitor",
+   "Salvadoris Monitor",
+   "Salvadori’s Monitor"
+  ]
+ },
+ "crocodilurus-lacertinus": {
+  "family": "Teiidae",
+  "gbif": 7774379,
+  "diet": "carnivore",
+  "activity": "diurnal"
+ },
+ "lytorhynhus-diadema": {
+  "scientific_name": "Lytorhynchus diadema",
+  "genus": "Lytorhynchus",
+  "species": "diadema",
+  "gbif": 2458605,
+  "diet": "carnivore",
+  "aliases": [
+   "Awl-headed Snake",
+   "Common Leaf-nosed Snake",
+   "Crowned Leafnose Snake",
+   "Diademed Sand Snake",
+   "Diamond Snake"
+  ]
+ },
+ "epicrates-angulifer": {
+  "family": "Boidae",
+  "gbif": 9319067,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 0,
+  "fame": 3,
+  "aliases": [
+   "Cuban Tree Boa"
+  ]
+ },
+ "suta-suta": {
+  "gbif": 2449833,
+  "diet": "carnivore",
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Myal Snake"
+  ]
+ },
+ "paleosuchus-palpebrosus": {
+  "gbif": 2441396,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 45,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Dwarf caiman",
+   "Cuvier's Dwarf Caiman",
+   "Cuvier's Smooth-fronted Caiman",
+   "Musky Caiman"
+  ]
+ },
+ "leiopython-albertisii": {
+  "gbif": 10300101,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Biak Whitelip Python",
+   "D'Albert's Water Python",
+   "D’Albertis python",
+   "D’Albertis' Python",
+   "Huon Peninsula Whitelip Python",
+   "Huon Whitelip Python"
+  ]
+ },
+ "mesoclemmys-dahli": {
+  "family": "Chelidae",
+  "gbif": 2442071,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "CR",
+  "aliases": [
+   "Dahl's Toad-headed Turtle",
+   "Dahl’s Toadhead Turtle"
+  ]
+ },
+ "coluber-najadum": {
+  "gbif": 5223135,
+  "diet": "carnivore",
+  "sitelinks": 1,
+  "fame": 3,
+  "aliases": [
+   "Dahl's Whip Snake",
+   "Dahls Wipe Snake",
+   "Slender Whip Snake"
+  ]
+ },
+ "varanus-griseus": {
+  "gbif": 9628941,
+  "diet": "carnivore",
+  "activity": "diurnal",
+  "sitelinks": 41,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Agra Lizard",
+   "Grey Monitor"
+  ]
+ },
+ "malaclemys-terrapin": {
+  "gbif": 2443212,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 35,
+  "fame": 2,
+  "status": "VU",
+  "aliases": [
+   "terrapin",
+   "Diamond-backed Terrapin",
+   "Diamondback Terrapin",
+   "Diamondback Turtle",
+   "Salt Marsh Turtle"
+  ]
+ },
+ "rhinophis-drummondhayi": {
+  "gbif": 2448702,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 9,
+  "fame": 3,
+  "status": "EN",
+  "aliases": [
+   "Drummond Hay's earth snake",
+   "Drummond-Hay's Earth Snake"
+  ]
+ },
+ "gongylophis-colubrinus": {
+  "family": "Boidae",
+  "gbif": 5225647,
+  "diet": "carnivore",
+  "sitelinks": 1,
+  "fame": 3,
+  "aliases": [
+   "Kenyan sand boa",
+   "Boa de areia",
+   "Sand Boa",
+   "Theban Sand Boa"
+  ]
+ },
+ "terrapene-carolina": {
+  "gbif": 2443173,
+  "continents": [
+   "North America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 32,
+  "fame": 2,
+  "status": "VU",
+  "aliases": [
+   "box turtle",
+   "American Box Turtle",
+   "Common Box Turtle",
+   "Eastern Box Turtle [carolina]",
+   "Florida Box Turtle",
+   "Florida Box Turtle [bauri]"
+  ]
+ },
+ "micrurus-fulvius": {
+  "gbif": 9173089,
+  "diet": "carnivore",
+  "sitelinks": 29,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "common coral snake",
+   "American cobra",
+   "Harlequin Coralsnake",
+   "North American coral snake",
+   "Northern Coral Snake"
+  ]
+ },
+ "heterodon-platyrhinos": {
+  "family": "Colubridae",
+  "gbif": 5223730,
+  "diet": "carnivore",
+  "aliases": [
+   "Eastern Hog-nosed Snake",
+   "eastern hognosed snake"
+  ]
+ },
+ "dasypeltis-scabra": {
+  "gbif": 2456029,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 27,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Common Egg Eater",
+   "Egg-eating Snake",
+   "Rhombic Egg Eater"
+  ]
+ },
+ "naja-haje": {
+  "gbif": 2470411,
+  "diet": "carnivore",
+  "sitelinks": 50,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Ouraeus",
+   "Obscure Cobra [obscura]"
+  ]
+ },
+ "acanthodactylus-pardalis": {
+  "family": "Lacertidae",
+  "gbif": 5226709,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 10,
+  "fame": 3,
+  "status": "VU",
+  "aliases": [
+   "Leopard Fringe-fingered Lizard"
+  ]
+ },
+ "testudo-kleinmanni": {
+  "gbif": 2441511,
+  "diet": "herbivore",
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "CR",
+  "aliases": [
+   "Kleinmann's Tortoise",
+   "Leith's Tortoise",
+   "Negev Tortoise"
+  ]
+ },
+ "indotestudo-elongata": {
+  "gbif": 8539576,
+  "diet": "herbivore",
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "CR",
+  "aliases": [
+   "Elongate tortoise",
+   "Pineapple Tortoise",
+   "Red-nosed Tortoise",
+   "Yellow Tortoise",
+   "Yellow-headed Tortoise"
+  ]
+ },
+ "varanus-prasinus": {
+  "gbif": 8491752,
+  "diet": "carnivore",
+  "activity": "diurnal",
+  "sitelinks": 30,
+  "fame": 2,
+  "status": "LC"
+ },
+ "corallus-caninus": {
+  "gbif": 2464991,
+  "diet": "carnivore",
+  "sitelinks": 40,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Green Tree Boa"
+  ]
+ },
+ "pseudopus-apodus": {
+  "family": "Anguidae",
+  "gbif": 2468350,
+  "diet": "insectivore",
+  "sitelinks": 46,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Eurasian Glass Lizard",
+   "European legless lizard",
+   "Glass Snake",
+   "Pallas's glass lizard"
+  ]
+ },
+ "natrix-natrix": {
+  "gbif": 6161347,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 78,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Grass Snake",
+   "Common grass snake",
+   "ringed snake",
+   "water snake",
+   "Culebra de collar",
+   "Cyprus Grass Snake"
+  ]
+ },
+ "ablepharus-kitaibelii": {
+  "family": "Scincidae",
+  "gbif": 8120403,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 28,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Juniper Skink",
+   "Snake-eyed Skink",
+   "European Copper Skink"
+  ],
+  "notes": "The European green lizard is a large lizard distributed across European mid-latitudes from Slovenia and eastern Austria to as far east as the Black Sea coasts of Ukraine and Turkey."
+ },
+ "emys-orbicularis": {
+  "gbif": 8909809,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "aliases": [
+   "European Pond Terrapin",
+   "swamp turtle"
+  ]
+ },
+ "bothriechis-schlegelii": {
+  "gbif": 2444681,
+  "diet": "carnivore",
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "eyelash pit viper",
+   "eyelash palm viper",
+   "eyelash palm-pitviper",
+   "Schlegel's viper",
+   "Schlegel's pit viper",
+   "Schlegel's eyelash-pitviper"
+  ]
+ },
+ "tomistoma-schlegelii": {
+  "gbif": 2441378,
+  "diet": "piscivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 46,
+  "fame": 1,
+  "status": "EN",
+  "aliases": [
+   "Malayan gharial",
+   "false gavial",
+   "Sunda gharial",
+   "Long-headed Crocodile",
+   "Malay Gavial",
+   "Malayan Gavial"
+  ]
+ },
+ "hydrodynastes-gigas": {
+  "family": "Colubridae",
+  "gbif": 2454428,
+  "diet": "carnivore",
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC"
+ },
+ "brachylophus-fasciatus": {
+  "gbif": 5224625,
+  "diet": "herbivore",
+  "activity": "diurnal",
+  "sitelinks": 28,
+  "fame": 2,
+  "status": "EN",
+  "aliases": [
+   "Lau Banded Iguana",
+   "South Pacific Banded Iguana",
+   "The Banded Iguana",
+   "Tongan Banded Iguana"
+  ]
+ },
+ "draco-quinquefasciatus": {
+  "family": "Agamidae",
+  "gbif": 5226126,
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Five-banded Gliding Lizard"
+  ]
+ },
+ "pyxis-planicauda": {
+  "gbif": 5220316,
+  "diet": "herbivore",
+  "sitelinks": 25,
+  "fame": 3,
+  "status": "CR",
+  "aliases": [
+   "Flat-shelled spider tortoise",
+   "Flat-backed Spider Tortoise",
+   "Flat-tailed Tortoise",
+   "Madagascan Flat-tailed Tortoise",
+   "Madagascar Flat-shelled Tortoise"
+  ]
+ },
+ "natador-depressus": {
+  "scientific_name": "Natator depressus",
+  "genus": "Natator",
+  "species": "depressus",
+  "gbif": 2442173,
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "aliases": [
+   "Flatback",
+   "Flatback Sea Turtle"
+  ]
+ },
+ "agkistrodon-piscivorus": {
+  "gbif": 9105722,
+  "diet": "carnivore",
+  "sitelinks": 37,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "water viper",
+   "eastern cottonmouth",
+   "cottonmouth",
+   "water moccasin",
+   "Cotton-mouth",
+   "Northern Cottonmouth"
+  ]
+ },
+ "chlamydosaurus-kingii": {
+  "gbif": 2466087,
+  "activity": "diurnal",
+  "sitelinks": 49,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Frilled lizard",
+   "Frilled agama",
+   "Frill-necked Lizard",
+   "Frilled Dragon",
+   "frillneck lizard"
+  ]
+ },
+ "bitis-gabonica": {
+  "gbif": 9102011,
+  "diet": "carnivore",
+  "sitelinks": 51,
+  "fame": 1,
+  "status": "VU",
+  "aliases": [
+   "gabon viper",
+   "Gaboon viper",
+   "Gabonese snake"
+  ]
+ },
+ "conolophus-subcristatus": {
+  "gbif": 5224631,
+  "continents": [
+   "South America"
+  ],
+  "diet": "herbivore",
+  "activity": "diurnal",
+  "sitelinks": 38,
+  "fame": 2,
+  "status": "VU",
+  "aliases": [
+   "Common Land Iguana",
+   "Galápagos Land Iguana",
+   "Yellow Land Iguana"
+  ]
+ },
+ "chelonoidis-niger": {
+  "gbif": 9527499,
+  "diet": "herbivore",
+  "sitelinks": 37,
+  "fame": 2,
+  "status": "EX",
+  "aliases": [
+   "Floreana giant tortoise",
+   "Charles Island giant tortoise",
+   "Chelonoidis niger niger",
+   "Cerro Azul Giant Tortoise",
+   "Darwin Volcano Giant Tortoise",
+   "Duncan Island Giant Tortoise"
+  ]
+ },
+ "gallotia-galloti": {
+  "family": "Lacertidae",
+  "gbif": 8682680,
+  "continents": [
+   "Africa",
+   "Europe"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 25,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Gallot's Lizard",
+   "Tenerife Lizard"
+  ]
+ },
+ "aspideretes-gangeticus": {
+  "gbif": 2442542,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 0,
+  "fame": 3,
+  "aliases": [
+   "Ganges Soft-shelled Turtle",
+   "Indian Softshell Turtle"
+  ]
+ },
+ "psammobates-geometricus": {
+  "gbif": 2441749,
+  "diet": "carnivore",
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "CR",
+  "aliases": [
+   "Geometric Turtle"
+  ]
+ },
+ "gavialis-gangeticus": {
+  "gbif": 2441360,
+  "diet": "piscivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 79,
+  "fame": 1,
+  "status": "CR",
+  "aliases": [
+   "gavial",
+   "fish-eating crocodile",
+   "ghurial",
+   "ghurrial",
+   "ghuryal",
+   "gharrial"
+  ]
+ },
+ "ameiva-ameiva": {
+  "gbif": 2472164,
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 18,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Amazon Racerunner",
+   "Blue Ameiva",
+   "Green Jungle Runner",
+   "Neotropical Ameiva",
+   "South American Ground Lizard",
+   "Zandolie"
+  ]
+ },
+ "gallotia-stehlini": {
+  "family": "Lacertidae",
+  "gbif": 2468651,
+  "continents": [
+   "Africa",
+   "Europe"
+  ],
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Gran Canaria Giant Lizard"
+  ]
+ },
+ "furcifer-oustaleti": {
+  "family": "Chamaeleonidae",
+  "gbif": 5221973,
+  "diet": "insectivore",
+  "habitat": [
+   "forest"
+  ],
+  "activity": "diurnal",
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Oustalet's chameleon",
+   "Giant Chameleon",
+   "Malagasy Giant Chameleon",
+   "Oustalet's Giant Chameleon"
+  ]
+ },
+ "heloderma-suspectum": {
+  "gbif": 2460817,
+  "diet": "carnivore",
+  "habitat": [
+   "desert"
+  ],
+  "sitelinks": 61,
+  "fame": 1,
+  "status": "NT",
+  "aliases": [
+   "Ozempic monster",
+   "Banded Gila Monster [cinctum]",
+   "Reticulate Gila Monster [suspectum]"
+  ]
+ },
+ "tupinambis-teguixin": {
+  "family": "Teiidae",
+  "gbif": 2471948,
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Safeguard lizard",
+   "Common tegu",
+   "Black tegu",
+   "Colombian black and white tegu",
+   "Tiger lizard",
+   "Tupinambis nigropunctatus"
+  ]
+ },
+ "zantusia-henshawi": {
+  "continents": [
+   "Europe",
+   "North America"
+  ],
+  "diet": "insectivore",
+  "aliases": [
+   "Animals",
+   "Animal"
+  ]
+ },
+ "lampropeltis-alterna": {
+  "gbif": 5224476,
+  "diet": "carnivore",
+  "sitelinks": 16,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Grey-banded Kingsnake"
+  ]
+ },
+ "cyrtodactylus-pulchellus": {
+  "gbif": 5960107,
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 13,
+  "fame": 3,
+  "status": "EN",
+  "aliases": [
+   "Banded Bent-toed Gecko",
+   "Malayan Forest Gecko"
+  ]
+ },
+ "varanus-olivaceus": {
+  "gbif": 2470843,
+  "diet": "carnivore",
+  "activity": "diurnal",
+  "sitelinks": 26,
+  "fame": 3,
+  "status": "VU",
+  "aliases": [
+   "Gray's monitor",
+   "Butaan",
+   "Gray's Monitor Lizard",
+   "Gray’s Monitor Lizard"
+  ]
+ },
+ "basiliscus-plumifrons": {
+  "gbif": 5221810,
+  "continents": [
+   "North America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "forest"
+  ],
+  "sitelinks": 37,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Jesus Christ lizard",
+   "Green basilisk",
+   "Double crested basilisk",
+   "Basiisk Verde",
+   "Emerald Basilisk",
+   "Green Basiisk"
+  ]
+ },
+ "atheris-squamigera": {
+  "gbif": 2443752,
+  "diet": "carnivore",
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "African Bush Viper",
+   "Rough-scaled Bush Viper",
+   "Variable Bush Viper"
+  ]
+ },
+ "kentropyx-calcarata": {
+  "family": "Teiidae",
+  "gbif": 2471983,
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Spix's Kentropyx",
+   "Striped Forest Whiptail"
+  ]
+ },
+ "iguana-iguana": {
+  "gbif": 2459658,
+  "diet": "herbivore",
+  "activity": "diurnal",
+  "aliases": [
+   "American Iguana",
+   "Bamboo Chicken",
+   "Black iguana",
+   "Blue Iguana",
+   "Central American Green Iguana",
+   "Common Green Iguana"
+  ]
+ },
+ "uracentron-azureum": {
+  "gbif": 2460170,
+  "continents": [
+   "South America"
+  ],
+  "diet": "insectivore",
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "LC"
+ },
+ "naultinus-elegans": {
+  "gbif": 5221370,
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 16,
+  "fame": 3,
+  "status": "VU",
+  "aliases": [
+   "elegant gecko",
+   "Auckland green gecko",
+   "Common Green Gecko",
+   "Elegant Green Gecko"
+  ]
+ },
+ "morelia-viridis": {
+  "gbif": 5225681,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 47,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Green Python",
+   "Southern Green Python"
+  ]
+ },
+ "chelonia-mydas": {
+  "gbif": 2442225,
+  "continents": [
+   "Africa",
+   "Australia",
+   "North America",
+   "South America"
+  ],
+  "diet": "herbivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 75,
+  "fame": 1,
+  "status": "EN",
+  "aliases": [
+   "Green sea turtle",
+   "black (sea) turtle",
+   "Black Turtle",
+   "Common Green Sea Turtle",
+   "Common green turtle",
+   "Pacific green sea turtle"
+  ]
+ },
+ "hierophis-viridiflavus": {
+  "gbif": 2458916,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Dark Green Snake",
+   "Western Whip Snake"
+  ]
+ },
+ "eretmochelys-imbricata": {
+  "gbif": 8841716,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia",
+   "North America",
+   "South America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 62,
+  "fame": 1,
+  "status": "CR",
+  "aliases": [
+   "Atlantic Hawksbill Sea Turtle",
+   "Hawk's-Bill Turtle",
+   "Hawksbill",
+   "Hawksbill Sea Turtle",
+   "Pacific Hawksbill Sea Turtle",
+   "carey"
+  ]
+ },
+ "pelomedusa-subrufa": {
+  "gbif": 10545407,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 34,
+  "fame": 2,
+  "aliases": [
+   "African Helmeted Terrapin",
+   "Marsh terrapin"
+  ]
+ },
+ "uroplatus-henkeli": {
+  "gbif": 2445768,
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "VU",
+  "aliases": [
+   "Henkel's Leaf-tailed Gecko",
+   "Henkel's leaf-tail gecko",
+   "Henkel’s Flat-tail gecko",
+   "Henkel’s leaf-tailed gecko",
+   "frilled leaf-tail gecko"
+  ]
+ },
+ "phrynops-hilarii": {
+  "family": "Chelidae",
+  "gbif": 2442089,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 20,
+  "fame": 3,
+  "aliases": [
+   "Hilaire's Side-necked Turtle",
+   "Hilaire’s Side-necked Turtle",
+   "Saint-Hilaire's Side-necked Turtle",
+   "Spotted-bellied Side-necked Turtle",
+   "side-necked turtle of Saint Hillaire"
+  ]
+ },
+ "porthidium-nasutum": {
+  "gbif": 2444260,
+  "diet": "carnivore",
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Hognosed Pit Viper",
+   "Rainforest Hog-nosed Viper",
+   "Rainforest Hognose Viper",
+   "Rainforest hognosed pitviper",
+   "Víbora de Hoja Nasal"
+  ]
+ },
+ "calamaria-septentrionalis": {
+  "family": "Colubridae",
+  "gbif": 5222992,
+  "diet": "carnivore",
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Northern reed snake"
+  ]
+ },
+ "brookesia-superciliaris": {
+  "family": "Chamaeleonidae",
+  "gbif": 2449345,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "insectivore",
+  "habitat": [
+   "forest"
+  ],
+  "activity": "diurnal",
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "stump-tailed chameleon",
+   "Brown Leaf Chameleon"
+  ]
+ },
+ "bufo-ceratophrys": {
+  "gbif": 5217009,
+  "diet": "insectivore",
+  "sitelinks": 0,
+  "fame": 3,
+  "aliases": [
+   "Bom Jardim Toad",
+   "Termite horned frog"
+  ]
+ },
+ "cerastes-cerastes": {
+  "gbif": 8909697,
+  "diet": "carnivore",
+  "sitelinks": 36,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Desert Horned Viper",
+   "Saharan horned viper",
+   "horned desert viper"
+  ]
+ },
+ "egernia-hosmeri": {
+  "family": "Scincidae",
+  "gbif": 2463141,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 11,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Hosmer's Spiny-tailed Skink"
+  ]
+ },
+ "hypnale-hypnale": {
+  "gbif": 2443917,
+  "diet": "carnivore",
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Hump-nosed pit viper",
+   "Hump-nosed Viper"
+  ]
+ },
+ "lissemys-punctata": {
+  "gbif": 2442758,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 24,
+  "fame": 3,
+  "status": "VU",
+  "aliases": [
+   "Indian Flapshell Turtle"
+  ]
+ },
+ "chrysopelea-ornata": {
+  "family": "Colubridae",
+  "gbif": 9022569,
+  "diet": "carnivore",
+  "sitelinks": 32,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Ornate Flying Snake",
+   "Golden flying snake",
+   "Flying Snake",
+   "Golden Tree Snake/Ornate Tree Snake",
+   "Indian Flying Snake"
+  ]
+ },
+ "python-molurus": {
+  "gbif": 2465369,
+  "diet": "carnivore",
+  "sitelinks": 54,
+  "fame": 1,
+  "status": "NT",
+  "aliases": [
+   "black-tailed python",
+   "Asiatic rock python",
+   "Indian Rock Python",
+   "Asian Rock Python",
+   "Kaa"
+  ]
+ },
+ "kachuga-tecta": {
+  "gbif": 9365595,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 0,
+  "fame": 3,
+  "aliases": [
+   "Dura Terrapin"
+  ]
+ },
+ "drymarchon-corais": {
+  "gbif": 7759294,
+  "diet": "carnivore",
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Tropical Indigo Snake",
+   "Western Indigo Snake",
+   "Yellow-tail Cribo",
+   "Yellow-tailed Indigo Snake",
+   "cribo"
+  ]
+ },
+ "calotes-mystaceus": {
+  "family": "Agamidae",
+  "gbif": 2465892,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 16,
+  "fame": 3,
+  "status": "LC",
+  "mass_kg": 0.0334,
+  "size": "tiny",
+  "aliases": [
+   "Moustached Forest Lizard",
+   "Blue crested lizard",
+   "Blue-crested Lizard",
+   "Myanmar Blue Crested Lizard",
+   "White-lipped Calotes"
+  ]
+ },
+ "oxyuranus-microlepidotus": {
+  "gbif": 2449963,
+  "sitelinks": 48,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Fierce Snake",
+   "Small-scaled Snake",
+   "Western Taipan"
+  ]
+ },
+ "podarcis-sicula": {
+  "family": "Lacertidae",
+  "gbif": 9185677,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 7,
+  "fame": 3
+ },
+ "kinosternon-chimalhuaca": {
+  "gbif": 2442436,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Chamela Mud Turtle",
+   "Jalisco Mud Turtle"
+  ]
+ },
+ "plestiodon-japonicus": {
+  "family": "Scincidae",
+  "gbif": 8154433,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 11,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Japanese Skink",
+   "Japanese five-lined skink"
+  ]
+ },
+ "furcifur-campani": {
+  "family": "Chamaeleonidae",
+  "scientific_name": "Furcifer campani",
+  "genus": "Furcifer",
+  "species": "campani",
+  "gbif": 5221967,
+  "diet": "insectivore",
+  "habitat": [
+   "forest"
+  ],
+  "activity": "diurnal",
+  "aliases": [
+   "Campan’s chameleon",
+   "Madagascar Forest Chameleon"
+  ]
+ },
+ "atropoides-picadoi": {
+  "gbif": 2444133,
+  "diet": "carnivore",
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Picado's jumping pitviper",
+   "Picado's Pit Viper"
+  ]
+ },
+ "gerrhosaurus-typicus": {
+  "family": "Gerrhosauridae",
+  "gbif": 6158969,
+  "diet": "omnivore",
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Namaqua Plated Lizard"
+  ]
+ },
+ "scelotes-kasneri": {
+  "family": "Scincidae",
+  "gbif": 2461587,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 10,
+  "fame": 3,
+  "status": "EN",
+  "aliases": [
+   "Kasner’s dwarf burrowing skink",
+   "Kasner's Burrowing Skink",
+   "Kasner's Dwarf Burrowing Skink"
+  ]
+ },
+ "cuora-mouhotii": {
+  "gbif": 2443546,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "EN",
+  "aliases": [
+   "Jagged-shelled Turtle",
+   "Keel-backed Terrapin"
+  ]
+ },
+ "lepidochelys-kempii": {
+  "gbif": 2442165,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 43,
+  "fame": 2,
+  "status": "CR",
+  "aliases": [
+   "Kemp’s ridley turtle",
+   "Atlantic Ridley",
+   "Atlantic Ridley Sea Turtle",
+   "Gulf Ridley",
+   "Kemp's Loggerhead Turtle",
+   "Kemp's Ridley"
+  ]
+ },
+ "ophiophagus-hannah": {
+  "gbif": 2469850,
+  "diet": "carnivore",
+  "sitelinks": 82,
+  "fame": 1,
+  "status": "VU",
+  "aliases": [
+   "Hamadryad",
+   "King Cobra/Hamadryad",
+   "Northern King Cobra",
+   "tu mama e maraka"
+  ]
+ },
+ "anolis-equestris": {
+  "gbif": 8583926,
+  "diet": "insectivore",
+  "habitat": [
+   "forest"
+  ],
+  "activity": "diurnal",
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Cuban giant anole",
+   "Cuban knight anole",
+   "Cuban Anole"
+  ]
+ },
+ "bradypodion-damaranum": {
+  "family": "Chamaeleonidae",
+  "gbif": 2449252,
+  "diet": "carnivore",
+  "habitat": [
+   "forest"
+  ],
+  "activity": "diurnal",
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC"
+ },
+ "varanus-komodoensis": {
+  "gbif": 2470854,
+  "diet": "carnivore",
+  "activity": "diurnal",
+  "sitelinks": 102,
+  "fame": 1,
+  "status": "EN",
+  "mass_kg": 70.0,
+  "size": "huge",
+  "aliases": [
+   "Komodo monitor",
+   "Komodos",
+   "Komodo island monitor",
+   "Komodo island dragon",
+   "Ora"
+  ]
+ },
+ "ptychozoon-kuhli": {
+  "gbif": 11192822,
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 25,
+  "fame": 3,
+  "aliases": [
+   "Gliding gecko",
+   "Kuhl's Flying Gecko",
+   "Kuhl’s Parachute Gecko"
+  ]
+ },
+ "lycodon-laoensis": {
+  "gbif": 5222829,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Laotian wolfsnake",
+   "Laos Wolf Snake"
+  ]
+ },
+ "coluber-jugularis": {
+  "gbif": 2457232,
+  "diet": "carnivore",
+  "sitelinks": 1,
+  "fame": 3,
+  "aliases": [
+   "Black Whip Snake"
+  ]
+ },
+ "mauremys-annamensis": {
+  "gbif": 2443412,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 27,
+  "fame": 3,
+  "status": "CR",
+  "aliases": [
+   "Annam leaf turtle",
+   "Annam Pond Turtle",
+   "Guangxi Thread Turtle",
+   "Stripeneck Turtle",
+   "Vietnamese Pond Turtle"
+  ]
+ },
+ "dermochelys-coriacea": {
+  "gbif": 9789983,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 74,
+  "fame": 1,
+  "status": "VU",
+  "aliases": [
+   "Pacific leatherback sea turtle",
+   "Blue Sea Turtle",
+   "Coffin-back",
+   "Coffin-back Turtle",
+   "Coffinback Turtle",
+   "Leather-back Turtle"
+  ]
+ },
+ "gambelia-sila": {
+  "gbif": 5227128,
+  "diet": "carnivore",
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "EN",
+  "aliases": [
+   "Blunt-nosed leopard lizard",
+   "Bluntnose (Blunt-nosed) Leopard Lizard",
+   "Bluntnose Leopard Lizard",
+   "San Joaquin Leopard Lizard"
+  ]
+ },
+ "geochelone-pardalis": {
+  "gbif": 2441757,
+  "diet": "herbivore",
+  "aliases": [
+   "Eastern Leopard Tortoise",
+   "Western Leopard Tortoise",
+   "northern leopard tortoise"
+  ]
+ },
+ "furcifer-minor": {
+  "family": "Chamaeleonidae",
+  "gbif": 5221986,
+  "diet": "insectivore",
+  "habitat": [
+   "forest"
+  ],
+  "activity": "diurnal",
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "EN",
+  "aliases": [
+   "Minor’s chameleon"
+  ]
+ },
+ "platysaurus-guttatus": {
+  "family": "Cordylidae",
+  "gbif": 5227140,
+  "diet": "insectivore",
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Dwarf Flat Lizard"
+  ]
+ },
+ "macrovipera-lebetina": {
+  "gbif": 2444716,
+  "diet": "carnivore",
+  "sitelinks": 35,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Blunt-nosed Viper",
+   "Kufi",
+   "Lebanese (Levant) Viper",
+   "Lebetine Viper",
+   "Levant viper",
+   "West-Asian Blunt-Nosed Viper"
+  ]
+ },
+ "norops-pentaprion": {
+  "gbif": 2467720,
+  "diet": "insectivore",
+  "habitat": [
+   "forest"
+  ],
+  "activity": "diurnal",
+  "sitelinks": 4,
+  "fame": 3
+ },
+ "causus-lichtensteinii": {
+  "gbif": 2443896,
+  "diet": "carnivore",
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Forest Night Adder"
+  ]
+ },
+ "morethia-ruficauda": {
+  "family": "Scincidae",
+  "gbif": 2463719,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 11,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Lined firetail skink"
+  ]
+ },
+ "sternotherus-minor": {
+  "gbif": 5220395,
+  "continents": [
+   "North America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Eastern Loggerhead Musk Turtle",
+   "Stripe-necked Musk Turtle"
+  ]
+ },
+ "ahaetullla-nasuta": {
+  "scientific_name": "Ahaetulla nasuta",
+  "genus": "Ahaetulla",
+  "species": "nasuta",
+  "gbif": 2453329,
+  "diet": "carnivore",
+  "aliases": [
+   "Green Vine Snake",
+   "Long-nosed Whip Snake"
+  ]
+ },
+ "tetradactylus-tetradactylus": {
+  "family": "Gerrhosauridae",
+  "gbif": 2451567,
+  "diet": "omnivore",
+  "sitelinks": 10,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Cape Long-tailed Seps",
+   "Longtail Whip Lizard"
+  ]
+ },
+ "elapsoidea-loveridgei": {
+  "gbif": 9583449,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 7,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "East African Garter Snake",
+   "Loveridge's Garter Snake"
+  ]
+ },
+ "erymnochelys-madagascariensis": {
+  "gbif": 2442800,
+  "diet": "herbivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 28,
+  "fame": 2,
+  "status": "CR",
+  "aliases": [
+   "Madagascan Big-headed Turtle",
+   "Madagascar Sideneck Turtle"
+  ]
+ },
+ "phelsuma-madagascariensis": {
+  "gbif": 2447419,
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 23,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Common Madagascar Day Gecko",
+   "Madagascar Giant Day Gecko"
+  ],
+  "notes": "Phelsuma madagascariensis is a species of day gecko that lives in Madagascar."
+ },
+ "zonosaurus-madagascariensis": {
+  "family": "Gerrhosauridae",
+  "gbif": 9118215,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "omnivore",
+  "sitelinks": 16,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Madagascar Plated Lizard"
+  ]
+ },
+ "acrantophis-madagascariensis": {
+  "family": "Boidae",
+  "gbif": 2465139,
+  "diet": "carnivore",
+  "sitelinks": 24,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Madagascar Boa",
+   "Malagasy Ground Boa"
+  ]
+ },
+ "cuora-amboinensis": {
+  "gbif": 2443521,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "EN",
+  "aliases": [
+   "South Asian box turtle",
+   "Southeast Asian Box Turtle"
+  ]
+ },
+ "calloselasma-rhodostoma": {
+  "gbif": 2443815,
+  "diet": "carnivore",
+  "sitelinks": 28,
+  "fame": 2,
+  "status": "LC"
+ },
+ "malayemys-subtrijuga": {
+  "gbif": 2443486,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "NT",
+  "aliases": [
+   "(Malayan) Snail-eating Turtle",
+   "Mekong Snail-eating Turtle"
+  ]
+ },
+ "calumma-malthe": {
+  "family": "Chamaeleonidae",
+  "gbif": 2448938,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "insectivore",
+  "habitat": [
+   "forest"
+  ],
+  "activity": "diurnal",
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Malthe's Green-eared Chameleon",
+   "Yellow-green Chameleon"
+  ]
+ },
+ "boiga-dendrophila": {
+  "gbif": 9792907,
+  "diet": "carnivore",
+  "sitelinks": 34,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Gold-ringed Cat Snake",
+   "Mangrove Cat Snake",
+   "Mangrove Snake/Golden Ringed Cat Snake",
+   "Ularburong"
+  ]
+ },
+ "micrurus-multifasciatus": {
+  "gbif": 5226990,
+  "diet": "carnivore",
+  "sitelinks": 13,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Costa Rican gargantilla [hertwigi]",
+   "Gargantilla",
+   "Panama gargantilla [multifasciatus]"
+  ]
+ },
+ "delma-australus": {
+  "gbif": 2472783,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "insectivore",
+  "aliases": [
+   "Australian scalyfoot",
+   "Marble-faced Delma"
+  ]
+ },
+ "oedura-marmorata": {
+  "gbif": 2445674,
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 7,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Northern Marbled Velvet Gecko"
+  ]
+ },
+ "testudo-marginata": {
+  "gbif": 2441502,
+  "diet": "herbivore",
+  "sitelinks": 31,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Dwarf marginated tortoise",
+   "Dwarf marginated tortoise (weissingeri)",
+   "Margined Tortoise"
+  ]
+ },
+ "amblyrhynchus-cristatus": {
+  "gbif": 5224602,
+  "diet": "herbivore",
+  "activity": "diurnal",
+  "sitelinks": 55,
+  "fame": 1,
+  "status": "VU",
+  "aliases": [
+   "Galápagos marine iguana",
+   "Galapagos marine iguana",
+   "sea iguana",
+   "saltwater iguana",
+   "Fernandina Marine Iguana"
+  ]
+ },
+ "sistrurus-catenatus": {
+  "gbif": 9223124,
+  "diet": "carnivore",
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Eastern Massasauga Rattlesnake",
+   "Black massasauga",
+   "Eastern Massasauga"
+  ]
+ },
+ "chelus-fimbriatus": {
+  "gbif": 2441927,
+  "continents": [
+   "South America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 44,
+  "fame": 2,
+  "aliases": [
+   "mata mata turtle",
+   "mata-mata",
+   "Chelus fimbriata",
+   "Amazon Mata Mata",
+   "Amazon Mata-mata",
+   "Amazonian Mata Mata"
+  ],
+  "notes": "Matamata is a town in Waikato, New Zealand. It is located near the base of the Kaimai Ranges, and is a thriving farming area known for Thoroughbred horse breeding and training pursuits."
+ },
+ "telescopus-fallax": {
+  "gbif": 2457466,
+  "diet": "carnivore",
+  "sitelinks": 35,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Cat Snake",
+   "European Cat Snake",
+   "European Catsnake",
+   "Soosan Snake"
+  ]
+ },
+ "podarcis-perspicillata": {
+  "family": "Lacertidae",
+  "gbif": 2468694,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "aliases": [
+   "Moroccan Rock Lizard"
+  ]
+ },
+ "oplurus-cyclurus": {
+  "gbif": 5843905,
+  "diet": "insectivore",
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Merrem's Madagascar Swift"
+  ]
+ },
+ "heloderma-horridum": {
+  "gbif": 2460820,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "desert"
+  ],
+  "sitelinks": 39,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Beaded lizard"
+  ]
+ },
+ "loxocemus-bicolor": {
+  "gbif": 2448616,
+  "diet": "carnivore",
+  "sitelinks": 32,
+  "fame": 2,
+  "status": "LC"
+ },
+ "staurotypus-triporcatus": {
+  "gbif": 5960971,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "NT",
+  "aliases": [
+   "Mexican Musk Turtle",
+   "Northern Giant Musk Turtle"
+  ]
+ },
+ "charina-trivirgata": {
+  "family": "Boidae",
+  "gbif": 2465153,
+  "diet": "carnivore",
+  "aliases": [
+   "Baja rosy boa",
+   "Rosy Boa",
+   "Three-lined Boa"
+  ]
+ },
+ "lampropeltis-triangulum": {
+  "gbif": 5224503,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 30,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "milksnake",
+   "Central Plains Milksnake [gentilis]",
+   "Eastern Milk Snake",
+   "Eastern Milksnake",
+   "Louisiana Milksnake [amaura]",
+   "Mexican Milksnake [annulata]"
+  ]
+ },
+ "crotalus-scutulatus": {
+  "gbif": 2444480,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 24,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Green Rattlesnake",
+   "Mohave Rattlesnake",
+   "scutulatus"
+  ]
+ },
+ "eumeces-egregius": {
+  "family": "Scincidae",
+  "gbif": 4287453,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 1,
+  "fame": 3
+ },
+ "atractaspis-engaddensis": {
+  "gbif": 2472570,
+  "diet": "carnivore",
+  "sitelinks": 16,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Israeli burrowing asp",
+   "Israeli Mole Viper",
+   "Palestine Burrowing Asp"
+  ]
+ },
+ "naja-kaouthia": {
+  "gbif": 2470368,
+  "diet": "carnivore",
+  "sitelinks": 32,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Monocellate Cibra",
+   "Monocled Cobra/Monocellate Cobra"
+  ]
+ },
+ "malpolon-monspessulanus": {
+  "family": "Psammophiidae",
+  "gbif": 8796529,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 31,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Culebra bastarda",
+   "Western Montpellier Snake"
+  ]
+ },
+ "macrovipera-mauritanica": {
+  "gbif": 5789511,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "carnivore"
+ },
+ "uromastyx-acanthinura": {
+  "family": "Agamidae",
+  "gbif": 2466109,
+  "diet": "herbivore",
+  "habitat": [
+   "desert"
+  ],
+  "activity": "diurnal",
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "NT",
+  "aliases": [
+   "Dabba mastigure",
+   "North African Spiny-tailed Lizard",
+   "North African Thorny Tailed Lizard",
+   "North-African Mastigure"
+  ]
+ },
+ "chironius-monticola": {
+  "gbif": 2457327,
+  "continents": [
+   "South America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 13,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Jueteadora Verde"
+  ]
+ },
+ "lepidodactylus-lugubris": {
+  "gbif": 9164170,
+  "continents": [
+   "Australia",
+   "North America",
+   "South America"
+  ],
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 27,
+  "fame": 3,
+  "status": "LC",
+  "mass_kg": 0.0014,
+  "size": "tiny",
+  "aliases": [
+   "Common Smooth-scaled Gecko",
+   "Mangrove Smooth-scaled Gecko",
+   "Morning gecko",
+   "Prehensile-tailed Lizard",
+   "Sad Gecko"
+  ]
+ },
+ "heliobolus-lugubris": {
+  "family": "Lacertidae",
+  "gbif": 2469620,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Black and Yellow Sand Lizard",
+   "Bushveld Lizard"
+  ]
+ },
+ "crocodylus-palustris": {
+  "gbif": 2441350,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 60,
+  "fame": 1,
+  "status": "VU",
+  "aliases": [
+   "Mugger crocodile",
+   "Marsh crocodile",
+   "Broad-snouted Crocodile",
+   "Indian Crocodile",
+   "Indian Swamp Crocodile",
+   "Indus Crocodile"
+  ]
+ },
+ "clelia-clelia": {
+  "gbif": 8876700,
+  "continents": [
+   "North America",
+   "South America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Black Mussurana",
+   "Common Mussurana",
+   "Windward Cribo"
+  ]
+ },
+ "macrelaps-microlepidotus": {
+  "family": "Atractaspididae",
+  "gbif": 2472748,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 16,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Kwazulu-Natal Black Snake"
+  ]
+ },
+ "rhacodactylus-auriculatus": {
+  "gbif": 2446599,
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Gargoyle Gecko",
+   "Gecko gigante de cabeça nodosa",
+   "Knob-headed Giant Gecko",
+   "New Caledonian Bumpy Gecko"
+  ]
+ },
+ "cerberus-rynchops": {
+  "gbif": 9388716,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 26,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Dog-faced water snake",
+   "Asian Bockadam",
+   "Bockadam Snake",
+   "South Asian Bockadam"
+  ]
+ },
+ "candoia-aspera": {
+  "family": "Boidae",
+  "gbif": 2465247,
+  "diet": "carnivore",
+  "sitelinks": 18,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "New Guinea Viper Boa",
+   "Viper Boa"
+  ]
+ },
+ "crocodylus-niloticus": {
+  "gbif": 2441341,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 83,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "African crocodile",
+   "Malagasy Crocodile",
+   "Mamba"
+  ]
+ },
+ "varanus-niloticus": {
+  "gbif": 2470656,
+  "diet": "carnivore",
+  "activity": "diurnal",
+  "sitelinks": 47,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Water leguaan",
+   "Varanus (Polydaedalus) niloticus",
+   "Common Water Monitor",
+   "Leguan",
+   "Nile monitor lizard",
+   "Ornate monitor"
+  ]
+ },
+ "trionyx-triunguis": {
+  "gbif": 5960976,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 27,
+  "fame": 3,
+  "status": "VU",
+  "aliases": [
+   "African Soft-shelled Turtle",
+   "African Softshell Turtle",
+   "Nile Soft-shelled Turtle"
+  ]
+ },
+ "diplodactylus-ciliaris": {
+  "gbif": 8982716,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "aliases": [
+   "Spiny-tailed Gecko"
+  ]
+ },
+ "nerodia-sipedon": {
+  "family": "Colubridae",
+  "gbif": 5223334,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Common Watersnake",
+   "Lake Erie Water Snake"
+  ]
+ },
+ "lerista-bipes": {
+  "family": "Scincidae",
+  "gbif": 2464715,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "North-western sandslider"
+  ]
+ },
+ "uromastyx-ocellata": {
+  "family": "Agamidae",
+  "gbif": 2466180,
+  "diet": "herbivore",
+  "habitat": [
+   "desert"
+  ],
+  "activity": "diurnal",
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Ocellated spinytail",
+   "Eyed Dabb Lizard"
+  ]
+ },
+ "cercosaura-ocellata": {
+  "gbif": 8399587,
+  "continents": [
+   "South America"
+  ],
+  "diet": "insectivore",
+  "sitelinks": 13,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Blunt-scaled Spectacled Lizard",
+   "Ocellated tegus"
+  ]
+ },
+ "lepidochelys-olivacea": {
+  "gbif": 2442153,
+  "continents": [
+   "Africa",
+   "Australia",
+   "North America",
+   "South America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 50,
+  "fame": 1,
+  "status": "VU",
+  "aliases": [
+   "Pacific ridley sea turtle",
+   "Pacific ridley turtle",
+   "Olive ridley sea turtle",
+   "Bastard Sea Turtle",
+   "Olive Ridley",
+   "Olive Ridley Seaturtle"
+  ]
+ },
+ "aipysurus-laevis": {
+  "family": "Elapidae",
+  "gbif": 2450131,
+  "diet": "carnivore",
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Olive Sea Snake",
+   "Olive Sea Snake, Olive-Brown Sea Snake",
+   "Olive-brown Seasnake"
+  ]
+ },
+ "metlapilcoatlus-olmec": {
+  "gbif": 11183450,
+  "diet": "carnivore",
+  "sitelinks": 2,
+  "fame": 3,
+  "aliases": [
+   "Olmecan Jumping Pitviper",
+   "Olmecan Pit Viper",
+   "Víbora Olmeca"
+  ]
+ },
+ "crocodylus-intermedius": {
+  "gbif": 2441344,
+  "continents": [
+   "South America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 47,
+  "fame": 1,
+  "status": "CR",
+  "notes": "The Orinoco crocodile is a critically endangered crocodile which can only be found in the Orinoco river basin in Venezuela and Colombia."
+ },
+ "terrapene-ornata-ornata": {
+  "gbif": 2443168,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 6,
+  "fame": 3,
+  "aliases": [
+   "Western Box Turtle"
+  ]
+ },
+ "hydrophis-ornatus": {
+  "family": "Elapidae",
+  "gbif": 5789639,
+  "continents": [
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Ornate reef sea snake",
+   "Ornate Reef Seasnake",
+   "Ornate Sea Snake",
+   "Reef Sea Snake, Ornate Sea Snake"
+  ]
+ },
+ "trachemys-ornata": {
+  "gbif": 8572726,
+  "continents": [
+   "North America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 13,
+  "fame": 3,
+  "status": "VU",
+  "aliases": [
+   "Painted Turtle"
+  ]
+ },
+ "oligosoma-otagense": {
+  "family": "Scincidae",
+  "gbif": 2461992,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "EN"
+ },
+ "callagur-borneoensis": {
+  "gbif": 5789403,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "aliases": [
+   "Biuku",
+   "Painted Batagur",
+   "Saw-jawed Terrapin",
+   "Saw-jawed Turtle",
+   "Three-striped Batagur"
+  ]
+ },
+ "chrysemys-picta": {
+  "gbif": 2443133,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 42,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Eastern Painted Turtle",
+   "Northern Painted Turtle",
+   "Painted Terrapin"
+  ]
+ },
+ "chrysopelea-paradisi": {
+  "family": "Colubridae",
+  "gbif": 2457115,
+  "diet": "carnivore",
+  "sitelinks": 28,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "(Paradise Flying Snake",
+   "Garden Flying Snake",
+   "Paradise Tree Snake"
+  ]
+ },
+ "chelodina-parkeri": {
+  "family": "Chelidae",
+  "gbif": 2441958,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "NT",
+  "aliases": [
+   "Parker's Snake-necked Turtle",
+   "Parker's snakeneck turtle",
+   "Parkers snake-necked turtle"
+  ]
+ },
+ "calumma-parsonii": {
+  "gbif": 2448847,
+  "diet": "insectivore",
+  "habitat": [
+   "forest"
+  ],
+  "activity": "diurnal",
+  "sitelinks": 32,
+  "fame": 2,
+  "status": "NT",
+  "aliases": [
+   "Parson’s chameleon",
+   "Chamaeleo parsonii"
+  ]
+ },
+ "sceloporus-melanorhinus": {
+  "gbif": 2451225,
+  "continents": [
+   "North America"
+  ],
+  "diet": "insectivore",
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Black-nosed Lizard",
+   "Southern Black-nosed Lizard"
+  ]
+ },
+ "podarcis-peloponnesiacus": {
+  "family": "Lacertidae",
+  "gbif": 2469022,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC"
+ },
+ "varanus-giganteus": {
+  "gbif": 2470739,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "activity": "diurnal",
+  "sitelinks": 39,
+  "fame": 2,
+  "status": "LC",
+  "notes": "The perentie is a species of monitor lizard. It is one of the largest living lizards, after the Komodo dragon, Asian water monitor, and the crocodile monitor."
+ },
+ "bitis-peringueyi": {
+  "gbif": 2444888,
+  "diet": "carnivore",
+  "sitelinks": 24,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Peringuey's adder",
+   "Peringuey's desert adder",
+   "sidewinding adder",
+   "Dwarf Puff Adder",
+   "Side-winding Adder"
+  ]
+ },
+ "trapelus-persicus": {
+  "gbif": 5225921,
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 3,
+  "fame": 3,
+  "aliases": [
+   "Anderson's Agama",
+   "Baluch ground agama",
+   "Olivier’s (Horny-scaled) Agama",
+   "Persia Agama (blanfordi)",
+   "Persian Ground Agama"
+  ]
+ },
+ "pseudocerastes-persicus": {
+  "gbif": 2443833,
+  "diet": "carnivore",
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Perisan Horned Viper"
+  ]
+ },
+ "zamenis-persicus": {
+  "gbif": 2458397,
+  "diet": "carnivore",
+  "sitelinks": 17,
+  "fame": 3
+ },
+ "heosemys-leytensis": {
+  "gbif": 2443607,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "aliases": [
+   "Leyte Pond Turtle",
+   "Palawan Forest Turtle",
+   "Philippine Pond Turtle"
+  ]
+ },
+ "naja-philippinensis": {
+  "gbif": 2470313,
+  "diet": "carnivore",
+  "sitelinks": 30,
+  "fame": 2,
+  "status": "NT",
+  "aliases": [
+   "Northern Philippine Cobra",
+   "Philippine Cobra",
+   "Philippine Common Cobra"
+  ]
+ },
+ "tantilla-nigriceps": {
+  "gbif": 2456526,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Great Plains Black-headed Snake",
+   "Plains Blackhead Snake"
+  ]
+ },
+ "geochelone-yniphora": {
+  "gbif": 2441673,
+  "diet": "herbivore",
+  "aliases": [
+   "Angonoka Tortoise",
+   "Madagascan Plowshare Tortoise",
+   "Madagascar Angulated Tortoise",
+   "Madagascar Tortoise",
+   "Plowshare Tortoise",
+   "Angonoka"
+  ]
+ },
+ "crotalus-viridis": {
+  "gbif": 8945077,
+  "diet": "carnivore",
+  "sitelinks": 28,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "western rattlesnake",
+   "Great Plains rattlesnake",
+   "Green Prairie Rattlesnake",
+   "Viridis"
+  ]
+ },
+ "diadophis-punctatus": {
+  "family": "Colubridae",
+  "gbif": 8763701,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 25,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Ring-necked Snake",
+   "Ringneck Snake",
+   "Southern Ringneck Snake"
+  ]
+ },
+ "aeluroscalabotes-felinus": {
+  "gbif": 2445949,
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 28,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Cat Gecko",
+   "Malaysian Cat Eye Gecko"
+  ]
+ },
+ "chilabothrus-inornatus": {
+  "family": "Boidae",
+  "gbif": 2465219,
+  "diet": "carnivore",
+  "sitelinks": 2,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Yellow Tree Boa"
+  ]
+ },
+ "varanus-gilleni": {
+  "gbif": 2470711,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "activity": "diurnal",
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Pygmy Mulga Goanna",
+   "Varanus (Odatria) gilleni",
+   "Pigmy mulga monitor",
+   "Stripe-tailed Goanna"
+  ]
+ },
+ "sistrurus-miliarius": {
+  "gbif": 2444222,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Pigmy Rattlesnake"
+  ]
+ },
+ "sibon-sanniolus": {
+  "family": "Colubridae",
+  "gbif": 2458259,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 13,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Sibon sanniola",
+   "Pigmy Snail Sucker"
+  ]
+ },
+ "regina-septemvittata": {
+  "family": "Colubridae",
+  "gbif": 5222701,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Queensnake"
+  ]
+ },
+ "crotalus-aquilus": {
+  "gbif": 2444369,
+  "diet": "carnivore",
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Queretaro dusky rattlesnake",
+   "Queretaran Dusky Rattlesnake",
+   "Querétaro dusky rattlesnake"
+  ]
+ },
+ "liolaemus-rabinoi": {
+  "gbif": 2460488,
+  "diet": "insectivore",
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "CR",
+  "aliases": [
+   "Rabino's Tree Iguana"
+  ]
+ },
+ "lacerta-raddei": {
+  "continents": [
+   "Europe"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "aliases": [
+   "Eurasian Green Lizards",
+   "Lacertas"
+  ]
+ },
+ "astrochelys-radiata": {
+  "gbif": 2441666,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "herbivore",
+  "sitelinks": 36,
+  "fame": 2,
+  "status": "CR",
+  "aliases": [
+   "Rayed Tortoise"
+  ]
+ },
+ "cnemidophorus-lemniscatus": {
+  "family": "Teiidae",
+  "gbif": 5227564,
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Rainbow Whiptail",
+   "South American Whiptail"
+  ]
+ },
+ "farancia-erytrogramma": {
+  "gbif": 11255885,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC"
+ },
+ "enhydris-enhydris": {
+  "gbif": 5224383,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Rainbow Mud Snake",
+   "Common Smooth Water Snake",
+   "Paina shap",
+   "Smooth Water Snake",
+   "Striped Water Snake"
+  ]
+ },
+ "eremias-velox": {
+  "family": "Lacertidae",
+  "gbif": 2468889,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 18,
+  "fame": 3,
+  "status": "LC",
+  "mass_kg": 0.0086,
+  "size": "tiny",
+  "aliases": [
+   "Central Asian Racerunner",
+   "Rapid Fringe-Toed Lizard",
+   "Rapid fringetoed lizard"
+  ]
+ },
+ "kinosternon-carinatus": {
+  "gbif": 5220394,
+  "continents": [
+   "North America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "aliases": [
+   "Keeled Musk Turtle",
+   "Razor-backed Musk Turtle"
+  ]
+ },
+ "pantherophis-guttatus": {
+  "gbif": 2455615,
+  "diet": "carnivore",
+  "sitelinks": 41,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Elaphe guttata",
+   "Cobra do milho",
+   "Corn Snake",
+   "Cornsnake",
+   "Eastern Corn Snake",
+   "Red Cornsnake"
+  ]
+ },
+ "crotalus-ruber": {
+  "gbif": 2444393,
+  "diet": "carnivore",
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Red Rattlesnake"
+  ]
+ },
+ "masticophis-flagellum": {
+  "gbif": 8433585,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Coachwhip",
+   "Common Coachwhip",
+   "San Joaquin Coachwhip"
+  ]
+ },
+ "rhinemys-rufipes": {
+  "gbif": 2441940,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "NT",
+  "aliases": [
+   "Red Turtle",
+   "Red-footed Amazon Side-necked Turtle",
+   "Red-footed Sideneck Turtle",
+   "William’s Toadhead Turtle"
+  ]
+ },
+ "pseudemys-rubriventris": {
+  "gbif": 9601519,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "NT",
+  "aliases": [
+   "Northern red-bellied cooter",
+   "American red-bellied turtle",
+   "Eastern Redbelly Turtle",
+   "Northern Red-bellied Turtle",
+   "Northern Redbelly Cooter",
+   "Northern Redbelly Turtle"
+  ]
+ },
+ "trachemys-scripta": {
+  "gbif": 2443002,
+  "continents": [
+   "Europe",
+   "North America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 34,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Yellow-bellied slider turtle",
+   "Pond slider",
+   "Common Slider",
+   "Common slider turtle",
+   "Red-eared Terrapin",
+   "Slider"
+  ]
+ },
+ "rhabdophis-subminiatus": {
+  "family": "Colubridae",
+  "gbif": 8904282,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC"
+ },
+ "ctenotus-pulchellus": {
+  "family": "Scincidae",
+  "gbif": 2462235,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 11,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Pretty Ctenotus"
+  ]
+ },
+ "thamnophis-sirtalis": {
+  "family": "Colubridae",
+  "gbif": 2457522,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 30,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "common gartersnake",
+   "Common Garter Snake",
+   "Garden Snake",
+   "Lowe's Garter Snake"
+  ]
+ },
+ "micrurus-mipartitus": {
+  "gbif": 5226883,
+  "continents": [
+   "South America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Popayan coral snake [popayanensis]",
+   "Red-tailed coralsnake",
+   "Roze’s Coral snake"
+  ]
+ },
+ "phrynosoma-solare": {
+  "gbif": 5222466,
+  "diet": "insectivore",
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC"
+ },
+ "ceratophora-stoddartii": {
+  "family": "Agamidae",
+  "gbif": 5225892,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "EN",
+  "aliases": [
+   "Mountain Horned Agama",
+   "Rhino Horn Lizard"
+  ]
+ },
+ "cyclura-cornuta": {
+  "gbif": 5960674,
+  "diet": "herbivore",
+  "activity": "diurnal",
+  "sitelinks": 35,
+  "fame": 2,
+  "status": "EN",
+  "aliases": [
+   "Hispaniolan Rhinoceros Iguana",
+   "Hispaniolan Rock Iguana",
+   "Horned Ground Iguana",
+   "Horned Iguana",
+   "Rhinoceros Rock Iguana"
+  ]
+ },
+ "bitis-nasicornis": {
+  "gbif": 2444873,
+  "diet": "carnivore",
+  "sitelinks": 29,
+  "fame": 2,
+  "status": "VU",
+  "aliases": [
+   "African Nose-horned Adder"
+  ]
+ },
+ "crotalus-willardi": {
+  "gbif": 2444415,
+  "diet": "carnivore",
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "New Mexican Ridge-nosed Rattlesnake",
+   "willardi"
+  ]
+ },
+ "lystrophis-semicinctus": {
+  "family": "Colubridae",
+  "gbif": 7778277,
+  "continents": [
+   "South America"
+  ],
+  "diet": "carnivore",
+  "aliases": [
+   "Banded Hognose Snake",
+   "Tricolor Hognose Snake"
+  ]
+ },
+ "graptemys-oculifera": {
+  "gbif": 2443106,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "VU",
+  "aliases": [
+   "Ringed Map Turtle",
+   "ringed sawback turtle"
+  ]
+ },
+ "boulengernia-annulata": {
+  "gbif": 2470378,
+  "diet": "carnivore"
+ },
+ "pseudemys-gorzugi": {
+  "gbif": 2442831,
+  "continents": [
+   "North America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "NT",
+  "aliases": [
+   "Western River Cooter"
+  ]
+ },
+ "pseudemys-concinna": {
+  "gbif": 8898408,
+  "continents": [
+   "North America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 26,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Eastern River Cooter",
+   "Florida Cooter [floridana]",
+   "Suwannee Cooter",
+   "Suwannee River Cooter [suwanniensis]"
+  ]
+ },
+ "chelodina-mccordi": {
+  "family": "Chelidae",
+  "gbif": 2441956,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 27,
+  "fame": 3,
+  "status": "CR",
+  "aliases": [
+   "McCord's Snake-necked Turtle",
+   "McCord's Snakeneck Turtle",
+   "Rote Snake-necked Turtle",
+   "Roti Island Snake-necked Turtle",
+   "Timor-Leste Snake-necked Turtle"
+  ]
+ },
+ "gerrhosaurus-major": {
+  "family": "Gerrhosauridae",
+  "gbif": 9299909,
+  "diet": "omnivore",
+  "sitelinks": 25,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Gerrozaur główny",
+   "Broadley's Rough-scaled Plated Lizard",
+   "Broadley’s Rough-scaled Plated Lizard",
+   "Great Plated Lizard",
+   "Round-nosed Plated Lizard",
+   "Sudan Plated Lizard"
+  ]
+ },
+ "varanus-rudicollis": {
+  "gbif": 2470763,
+  "diet": "carnivore",
+  "activity": "diurnal",
+  "sitelinks": 23,
+  "fame": 3,
+  "status": "DD",
+  "aliases": [
+   "Roughneck Monitor Lizard",
+   "Varanus",
+   "Black Roughneck Monitor"
+  ]
+ },
+ "charina-bottae": {
+  "family": "Boidae",
+  "gbif": 5225695,
+  "diet": "carnivore",
+  "sitelinks": 29,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "northern rubber boa",
+   "Rubber Boa",
+   "Southern Rubber Boa"
+  ]
+ },
+ "hemidactylus-flaviviridis": {
+  "family": "Gekkonidae",
+  "gbif": 5960045,
+  "continents": [
+   "Africa",
+   "Asia"
+  ],
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Yellow-bellied house gecko",
+   "Yellow Green House Gecko",
+   "Common House Lizard",
+   "Northern House Gecko",
+   "Tiktiki",
+   "Yellow-belly gecko"
+  ],
+  "notes": "Hemidactylus flaviviridis is a species of gecko. It is known as the yellow-belly gecko or northern house gecko."
+ },
+ "daboia-russelii": {
+  "gbif": 8602156,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 45,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "russell's viper",
+   "Russel's Viper",
+   "Russell’s Viper",
+   "Western Russel’s Viper"
+  ]
+ },
+ "hydrosaurus-amboinensis": {
+  "family": "Agamidae",
+  "gbif": 5226078,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 26,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "(Amboina) Sailfin Lizard",
+   "Amboina Sailfin Lizard"
+  ]
+ },
+ "crocodylus-porosus": {
+  "gbif": 2441333,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 83,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "estuarine crocodile",
+   "Indo-Pacific crocodile",
+   "marine crocodile",
+   "sea crocodile",
+   "saltie",
+   "Far East Salt Water Crocodile"
+  ]
+ },
+ "lacerta-agilis": {
+  "gbif": 6159223,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 53,
+  "fame": 1,
+  "status": "LC",
+  "mass_kg": 0.011,
+  "size": "tiny",
+  "notes": "The sand lizard is a lacertid lizard. There are several subspecies, including L."
+ },
+ "varanus-gouldii": {
+  "gbif": 8875670,
+  "diet": "carnivore",
+  "activity": "diurnal",
+  "sitelinks": 31,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Sand goanna",
+   "bungarra",
+   "Gould's Goanna",
+   "Gould's Monitor"
+  ]
+ },
+ "scincus-scincus": {
+  "gbif": 8961476,
+  "continents": [
+   "Africa",
+   "Asia"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 30,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Common sandfish",
+   "Burrowing Sand Skink",
+   "Common Skink",
+   "Desert Skink",
+   "Egyptian Skink",
+   "Sand Fish"
+  ]
+ },
+ "echis-carinatus": {
+  "gbif": 2443876,
+  "diet": "carnivore",
+  "sitelinks": 43,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Indian saw-scaled viper",
+   "little Indian viper",
+   "Carpet Viper",
+   "Phoorsa",
+   "Sindh Saw-scaled Viper",
+   "Sindh Saw-scaled Viper [sochureki]"
+  ]
+ },
+ "holaspis-guentheri": {
+  "family": "Lacertidae",
+  "gbif": 5226780,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "neon blue-tailed tree lizard"
+  ]
+ },
+ "xenophidion-schaeferi": {
+  "gbif": 2450376,
+  "diet": "carnivore",
+  "sitelinks": 9,
+  "fame": 3,
+  "status": "DD",
+  "aliases": [
+   "Malayan Spine-jawed Snake",
+   "Malayan Spinejaw Snake",
+   "Schäfer's Spiny-jawed Snake"
+  ]
+ },
+ "novoeumeces-schneideri": {
+  "gbif": 9032472,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "aliases": [
+   "Gold Skink",
+   "Orange-tailed Skink",
+   "Orange‐tailed skink",
+   "Schneider's Skink",
+   "Berber Skink"
+  ]
+ },
+ "kinosternon-scorpioides": {
+  "gbif": 2442361,
+  "continents": [
+   "North America",
+   "South America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 20,
+  "fame": 3,
+  "aliases": [
+   "Scorpian mud turtle"
+  ]
+ },
+ "pelusios-sinuatus": {
+  "gbif": 2442335,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 18,
+  "fame": 3,
+  "aliases": [
+   "Serrated hinged terrapin",
+   "(East African) Serrated Turtle",
+   "East African Serrated Mud Turtle",
+   "East African Serrated Turtle"
+  ]
+ },
+ "tiliqua-rugosa": {
+  "gbif": 2462522,
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 29,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Shingleback",
+   "Shingleback skink",
+   "Bobtail lizard",
+   "Bobtail",
+   "Boggi",
+   "Pinecone Lizard"
+  ]
+ },
+ "crocodylus-siamensis": {
+  "gbif": 2441348,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 51,
+  "fame": 1,
+  "status": "CR",
+  "aliases": [
+   "Siamese Freshwater Crocodile"
+  ]
+ },
+ "uta-stansburiana": {
+  "gbif": 2451029,
+  "continents": [
+   "North America"
+  ],
+  "diet": "insectivore",
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Common Side-blotched Lizard"
+  ],
+  "notes": "Side-blotched lizards are lizards of the genus Uta. They are some of the most abundant and commonly observed lizards in the deserts of western North America, known for cycling between three colorized breeding patterns and best described by the common."
+ },
+ "norops-sericeus": {
+  "gbif": 2467609,
+  "continents": [
+   "North America"
+  ],
+  "diet": "insectivore",
+  "habitat": [
+   "forest"
+  ],
+  "activity": "diurnal"
+ },
+ "pseudotrapelus-sinaitus": {
+  "gbif": 9475968,
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "LC"
+ },
+ "scelotes-sexlineatus": {
+  "family": "Scincidae",
+  "gbif": 2461547,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 10,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Striped Dwarf Burrowing Skink"
+  ]
+ },
+ "ophisaurus-attenuatus": {
+  "family": "Anguidae",
+  "gbif": 5226648,
+  "continents": [
+   "North America"
+  ],
+  "diet": "insectivore",
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "LC"
+ },
+ "meroles-anchietae": {
+  "family": "Lacertidae",
+  "gbif": 2469664,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 16,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Anchieta's Dune Lizard",
+   "Anchieta's Sand Lizard",
+   "Anchieta's Shovel-Snouted Lizard",
+   "Shovel-snouted Lizard"
+  ]
+ },
+ "anguis-fragilis": {
+  "gbif": 2468095,
+  "diet": "insectivore",
+  "sitelinks": 76,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "blindworm",
+   "slaw-worm",
+   "hag-worm",
+   "slowworm",
+   "deaf adder",
+   "Common Slowworm"
+  ]
+ },
+ "mesalina-guttulata": {
+  "family": "Lacertidae",
+  "gbif": 2469290,
+  "continents": [
+   "Africa",
+   "Asia"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Desert Lacerta",
+   "Small-spotted Desert Racer"
+  ],
+  "notes": "The small-spotted lizard is a species of lizard. It is found in the following countries: Morocco, Algeria, Tunisia, Libya, Egypt, Sinai, Israel, Saudi Arabia, Iran, India, S."
+ },
+ "apalone-mutica": {
+  "gbif": 2442712,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Gulf Coast Smooth Softshell Turtle",
+   "Midland Smooth Softshell Turtle",
+   "Smooth Softshell Turtle",
+   "Smooth Softshelled Turtle"
+  ]
+ },
+ "ophisops-elegans": {
+  "family": "Lacertidae",
+  "gbif": 2469702,
+  "continents": [
+   "Asia",
+   "Europe"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Snake-eyed Lacertid"
+  ]
+ },
+ "corucia-zebrata": {
+  "gbif": 2462499,
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 30,
+  "fame": 2,
+  "status": "NT",
+  "aliases": [
+   "prehensile tailed skink",
+   "Monkey Skink",
+   "Monkey-tailed Skink",
+   "Prehensile-tailed Skink",
+   "Solomon Island Prehensile-tailed Skink",
+   "Solomon Islands Skink"
+  ]
+ },
+ "elgaria-multicarinata": {
+  "family": "Anguidae",
+  "gbif": 2468262,
+  "continents": [
+   "North America"
+  ],
+  "diet": "insectivore",
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC"
+ },
+ "homopus-signatus-cafer": {
+  "continents": [
+   "Africa"
+  ],
+  "diet": "herbivore",
+  "aliases": [
+   "Speckled Cape Tortoise",
+   "Speckled Dwarf Tortoise",
+   "Speckled Padloper",
+   "Speckled Tortoise"
+  ]
+ },
+ "homopus-signatus": {
+  "gbif": 11030052,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "herbivore",
+  "sitelinks": 23,
+  "fame": 3,
+  "aliases": [
+   "speckled padloper tortoise",
+   "Speckled Dwarf Tortoise",
+   "Speckled Padloper",
+   "Speckled Tortoise"
+  ]
+ },
+ "bothriopsis-taeniata": {
+  "gbif": 8433859,
+  "diet": "carnivore",
+  "sitelinks": 0,
+  "fame": 3
+ },
+ "crotalus-mitchellii": {
+  "gbif": 2444376,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Crotalus mitchelli",
+   "mitchelli"
+  ]
+ },
+ "caiman-crocodilus": {
+  "family": "Alligatoridae",
+  "gbif": 8953936,
+  "continents": [
+   "North America",
+   "South America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 48,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "white caiman",
+   "common caiman",
+   "speckled caiman",
+   "Common caiman, Spectacled caiman",
+   "Northern Spectacled Caiman"
+  ]
+ },
+ "apalone-spinifera": {
+  "gbif": 2442680,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 26,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Black Spiny Softshell Turtle",
+   "Cuatro Cienegas Softshell",
+   "Guadalupe Spiny Softshell Turtle",
+   "Gulf Coast Spiny Softshell Turtle",
+   "Northern Spiny Softshell Turtle",
+   "Pallid Spiny Softshell Turtle"
+  ]
+ },
+ "varanus-acanthurus": {
+  "gbif": 2470838,
+  "diet": "carnivore",
+  "activity": "diurnal",
+  "sitelinks": 27,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Ackie's dwarf monitor",
+   "Ridge-tailed Monitor",
+   "Ridgetail Monitor",
+   "Yellow Ackie Monitor"
+  ]
+ },
+ "philothamnus-semivariegatus": {
+  "gbif": 2453195,
+  "diet": "carnivore",
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Spotted green snake",
+   "Variegated Bush Snake",
+   "Variegated Green Snake"
+  ]
+ },
+ "geoclemys-hamiltonii": {
+  "gbif": 2443250,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 24,
+  "fame": 3,
+  "status": "EN",
+  "aliases": [
+   "Black Pond Turtle",
+   "Black Pond turtle; Spotted Pond turtle",
+   "Black Spotted Turtle",
+   "Hamilton's Terrapin"
+  ]
+ },
+ "nephrurus-stellatus": {
+  "gbif": 2447737,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 8,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Southern Knob-tailed Gecko",
+   "Starred Knob-tailed Gecko",
+   "Stellate Knob-tail"
+  ]
+ },
+ "oligodon-octolineatus": {
+  "gbif": 5222587,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "(Eight-) Striped Kukri Snake",
+   "Eight-Striped Kukri Snake",
+   "Eight-lined Kukri Snake",
+   "Grace's Kukri Snake"
+  ]
+ },
+ "chitra-chitra": {
+  "gbif": 9081144,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "CR",
+  "aliases": [
+   "Asian Narrow-headed Softshell Turtle",
+   "Nutaphand's Narrowhead Softshell"
+  ]
+ },
+ "leucocephalon-yuwonoi": {
+  "gbif": 2443619,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "CR"
+ },
+ "harpesaurus-beccarii": {
+  "family": "Agamidae",
+  "gbif": 2466084,
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 10,
+  "fame": 3,
+  "status": "DD"
+ },
+ "xenopeltis-unicolor": {
+  "gbif": 7356155,
+  "diet": "carnivore",
+  "sitelinks": 31,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Asian Sunbeam Snake"
+  ]
+ },
+ "oxyuranus-scutellatus": {
+  "gbif": 9043837,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 31,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Coastal Taipan",
+   "Common Taipan",
+   "New Guinea Taipan"
+  ]
+ },
+ "eryx-tataricus": {
+  "family": "Boidae",
+  "gbif": 2465319,
+  "diet": "carnivore",
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Tartar sand boa",
+   "Desert Sand Boa",
+   "Dwarf Sand Boa",
+   "Tartar Sand Boa [tataricus]"
+  ]
+ },
+ "erpoton-tentaculatum": {
+  "scientific_name": "Erpeton tentaculatum",
+  "genus": "Erpeton",
+  "species": "tentaculatum",
+  "gbif": 2455365,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "aliases": [
+   "Arowana snake",
+   "Tentacled Snake"
+  ]
+ },
+ "gopherus-polyphemus": {
+  "gbif": 2441812,
+  "diet": "herbivore",
+  "sitelinks": 27,
+  "fame": 3,
+  "status": "VU",
+  "aliases": [
+   "(Florida) Gopher Tortoise",
+   "Florida gopher tortoise",
+   "Gopher Tortoise"
+  ]
+ },
+ "bachia-panoplia": {
+  "family": "Gymnophthalmidae",
+  "gbif": 5222325,
+  "continents": [
+   "South America"
+  ],
+  "diet": "insectivore",
+  "sitelinks": 10,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Manaus Earless Teju"
+  ]
+ },
+ "hoplodactylus-rakiurae": {
+  "gbif": 6066772,
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 0,
+  "fame": 3,
+  "aliases": [
+   "Harlequin gecko"
+  ]
+ },
+ "moloch-horridus": {
+  "gbif": 2466435,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 49,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "mountain devil",
+   "thorny lizard",
+   "moloch",
+   "thorny dragon"
+  ]
+ },
+ "nucras-tessellata": {
+  "family": "Lacertidae",
+  "gbif": 2469320,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 10,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Banded Sand Lizard",
+   "Striped Sand Lizard",
+   "Striped Sandveld Lizard",
+   "Striped or Banded Sand Lizard",
+   "Western Sandveld Lizard"
+  ]
+ },
+ "crotalus-tigris": {
+  "gbif": 2444355,
+  "diet": "carnivore",
+  "sitelinks": 23,
+  "fame": 3,
+  "status": "LC"
+ },
+ "crotalus-horridus": {
+  "gbif": 2444468,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 29,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "canebrake rattlesnake",
+   "Cane-brake Rattlesnake",
+   "Canebrake",
+   "Timber rattlesnake (atricaudatus)",
+   "cane-brake rattlesnake (atricaudatus)"
+  ]
+ },
+ "goniurosaurus-kuroiwae": {
+  "gbif": 2446415,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 16,
+  "fame": 3,
+  "status": "VU",
+  "aliases": [
+   "Kuroiwa's Ground Gecko",
+   "Kuroiwa's eyelid gecko",
+   "Kuroiwa’s Leopard Gecko",
+   "Okinawan Ground Gecko",
+   "Ryuku Eyelid Gecko",
+   "Ryukyu Eyelid Gecko"
+  ]
+ },
+ "gekko-gecko": {
+  "gbif": 2447367,
+  "continents": [
+   "Asia",
+   "North America"
+  ],
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 50,
+  "fame": 1,
+  "status": "LC",
+  "mass_kg": 0.06,
+  "size": "small",
+  "aliases": [
+   "Gecko Tokay",
+   "Great House Gecko",
+   "Red-spotted Tokay Gecko",
+   "Tokay",
+   "Tokay Gekko",
+   "Tokay gecko, Tokeh-tokeh, Tuctoo"
+  ]
+ },
+ "gonocephalus-liogaster": {
+  "family": "Agamidae",
+  "gbif": 5225847,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "omnivore",
+  "activity": "diurnal",
+  "sitelinks": 13,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Blue-eyed Anglehead Lizard",
+   "Orange-ringed Angle-head Lizard",
+   "Orange-ringed Anglehead Lizard"
+  ]
+ },
+ "spilotes-pullatus": {
+  "gbif": 9195230,
+  "diet": "carnivore",
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "chicken snake",
+   "yellow rat snake",
+   "Spotted Rat Snake",
+   "Tiger Ratsnake",
+   "Tiger Snake",
+   "Tropical Chicken Snake"
+  ]
+ },
+ "crotalus-durissus": {
+  "gbif": 2444433,
+  "diet": "carnivore",
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "South American rattlesnake",
+   "Cascabel Rattlesnake",
+   "Central American Rattlesnake",
+   "Neotropical Rattlesnake",
+   "Yucatan Rattlesnake"
+  ]
+ },
+ "sphenodon-punctatus": {
+  "gbif": 5227650,
+  "diet": "insectivore",
+  "sitelinks": 26,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Sphenodon guntheri",
+   "Beak-head",
+   "Beakhead",
+   "Brothers Island Tuatara",
+   "Cook Strait Tuatara",
+   "Gunther's Tuatara"
+  ],
+  "notes": "The tuatara is a species of reptile endemic to New Zealand. Despite its close resemblance to lizards, it is the only extant member of a distinct lineage, the previously highly diverse order Rhynchocephalia."
+ },
+ "emydocephalus-annulatus": {
+  "family": "Elapidae",
+  "gbif": 2449679,
+  "diet": "carnivore",
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Turtleheaded sea snake",
+   "Eastern Turtle-headed Sea Snake",
+   "Egg-eating Sea Snake",
+   "Ringed Turtlehead Sea Snake",
+   "Turtle-headed Seasnake"
+  ]
+ },
+ "crotalus-pricei": {
+  "gbif": 2444389,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC"
+ },
+ "platemys-platycephala": {
+  "family": "Chelidae",
+  "gbif": 5960988,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 23,
+  "fame": 3,
+  "aliases": [
+   "(Western) Twist-neck Turtle",
+   "Twist-neck Turtle",
+   "Twisted-Neck Turtle",
+   "Twistneck turtle"
+  ]
+ },
+ "neusticurus-bicarinatus": {
+  "family": "Gymnophthalmidae",
+  "gbif": 9513412,
+  "continents": [
+   "South America"
+  ],
+  "diet": "insectivore",
+  "sitelinks": 10,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Two-Faced Neusticurus"
+  ]
+ },
+ "pelusios-upembae": {
+  "gbif": 2442340,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "DD",
+  "aliases": [
+   "Upemba hinged terrapin"
+  ]
+ },
+ "leptodeira-uribei": {
+  "family": "Colubridae",
+  "gbif": 7566014,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 7,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Uribe's Cat-eyed Snake",
+   "Uribe's False Cat-eyed Snake",
+   "Uribe’s Cat-eyed Snake"
+  ]
+ },
+ "lampropeltis-pyromelana": {
+  "gbif": 9089978,
+  "diet": "carnivore",
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Arizona Mountain Kingsnake",
+   "Sonora Mountain King Snake",
+   "Sonoran Mountain Kingsnake"
+  ]
+ },
+ "darevskia-uzzelli": {
+  "family": "Lacertidae",
+  "gbif": 2468866,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "EN",
+  "aliases": [
+   "Uzzell's Lizard"
+  ]
+ },
+ "mesoclemmys-vanderhaegei": {
+  "family": "Chelidae",
+  "gbif": 2442037,
+  "continents": [
+   "South America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "NT",
+  "aliases": [
+   "Southern Toad-headed Turtle",
+   "Vanderhaege's Toad-headed Turtle",
+   "Vanderhaege’s Toadhead Turtle"
+  ]
+ },
+ "micrurus-diastema": {
+  "gbif": 9073302,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Diastema Coral Snake"
+  ]
+ },
+ "tantilla-rubra": {
+  "gbif": 2456422,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 10,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Big Bend Black-headed Snake",
+   "Red Black-headed Snake",
+   "Reddish Black-headed Snake"
+  ]
+ },
+ "emydura-victoriae": {
+  "family": "Chelidae",
+  "gbif": 2441997,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 13,
+  "fame": 3,
+  "aliases": [
+   "Northern Red-faced Turtle",
+   "Victoria shortneck turtle"
+  ]
+ },
+ "natrix-maura": {
+  "family": "Colubridae",
+  "gbif": 6161340,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 29,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Culebra viperina",
+   "Viperine Snake"
+  ]
+ },
+ "tropidolaemus-wagleri": {
+  "gbif": 2443722,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 25,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Wagler's pit vipers",
+   "T. wagleri",
+   "Temple Pitviper",
+   "Wagler's Keeled Green Pit Viper",
+   "Wagler's Pit Viper",
+   "Wagler�s Pit Viper/Temple Pit Viper"
+  ]
+ },
+ "vipera-wagneri": {
+  "gbif": 5789501,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "carnivore",
+  "aliases": [
+   "Wagner's Viper",
+   "ocellate mountain viper"
+  ]
+ },
+ "iguana-delicatissima": {
+  "gbif": 2459655,
+  "continents": [
+   "North America"
+  ],
+  "diet": "herbivore",
+  "activity": "diurnal",
+  "sitelinks": 35,
+  "fame": 2,
+  "status": "CR",
+  "aliases": [
+   "Lesser Antillean iguana",
+   "Antillean Iguana",
+   "Caribbean Iguana",
+   "Lesser Antillean Green Iguana"
+  ]
+ },
+ "pseudonaja-nuchalis": {
+  "gbif": 2450217,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 18,
+  "fame": 3,
+  "status": "DD",
+  "aliases": [
+   "Northern Brown Snake",
+   "Gwardar"
+  ]
+ },
+ "crotalus-atrox": {
+  "gbif": 2444356,
+  "diet": "carnivore",
+  "sitelinks": 36,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Western diamond-backed rattlesnake",
+   "Tortuga Island Rattlesnake",
+   "Western Diamond-back Rattlesnake"
+  ]
+ },
+ "sonora-semiannulata": {
+  "gbif": 2453084,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Common Ground Snake",
+   "Ground Snake",
+   "Groundsnake",
+   "Variable Groundsnake",
+   "Western Groundsnake"
+  ]
+ },
+ "pseudemydura-umbrina": {
+  "family": "Chelidae",
+  "gbif": 2442033,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "CR",
+  "aliases": [
+   "western swamp tortoise",
+   "Short-Necked Tortoise",
+   "Short-necked Turtle",
+   "Western Short-necked Turtle"
+  ]
+ },
+ "trimeresurus-albolabris": {
+  "gbif": 8219807,
+  "diet": "carnivore",
+  "sitelinks": 31,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "White-lipped Pitviper"
+  ]
+ },
+ "tropidophis-melanurus": {
+  "gbif": 8903707,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Cuban Dwarf Boa",
+   "Dusky Dwarf Boa",
+   "Giant Trope",
+   "Wood Dwarf Boa"
+  ]
+ },
+ "clemmys-insculpta": {
+  "gbif": 2443115,
+  "continents": [
+   "North America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 0,
+  "fame": 3,
+  "aliases": [
+   "(North American) Wood Turtle",
+   "Red-legged Tortoise",
+   "Redleg",
+   "Sculptured Tortoise"
+  ]
+ },
+ "phyllodactylus-xanti": {
+  "gbif": 5959812,
+  "continents": [
+   "North America"
+  ],
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 9,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Angel Island leaf-toed gecko",
+   "Las Animas Island Gecko",
+   "Leaf-toed Gecko",
+   "Peninsular Leaf-toed Gecko",
+   "Raza Island Leaf-toed Gecko",
+   "Raza Island Leaf-toed Gecko)"
+  ]
+ },
+ "rafetus-swinhoei": {
+  "gbif": 2442647,
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 35,
+  "fame": 2,
+  "status": "CR",
+  "aliases": [
+   "Swinhoe’s soft shell turtle",
+   "Hoan Kiem Turtle",
+   "Hoàn Kiếm Turtle",
+   "Kim Qui",
+   "Red River Giant Softshell Turtle",
+   "Shanghai Softshell Turtle"
+  ]
+ },
+ "tantilla-yaquia": {
+  "gbif": 2456405,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Yaqui Black-headed Snake",
+   "Yaqui Blackhead Snake",
+   "Yaquia Blackhead Snake"
+  ]
+ },
+ "ailuronyx-trachygaster": {
+  "gbif": 2445848,
+  "diet": "insectivore",
+  "activity": "nocturnal",
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "CR",
+  "aliases": [
+   "Giant Bronze Gecko"
+  ]
+ },
+ "varanus-melinus": {
+  "gbif": 2470767,
+  "diet": "carnivore",
+  "activity": "diurnal",
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "EN",
+  "aliases": [
+   "Quince Monitor",
+   "Varanus",
+   "Banggai Island Monitor"
+  ]
+ },
+ "pelusios-castanoides": {
+  "gbif": 2442327,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Yellowbelly mud turtle",
+   "Yellow-bellied Hinged Terrapin"
+  ]
+ },
+ "pelamis-platurus": {
+  "family": "Elapidae",
+  "gbif": 7674056,
+  "diet": "carnivore",
+  "aliases": [
+   "Golfo Dulce yellow sea snake",
+   "Pelagic Sea Snake",
+   "Yellow-bellied Sea Snake",
+   "Yellow-bellied Seasnake",
+   "Yellowbelly Sea Snake"
+  ]
+ },
+ "uma-rufopunctata": {
+  "gbif": 2451139,
+  "diet": "insectivore",
+  "sitelinks": 6,
+  "fame": 3,
+  "status": "NT",
+  "aliases": [
+   "Uma cowlesi"
+  ]
+ },
+ "cuora-yunnanensis": {
+  "gbif": 2443516,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "CR"
+ },
+ "timon-principes-kurdistanica": {
+  "continents": [
+   "Asia"
+  ],
+  "diet": "insectivore",
+  "activity": "diurnal",
+  "aliases": [
+   "Siirt Lizard"
+  ]
+ },
+ "cycloderma-frenatum": {
+  "gbif": 5220422,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "EN",
+  "aliases": [
+   "Zambezi Flapshell Turtle"
+  ]
+ },
+ "spalerosophis-microlepis": {
+  "gbif": 2458795,
+  "diet": "carnivore",
+  "sitelinks": 9,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Jan's Diadem Snake",
+   "Jan’s diadem snake"
+  ]
+ },
+ "cuora-zhoui": {
+  "gbif": 2443497,
+  "diet": "omnivore",
+  "habitat": [
+   "wetland",
+   "freshwater"
+  ],
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "CR",
+  "aliases": [
+   "Zhou's Box Turtle"
+  ]
+ }
+}

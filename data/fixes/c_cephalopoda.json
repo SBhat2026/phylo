@@ -1,0 +1,257 @@
+{
+ "cirrothauma-murrayi": {
+  "order": "Octopoda",
+  "gbif": 2289790,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 10,
+  "fame": 3,
+  "status": "DD",
+  "aliases": [
+   "Blind Cirrate",
+   "Blind Octopod",
+   "Murray's Cirroctopod",
+   "blind cirrate octopus"
+  ]
+ },
+ "sepia-officinalis": {
+  "gbif": 2290849,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 37,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "European Common Cuttlefish",
+   "cuttlefish"
+  ]
+ },
+ "nautilus-pompilius": {
+  "gbif": 2289202,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 27,
+  "fame": 3,
+  "aliases": [
+   "chambered nautilus",
+   "pearly nautilus",
+   "Emperor nautilus",
+   "Flame Nautilus"
+  ]
+ },
+ "octopus-vulgaris": {
+  "gbif": 2289671,
+  "continents": [
+   "Europe",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 51,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "European Common Octopus",
+   "Kolkrabbi",
+   "Mediterranean Octopus",
+   "Octopus",
+   "common Atlantic octopus",
+   "common European octopus"
+  ]
+ },
+ "vampyroteuthis-infernalis": {
+  "order": "Vampyromorpha",
+  "gbif": 2290924,
+  "diet": "scavenger",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 41,
+  "fame": 2,
+  "aliases": [
+   "Vampire",
+   "vampire squid"
+  ]
+ },
+ "ommastrephes-sagittatus": {
+  "gbif": 2290489,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 0,
+  "fame": 3,
+  "aliases": [
+   "European flying squid",
+   "red squid",
+   "sagittate squid",
+   "sea-arrow"
+  ]
+ },
+ "architeuthis-dux": {
+  "gbif": 2290184,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 34,
+  "fame": 2,
+  "status": "LC",
+  "mass_kg": 272.1554,
+  "size": "huge",
+  "aliases": [
+   "Atlantic giant squid",
+   "giant oceanic squid"
+  ]
+ },
+ "hapalochlaena-lunulata": {
+  "gbif": 2289324,
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Blue-ringed Octopus"
+  ]
+ },
+ "sepiola-rondeleti": {
+  "gbif": 2289171,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "aliases": [
+   "Rondelet's bobtail",
+   "dwarf bobtail",
+   "dwarf bobtail squid",
+   "Mediterranean dwarf cuttlefish"
+  ]
+ },
+ "chiroeuthis-veranyi": {
+  "scientific_name": "Chiroteuthis veranii",
+  "genus": "Chiroteuthis",
+  "species": "veranii",
+  "gbif": 6521521,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "aliases": [
+   "Verany’s long-armed squid"
+  ]
+ },
+ "thaumoctopus-mimicus": {
+  "gbif": 4357171,
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 30,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "George Cloney"
+  ]
+ },
+ "argonauta-argo": {
+  "gbif": 5189614,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 32,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Common Paper Nautilus",
+   "Greater Argonaut",
+   "Greater Paper Nautilus",
+   "Pacific Argonaut"
+  ],
+  "notes": "Argonauta argo, also known as the greater argonaut, is a species of pelagic octopus belonging to the genus Argonauta."
+ },
+ "abraliopsis-morisii": {
+  "gbif": 4357085,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 9,
+  "fame": 3,
+  "status": "LC"
+ },
+ "spirula-spirula": {
+  "gbif": 5189558,
+  "continents": [
+   "Africa",
+   "Australia",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 30,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Spirula peronii",
+   "Little Post Horn Squid",
+   "Rams Horn Squid",
+   "Ramshorn Shell",
+   "Ram’s horn squid",
+   "Tail-light Squid"
+  ]
+ },
+ "amphitretus-pelagicus": {
+  "order": "Octopoda",
+  "gbif": 5189592,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Telescope octopod"
+  ]
+ },
+ "vampyroteuthis-infernalis-vampire-squid": {
+  "order": "Vampyromorpha",
+  "gbif": 2290924,
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 41,
+  "fame": 2,
+  "aliases": [
+   "Deep-sea Vampire Squid",
+   "Vampire"
+  ]
+ }
+}

@@ -1,0 +1,231 @@
+{
+ "glaucus-atlanticus": {
+  "gbif": 5190072,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia",
+   "Central America",
+   "Europe",
+   "North America",
+   "South America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 43,
+  "fame": 2,
+  "aliases": [
+   "blue dragon",
+   "sea swallow",
+   "blue angel",
+   "blue glaucus",
+   "blue ocean slug",
+   "Atlantic Sea Swallow"
+  ]
+ },
+ "arion-rufus": {
+  "gbif": 2294103,
+  "diet": "omnivore",
+  "habitat": [
+   "forest"
+  ],
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "red slug",
+   "Large Red Slug",
+   "greater red slug"
+  ]
+ },
+ "ovula-ovum": {
+  "family": "Ovulidae",
+  "gbif": 5192699,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 14,
+  "fame": 3,
+  "aliases": [
+   "Common Egg Cowry"
+  ]
+ },
+ "patella-vulgata": {
+  "family": "Patellidae",
+  "gbif": 5190391,
+  "diet": "herbivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 29,
+  "fame": 2,
+  "aliases": [
+   "Atlantic limpet",
+   "common European limpet"
+  ]
+ },
+ "melongena-corona": {
+  "gbif": 5193080,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 14,
+  "fame": 3,
+  "aliases": [
+   "American crown conch",
+   "Florida crown conch",
+   "common crown conch"
+  ]
+ },
+ "goniobranchus-kuniei": {
+  "gbif": 6519733,
+  "continents": [
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 11,
+  "fame": 3,
+  "aliases": [
+   "Chromodoris kuniei"
+  ]
+ },
+ "helix-pomatia": {
+  "gbif": 2294287,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "herbivore",
+  "habitat": [
+   "forest"
+  ],
+  "sitelinks": 55,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Roman Snail",
+   "apple snail",
+   "edible snail",
+   "escargot snail",
+   "grapevine snail",
+   "vine snail"
+  ]
+ },
+ "haliotis-tuberculata": {
+  "gbif": 2293076,
+  "diet": "herbivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 16,
+  "fame": 3,
+  "status": "VU",
+  "aliases": [
+   "Green Ormer",
+   "abalone",
+   "common ormer",
+   "ear shell",
+   "lamellated haliotis",
+   "ormer"
+  ]
+ },
+ "semicassis-granulata-undulata": {
+  "gbif": 6488065,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 1,
+  "fame": 3
+ },
+ "janthina-janthina": {
+  "gbif": 2299286,
+  "continents": [
+   "Africa",
+   "Australia",
+   "Europe",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 21,
+  "fame": 3,
+  "aliases": [
+   "Janthina",
+   "bubble raft shell",
+   "common janthina",
+   "common purple sea snail",
+   "common purple snail",
+   "common violet sea-snail"
+  ]
+ },
+ "murex-brandaris": {
+  "gbif": 4366020,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "aliases": [
+   "Spiny Dye Murex",
+   "dye murex",
+   "murex",
+   "purple dye murex"
+  ]
+ },
+ "strombus-gigas": {
+  "gbif": 10903982,
+  "continents": [
+   "North America"
+  ],
+  "diet": "herbivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 1,
+  "fame": 3,
+  "aliases": [
+   "Conch",
+   "King Conch",
+   "Pink Conch",
+   "Rose Conch"
+  ]
+ },
+ "cypraea-tigris": {
+  "gbif": 4360773,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 18,
+  "fame": 3,
+  "aliases": [
+   "Cypraea (Cypraea) tigris",
+   "Tiger Cowrie"
+  ]
+ }
+}

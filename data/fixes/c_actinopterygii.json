@@ -1,0 +1,5028 @@
+{
+ "gymnarchus-niloticus": {
+  "gbif": 2402253,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 35,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "aba aba",
+   "freshwater rat-tail",
+   "African knifefish",
+   "frankfish",
+   "African Knife Fish"
+  ]
+ },
+ "speoplatyrhinus-poulsoni": {
+  "gbif": 2401719,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 13,
+  "fame": 3,
+  "status": "CR"
+ },
+ "dallia-pectoralis": {
+  "gbif": 5203120,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 23,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Blackfish"
+  ]
+ },
+ "gadus-chalcogrammus": {
+  "family": "Gadidae",
+  "gbif": 2415769,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 0,
+  "fame": 3,
+  "aliases": [
+   "Walleye Pollock",
+   "bigeye"
+  ]
+ },
+ "alosa-alosa": {
+  "family": "Clupeidae",
+  "gbif": 2412685,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "filter-feeder",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 36,
+  "fame": 2,
+  "status": "CR",
+  "aliases": [
+   "Alewife",
+   "Alice shad",
+   "Hallis shad",
+   "Mayfish"
+  ]
+ },
+ "monocirrhus-polyacanthus": {
+  "order": "Perciformes",
+  "gbif": 2392056,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 24,
+  "fame": 3,
+  "aliases": [
+   "Amazon Leaffish",
+   "Leaf Fish",
+   "South American leaffish"
+  ]
+ },
+ "lophius-americanus": {
+  "gbif": 2415069,
+  "continents": [
+   "North America"
+  ],
+  "diet": "piscivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 22,
+  "fame": 3,
+  "aliases": [
+   "American Anglerfish",
+   "American Goosefish",
+   "American Monkfish",
+   "Goosefish",
+   "Monkfish"
+  ]
+ },
+ "alosa-sapidissima": {
+  "family": "Clupeidae",
+  "gbif": 2412661,
+  "diet": "filter-feeder",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 26,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Atlantic shad",
+   "common shad",
+   "white shad",
+   "Connecticut River Shad",
+   "Herring Jack",
+   "North River Shad"
+  ]
+ },
+ "engraulis-ringens": {
+  "family": "Engraulidae",
+  "order": "Clupeiformes",
+  "gbif": 2414014,
+  "diet": "filter-feeder",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 32,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Chanchoveta",
+   "Anchovy",
+   "Peruvian anchoveta",
+   "Peruvian anchovy"
+  ]
+ },
+ "synodontis-angelica": {
+  "gbif": 2344442,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "aliases": [
+   "Angelicus",
+   "Black Clown Catfish",
+   "Pearl Squeaker",
+   "Polkadot Squeaker",
+   "Whitespotted Squeaker",
+   "angel catfish"
+  ]
+ },
+ "oncorhynchus-apache": {
+  "family": "Salmonidae",
+  "gbif": 5204012,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "CR",
+  "aliases": [
+   "Arizona trout"
+  ]
+ },
+ "arapaima": {
+  "gbif": 2402332,
+  "diet": "piscivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 26,
+  "fame": 3,
+  "aliases": [
+   "Arapaimas",
+   "Paiche",
+   "Pirarucu"
+  ]
+ },
+ "scleropages-formosus": {
+  "gbif": 2402231,
+  "diet": "piscivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 34,
+  "fame": 2,
+  "status": "EN",
+  "aliases": [
+   "Golden Dragon",
+   "Golden Dragon Fish",
+   "Asian bonytongue",
+   "Dragon fish",
+   "Golden arowana",
+   "Malayan bonytongue"
+  ]
+ },
+ "gadus-morhua": {
+  "gbif": 8084280,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 74,
+  "fame": 1,
+  "status": "VU",
+  "aliases": [
+   "cod",
+   "Arctic Cod",
+   "Atlantic cod, Cod",
+   "Bacalao",
+   "Bacaleau",
+   "Baccalao"
+  ]
+ },
+ "hippoglossus-hippoglossus": {
+  "family": "Pleuronectidae",
+  "order": "Pleuronectiformes",
+  "gbif": 2409218,
+  "continents": [
+   "Europe",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 42,
+  "fame": 2,
+  "status": "NT",
+  "aliases": [
+   "halibut",
+   "Atlantic halibut, Halibut"
+  ]
+ },
+ "clupea-harengus": {
+  "family": "Clupeidae",
+  "gbif": 8351946,
+  "continents": [
+   "Europe",
+   "North America"
+  ],
+  "diet": "filter-feeder",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 68,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Atlantic herring, Herring",
+   "Baltic Herring",
+   "Bank Herring",
+   "Bismark Herring",
+   "Bloater",
+   "Cleanplate Herring"
+  ],
+  "notes": "Atlantic herring is a herring in the family Clupeidae. It is one of the most abundant fish species in the world."
+ },
+ "brevoortia-tyrannus": {
+  "family": "Clupeidae",
+  "gbif": 5214544,
+  "diet": "filter-feeder",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "oldwife",
+   "yellowtail",
+   "shadine",
+   "mossbunker",
+   "bony-fish",
+   "pogy"
+  ]
+ },
+ "periophthalmus-barbarus": {
+  "family": "Gobiidae",
+  "gbif": 2376966,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 26,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Jumbo Fish",
+   "Mud-hopper",
+   "Mud-skipper",
+   "mudskipper"
+  ]
+ },
+ "salmo-salar": {
+  "gbif": 7595433,
+  "continents": [
+   "Europe",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 77,
+  "fame": 1,
+  "status": "NT",
+  "aliases": [
+   "(Atlantic) Salmon",
+   "Bay salmon",
+   "Black salmon",
+   "Breeder",
+   "Caplin-scull salmon",
+   "Common Atlantic salmon"
+  ]
+ },
+ "uranoscopus-scaber": {
+  "order": "Perciformes",
+  "gbif": 2394370,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 30,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Stargazer",
+   "Stargazer, Atlantic stargazer",
+   "star-gazer"
+  ]
+ },
+ "acipenser-oxyrinchus": {
+  "gbif": 4287132,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 27,
+  "fame": 3,
+  "status": "VU",
+  "aliases": [
+   "Acipenser oxyrhinchus",
+   "Gulf sturgeon",
+   "paddlefishes"
+  ]
+ },
+ "plecoglossus-altivelis": {
+  "gbif": 4283980,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "herbivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "DD",
+  "aliases": [
+   "sweetfish",
+   "Ayu sweetfish",
+   "Ryukyu Ayu-fish"
+  ]
+ },
+ "cottocomephorus-grewingkii": {
+  "gbif": 2335274,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 11,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Yellow-fin Baikal sculpin"
+  ]
+ },
+ "diodon-holacanthus": {
+  "gbif": 5213361,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "aliases": [
+   "Ajargo",
+   "Ballonfish",
+   "Balloon Porcupinefish",
+   "Baloon pufferfish",
+   "Baloonfish",
+   "Bloched Porcupine Fish"
+  ]
+ },
+ "coelorhyncus-fasciatus": {
+  "family": "Macrouridae",
+  "gbif": 2416044,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "aliases": [
+   "Banded Whip-tail",
+   "Rattail",
+   "Striped Whiptail"
+  ]
+ },
+ "lates-calcarifer": {
+  "order": "Perciformes",
+  "gbif": 2393172,
+  "diet": "piscivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 44,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Balga",
+   "Barra",
+   "Barramunda",
+   "Barramundi Perch",
+   "Barramundi, Giant seaperch",
+   "Cock-up"
+  ]
+ },
+ "steatogenys-elegans": {
+  "gbif": 2401771,
+  "continents": [
+   "South America"
+  ],
+  "diet": "insectivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 11,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Barred Knifefish"
+  ]
+ },
+ "macropinna-microstoma": {
+  "gbif": 2411162,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 30,
+  "fame": 2,
+  "aliases": [
+   "Pacific Barreleye",
+   "Pacific Barreleye Fish"
+  ]
+ },
+ "serricomer-beanii": {
+  "order": "Anguilliformes",
+  "scientific_name": "Serrivomer beanii",
+  "genus": "Serrivomer",
+  "species": "beanii",
+  "gbif": 2403665,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "aliases": [
+   "Bean's Sawtooth Eel",
+   "Bean's Serrivomerid Eel",
+   "Bean's sawtoothed eel",
+   "Longfin Sawpalate",
+   "Saw-tooth Snipe Eel",
+   "Sawtooth Snipe Eel"
+  ]
+ },
+ "trisopterus-luscus": {
+  "gbif": 2415916,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 27,
+  "fame": 3,
+  "aliases": [
+   "pout",
+   "Gadus luscus",
+   "pout whiting",
+   "stink-alive",
+   "blens",
+   "blinds"
+  ]
+ },
+ "rhodeus-sericeus": {
+  "gbif": 2360803,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Amur Bitterling",
+   "Mur Bitterling"
+  ]
+ },
+ "apteronotus-albifrons": {
+  "gbif": 2401878,
+  "continents": [
+   "South America"
+  ],
+  "diet": "insectivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 31,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Black ghost",
+   "Black ghost, Black ghost knifefish",
+   "apteronotid eel"
+  ]
+ },
+ "clarias-angolensis": {
+  "gbif": 5202675,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 9,
+  "fame": 3,
+  "status": "LC"
+ },
+ "chirocentrus-dorab": {
+  "gbif": 2413687,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "piscivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 23,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Dorab wolf-herring",
+   "Blackfin wolf herring",
+   "Dorab wolf herring",
+   "Knife-fish",
+   "Leaping silver-bar",
+   "Ribbon-fish"
+  ]
+ },
+ "synodontis-nigriventris": {
+  "gbif": 2344418,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 24,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Blotched Upsidedown Catfish",
+   "Upside-down Catfish",
+   "Upsidedown Cat",
+   "back-swimming Congo catfish",
+   "up-side-down catfish"
+  ]
+ },
+ "antimora-rostrata": {
+  "gbif": 2417115,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Blue hake",
+   "Flat-nose Codling",
+   "Long-finned Cod",
+   "Violet Cod",
+   "blackcod",
+   "flatnose codling"
+  ]
+ },
+ "aphyosemion-gardneri": {
+  "order": "Cyprinodontiformes",
+  "gbif": 2348519,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "insectivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "aliases": [
+   "Gardner's Killi",
+   "Gardner's Killifish",
+   "Steel-blue Aphyosemion",
+   "blue lyrefish"
+  ]
+ },
+ "makaira-nigricans": {
+  "gbif": 8098719,
+  "continents": [
+   "Africa",
+   "Australia",
+   "North America"
+  ],
+  "diet": "piscivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "VU",
+  "aliases": [
+   "Indo-Pacific blue marlin",
+   "Atlantic Blue Marlin",
+   "Billfish",
+   "Black marlin",
+   "Cuban Black Marlin",
+   "Marlin"
+  ],
+  "notes": "The Atlantic blue marlin is a species of marlin endemic to the Atlantic Ocean."
+ },
+ "caesio-teres": {
+  "order": "Perciformes",
+  "gbif": 2374798,
+  "continents": [
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "yellow and blueback fusilier",
+   "beautiful fusilier",
+   "blue and gold fusilier",
+   "yellow-tail fusilier",
+   "Blue & Gold Fusilier",
+   "Blue Fusilier"
+  ]
+ },
+ "labroides-dimidiatus": {
+  "order": "Perciformes",
+  "gbif": 2383731,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 28,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Blue-streak cleaner wrasse",
+   "Blue Diesel Wrasse",
+   "Blue Streak",
+   "Bluestreak cleanerfish",
+   "Bridled Beauty",
+   "Cleaner-fish"
+  ]
+ },
+ "campylomormyrus-elephas": {
+  "family": "Mormyridae",
+  "gbif": 2402560,
+  "diet": "insectivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 13,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "elephant-trunk mormyrid"
+  ]
+ },
+ "albula-vulpes": {
+  "family": "Albulidae",
+  "gbif": 5204104,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 28,
+  "fame": 2,
+  "status": "NT",
+  "aliases": [
+   "Banana fish",
+   "Common Bonefish",
+   "Lady fish",
+   "Roundjaw bonefish",
+   "Salmon peel",
+   "West Atlantic Bonefish"
+  ]
+ },
+ "scophthalmus-rhombus": {
+  "gbif": 2409403,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "kite"
+  ]
+ },
+ "labidesthes-sicculus": {
+  "family": "Atherinopsidae",
+  "gbif": 2412271,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 16,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Brook Silversides",
+   "Friar",
+   "Northern Silversides",
+   "Skipjack"
+  ]
+ },
+ "salmo-trutta-fario": {
+  "family": "Salmonidae",
+  "gbif": 8215487,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 39,
+  "fame": 2,
+  "aliases": [
+   "river trout",
+   "Brownie",
+   "German Brown",
+   "Loch Leven Trout",
+   "Sea trout, Brown trout",
+   "Spotted Trout"
+  ]
+ },
+ "marcusenius-macrolepidotus": {
+  "gbif": 4286657,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "insectivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Bulldog-fish",
+   "Elephant Nose",
+   "Tana-bulldog"
+  ],
+  "notes": "Marcusenius macrolepidotus, commonly known as the bulldog, is a bony-tongued freshwater elephantfish from the genus Marcusenius and the family Mormyridae."
+ },
+ "lota-lota": {
+  "family": "Lotidae",
+  "gbif": 2415460,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 74,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Cusk",
+   "Eel-Pout",
+   "Lawyer",
+   "Ling",
+   "Poor Man's Lobster",
+   "Thin-tailed burbot"
+  ]
+ },
+ "alepocephalus-tenebrosus": {
+  "gbif": 5214405,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 11,
+  "fame": 3
+ },
+ "bathylagus-stilbius": {
+  "gbif": 2410951,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 0,
+  "fame": 3,
+  "aliases": [
+   "California smoothtongue",
+   "southern smoothtongue"
+  ]
+ },
+ "parakneria-cameronensis": {
+  "gbif": 2406436,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 8,
+  "fame": 3,
+  "status": "LC"
+ },
+ "mallotus-villosus": {
+  "gbif": 5214420,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 47,
+  "fame": 1,
+  "aliases": [
+   "caplin",
+   "Atlantic Capelin",
+   "Lodde",
+   "Pacific Capelin"
+  ]
+ },
+ "esox-niger": {
+  "gbif": 2346629,
+  "continents": [
+   "North America"
+  ],
+  "diet": "piscivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 27,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Pickerel"
+  ]
+ },
+ "ictalurus-punctatus": {
+  "gbif": 5202520,
+  "continents": [
+   "North America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 29,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Channel Cat",
+   "Silver Catfish",
+   "Speckled Catfish",
+   "Spotted Catfish",
+   "graceful catfish",
+   "Catfish"
+  ],
+  "notes": "The channel catfish, known informally as the \"channel cat\", is a species of catfish native to North America."
+ },
+ "oncorhynchus-masou": {
+  "family": "Salmonidae",
+  "gbif": 5711979,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 27,
+  "fame": 3,
+  "aliases": [
+   "Japanese Salmon",
+   "Satsukimasu Salmon",
+   "masu",
+   "masu salmon"
+  ]
+ },
+ "myxocyprinus-asiaticus": {
+  "gbif": 2359106,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 25,
+  "fame": 3,
+  "status": "VU",
+  "aliases": [
+   "Chinese High-fin Banded Shark",
+   "Chinese Sucker",
+   "Chinese high fin banded shark",
+   "Rouge Sucker"
+  ]
+ },
+ "psephurus-gladius": {
+  "gbif": 2402078,
+  "diet": "filter-feeder",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 41,
+  "fame": 2,
+  "status": "EX",
+  "aliases": [
+   "Chinese paddlefish",
+   "Sword-billed sturgeon"
+  ]
+ },
+ "oncorhynchus-tshawytscha": {
+  "gbif": 5204024,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 40,
+  "fame": 2,
+  "mass_kg": 61.4,
+  "size": "large",
+  "aliases": [
+   "king salmon",
+   "quinnat",
+   "quinnat salmon",
+   "spring salmon",
+   "chrome hog",
+   "Tyee salmon"
+  ]
+ },
+ "oncorhynchus-keta": {
+  "family": "Salmonidae",
+  "gbif": 5204014,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 45,
+  "fame": 1,
+  "aliases": [
+   "dog salmon",
+   "keta salmon",
+   "calico salmon",
+   "Salmo keta",
+   "Chum",
+   "Fall salmon"
+  ]
+ },
+ "coregonus-artedi": {
+  "order": "Salmoniformes",
+  "gbif": 2351092,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "tullibee",
+   "lake cisco",
+   "lake herring",
+   "Chub",
+   "Lakefish"
+  ]
+ },
+ "anabas-testudineus": {
+  "gbif": 2391579,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 40,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "climbing bass"
+  ]
+ },
+ "amphiprion-percula": {
+  "family": "Pomacentridae",
+  "order": "Perciformes",
+  "gbif": 5212094,
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 31,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "orange clownfish",
+   "Eastern Clown Anemonefish",
+   "Eastern clownfish",
+   "Nemo",
+   "Orange Anemone-fish",
+   "Orange Anemonefish"
+  ]
+ },
+ "chitala-chitala": {
+  "gbif": 2402277,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 23,
+  "fame": 3,
+  "status": "NT",
+  "aliases": [
+   "Indian knifefish",
+   "Indian featherback",
+   "featherback"
+  ]
+ },
+ "balistoides-conspicillum": {
+  "gbif": 2407129,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 28,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Big-spotted Trigger-fish",
+   "Big-spotted Triggerfish",
+   "Clown Trigger-fish",
+   "Pogo panau",
+   "bigspotted triggerfish"
+  ]
+ },
+ "coris-aygula": {
+  "gbif": 5209766,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 26,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Clown Coris",
+   "Clown coris, Clown wrasse",
+   "False Clownwrasse",
+   "Hump-headed Wrasse",
+   "Humphead Wrasse",
+   "Red-blotched Rainbowfish"
+  ]
+ },
+ "oncorhynchus-kisutch": {
+  "family": "Salmonidae",
+  "gbif": 5204034,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 38,
+  "fame": 2,
+  "aliases": [
+   "silver salmon",
+   "Hoopid salmon",
+   "White salmon"
+  ]
+ },
+ "calloplesiops-altivelis": {
+  "gbif": 2389714,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Marine Betta"
+  ]
+ },
+ "cyprinus-carpio": {
+  "gbif": 4286975,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 102,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "European carp",
+   "Eurasian carp",
+   "carp",
+   "Buglemouth",
+   "Calico Carp",
+   "Deniz Carp"
+  ]
+ },
+ "galaxias-maculatus": {
+  "gbif": 5214265,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "inanga",
+   "whitebait",
+   "Common Jollytail",
+   "Eel Gudgeon",
+   "Eel-gudgeon",
+   "Jollytail"
+  ]
+ },
+ "sargocentron-diadema": {
+  "family": "Holocentridae",
+  "gbif": 2356867,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 13,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Crowned Squirrel-fish",
+   "Crowned Squirrelfish",
+   "Nannygai",
+   "Red Squirrelfish",
+   "crowned soldierfish"
+  ]
+ },
+ "brosme-brosme": {
+  "gbif": 2415505,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 30,
+  "fame": 2,
+  "aliases": [
+   "European cusk",
+   "tusk",
+   "torsk",
+   "brosmius",
+   "moonfish",
+   "Brismak"
+  ]
+ },
+ "oncorhynchus-clarki": {
+  "family": "Salmonidae",
+  "gbif": 5711980,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "aliases": [
+   "coastal cutthroat trout",
+   "cuthroat trout"
+  ]
+ },
+ "feia-dabra": {
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "gbif": 2379173,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 7,
+  "fame": 3
+ },
+ "laubuka-dadiburjori": {
+  "family": "Cyprinidae",
+  "gbif": 7972048,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 13,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Burjor's Brilliance"
+  ]
+ },
+ "draculo-celetus": {
+  "order": "Perciformes",
+  "gbif": 2386739,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 9,
+  "fame": 3
+ },
+ "chlorurus-sordidus": {
+  "family": "Scaridae",
+  "order": "Perciformes",
+  "gbif": 5211134,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "herbivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 18,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Burnt Parrotfish",
+   "Green Parrotfish",
+   "Green-finned Parrotfish",
+   "Greenfin Parrotfish",
+   "Indian Bullethead Parrotfish",
+   "Shabby Parrotfish"
+  ]
+ },
+ "monodactylus-argenteus": {
+  "order": "Perciformes",
+  "gbif": 5211117,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 25,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "silver batfish",
+   "diamondfish",
+   "Butter Bream",
+   "Butter-Bream",
+   "Butter-fish",
+   "Butterfish"
+  ]
+ },
+ "enchelycore-pardalis": {
+  "family": "Muraenidae",
+  "gbif": 2404217,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 23,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Dragon Eel",
+   "Dragon Moray",
+   "Dragon Moray Eel, Leopard moray eel",
+   "Hawaiian dragon eel",
+   "Leopard Moray",
+   "Leopard moray eel"
+  ]
+ },
+ "gymnothorax-melatremus": {
+  "family": "Muraenidae",
+  "gbif": 2403885,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 11,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Blackspot Moray",
+   "Dirty Yellow Moray",
+   "Dwarf Moray",
+   "Golden Moray"
+  ]
+ },
+ "chelidonichthys-cuculus": {
+  "order": "Scorpaeniformes",
+  "gbif": 2336745,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 25,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Red gurnard",
+   "Red gurnard, East Atlantic red gurnard",
+   "Soldier"
+  ]
+ },
+ "mormyrus-longirostris": {
+  "gbif": 2402714,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "insectivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 13,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Eastern Bottlenose",
+   "Elephant-snout",
+   "amalompi",
+   "bottle-nose",
+   "eastern bottlenose mormyrid",
+   "hotama"
+  ]
+ },
+ "umbra-pygmaea": {
+  "gbif": 5203111,
+  "continents": [
+   "Europe",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Mud minnow",
+   "eastern mudminnow, striped mudminnow",
+   "mud-minnow"
+  ]
+ },
+ "malapterurus-electricus": {
+  "gbif": 2342026,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "African Electric Catfish"
+  ]
+ },
+ "electrophorus-electricus": {
+  "gbif": 2401958,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 74,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Common Electric Eel"
+  ]
+ },
+ "pomacanthus-imperator": {
+  "gbif": 2396426,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 29,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Angelfish",
+   "Emperor",
+   "Emperor Angel-fish",
+   "Imperial Angelfish"
+  ],
+  "notes": "The emperor angelfish is a species of marine angelfish. It is a reef-associated fish, native to the Indian and Pacific Oceans, from the Red Sea to Hawaii and the Austral Islands."
+ },
+ "lutjanus-sebae": {
+  "order": "Perciformes",
+  "gbif": 2384899,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 24,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Emperor red snapper",
+   "Emperor's Red-snapper",
+   "Government Bream",
+   "King Snapper",
+   "Queenfish",
+   "Red Emperor"
+  ]
+ },
+ "perca-fluviatilis": {
+  "gbif": 8140485,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 78,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "perch",
+   "redfin perch",
+   "big-scaled redfin",
+   "English perch",
+   "Eurasian river perch",
+   "common perch"
+  ]
+ },
+ "conger-conger": {
+  "gbif": 2403490,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 54,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Conger",
+   "Congers",
+   "Eel",
+   "European Conger Eel",
+   "European conger, Conger Eel"
+  ]
+ },
+ "anguilla-anguilla": {
+  "gbif": 5212973,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 81,
+  "fame": 1,
+  "status": "CR",
+  "aliases": [
+   "silver eels",
+   "Leptocephalus brevirostris",
+   "Broad-nosed Eel",
+   "Common eel"
+  ]
+ },
+ "merluccius-merluccius": {
+  "gbif": 2415643,
+  "diet": "piscivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 13,
+  "fame": 3,
+  "aliases": [
+   "colin",
+   "Hake fish",
+   "Blue Ling",
+   "Cornish Salmon",
+   "European hake, Hake",
+   "Herring Hake"
+  ]
+ },
+ "umbra-krameri": {
+  "common_name": "European mudminnow",
+  "gbif": 5203115,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "VU",
+  "aliases": [
+   "European Mud-minnow",
+   "Mudminnow"
+  ]
+ },
+ "sardina-pilchardus": {
+  "gbif": 2413224,
+  "diet": "filter-feeder",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 69,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "European Sardine",
+   "European pilchard (=sardine)",
+   "European pilchard, Pilchard",
+   "Fair Maid",
+   "Pilchard",
+   "Sardine"
+  ]
+ },
+ "acipenser-sturio": {
+  "order": "Acipenseriformes",
+  "gbif": 2402203,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 56,
+  "fame": 1,
+  "status": "CR",
+  "aliases": [
+   "Atlantic sturgeon",
+   "Atlantic sturegon",
+   "Baltic Sturgeon",
+   "Common sturgeon",
+   "Sea sturgeon"
+  ]
+ },
+ "aspidontus-taeniatus": {
+  "gbif": 2395713,
+  "continents": [
+   "Asia",
+   "Australia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Cleaner Mimic",
+   "Cleaner Mimic Blenny",
+   "False Cleaner",
+   "Mimic Blenny",
+   "threadfin blenny"
+  ]
+ },
+ "jordanella-floridae": {
+  "gbif": 2348164,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 26,
+  "fame": 3,
+  "aliases": [
+   "American flagfish",
+   "flagfish",
+   "American Flag Fish"
+  ]
+ },
+ "ablennes-hians": {
+  "order": "Beloniformes",
+  "gbif": 2369165,
+  "continents": [
+   "Africa",
+   "Asia",
+   "North America"
+  ],
+  "diet": "piscivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 24,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Barred Long-tom",
+   "Barred Longtom",
+   "Barred Needle Fish",
+   "Gar fish"
+  ]
+ },
+ "dactylopterus-volitans": {
+  "gbif": 2333605,
+  "continents": [
+   "Europe",
+   "North America",
+   "South America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 31,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "helmet gurnard",
+   "Batfish",
+   "Flying Gurdnard"
+  ]
+ },
+ "pseudomugil-furcatus": {
+  "order": "Atheriniformes",
+  "gbif": 2411765,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "DD",
+  "aliases": [
+   "Forktail Blue-eye"
+  ]
+ },
+ "tetraodon-mbu": {
+  "family": "Tetraodontidae",
+  "gbif": 5213579,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 26,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Freshwater Puffer Fish",
+   "Giant puffer",
+   "Mbu Puffer",
+   "Mbu Pufferfish",
+   "giant freshwater puffer"
+  ]
+ },
+ "ctenolucius-hujeta": {
+  "gbif": 2355989,
+  "continents": [
+   "South America"
+  ],
+  "diet": "piscivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 13,
+  "fame": 3,
+  "aliases": [
+   "Sliver Pike-characin"
+  ]
+ },
+ "gymnothorax-griseus": {
+  "family": "Muraenidae",
+  "gbif": 2404095,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "peppered moray",
+   "Grey moray"
+  ]
+ },
+ "hydrocynus-goliath": {
+  "gbif": 2356176,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 36,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Mbenga",
+   "Goliath Tigerfish"
+  ]
+ },
+ "dorosoma-cepedianum": {
+  "gbif": 2413541,
+  "diet": "herbivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "American gizzard shad",
+   "Gizzard mud",
+   "Gizzard nanny shad",
+   "Gizzard winter shad",
+   "Jack Shad",
+   "Nanny shad"
+  ]
+ },
+ "kryptopterus-vitreolus": {
+  "gbif": 7916021,
+  "diet": "piscivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "K. vitreolus",
+   "ghost catfish",
+   "phantom catfish"
+  ]
+ },
+ "brotula-multibarbata": {
+  "gbif": 2345670,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 11,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Bearded Brotula, Goatsbeard brotula",
+   "Bearded Cusk",
+   "Bearded Cuskeel",
+   "Bearded Rockling",
+   "Pacific Bearded Brotula",
+   "bearded brotula"
+  ]
+ },
+ "callopanchax-occidentalis": {
+  "order": "Cyprinodontiformes",
+  "gbif": 2348575,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "insectivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Blue Gularis",
+   "Golden Pheasant"
+  ]
+ },
+ "oncorhynchus-aguabonita": {
+  "family": "Salmonidae",
+  "gbif": 5204029,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 20,
+  "fame": 3,
+  "aliases": [
+   "California golden trout"
+  ]
+ },
+ "carassius-auratus": {
+  "gbif": 4286942,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 110,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Gold carp",
+   "Prussian carp",
+   "gibel carp"
+  ]
+ },
+ "melanotaenia-goldiei": {
+  "order": "Atheriniformes",
+  "gbif": 2411669,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 9,
+  "fame": 3,
+  "status": "LC"
+ },
+ "aulacocephalus-temminckii": {
+  "family": "Serranidae",
+  "order": "Perciformes",
+  "gbif": 5210151,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Gold ribbon grouper",
+   "Goldribbon cod",
+   "Goldstripe groper"
+  ]
+ },
+ "thymallus-thymallus": {
+  "gbif": 5203999,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 43,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "European grayling",
+   "Grayling [fish]"
+  ]
+ },
+ "argentina-silus": {
+  "gbif": 5214450,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 22,
+  "fame": 3,
+  "aliases": [
+   "great silver smelt",
+   "Argentine silver smelt",
+   "Atlantic argentine",
+   "Greater silver smelt",
+   "Herring smelt",
+   "Smelt"
+  ]
+ },
+ "trachinus-draco": {
+  "order": "Perciformes",
+  "gbif": 2386475,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 42,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Greater weever fish",
+   "weever"
+  ]
+ },
+ "arothron-meleagris": {
+  "family": "Tetraodontidae",
+  "gbif": 2407418,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 25,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Guinea-fowl Pufferfish",
+   "Guineafowl Blaasop",
+   "Spotted Puffer",
+   "Spotted Puffer, Guineafowl puffer",
+   "Velcro-fish",
+   "White-spotted Balloon"
+  ]
+ },
+ "poecilia-reticulata": {
+  "gbif": 2350050,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 80,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "millionfish",
+   "millionsfish",
+   "the guppy",
+   "rainbow fish",
+   "peacock fish",
+   "Drainfish"
+  ]
+ },
+ "melanogrammus-aeglefinus": {
+  "family": "Gadidae",
+  "gbif": 2415822,
+  "continents": [
+   "Europe",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 64,
+  "fame": 1,
+  "status": "VU",
+  "aliases": [
+   "mezgit",
+   "Merlangius euxmus",
+   "Pinwiddie",
+   "Smokie"
+  ]
+ },
+ "oxymonacanthus-longirostris": {
+  "gbif": 2406917,
+  "continents": [
+   "Asia",
+   "Australia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "VU",
+  "aliases": [
+   "beaked leatherjacket",
+   "coral filefish",
+   "longnosed filefish",
+   "Beaked Leather-jacket",
+   "Long-nose Leatherjacket",
+   "longnose filefish"
+  ]
+ },
+ "solenostomus-paradoxus": {
+  "gbif": 5200920,
+  "continents": [
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Ghost Pipefish",
+   "Ornate Ghost Pipefish",
+   "Ornate Ghost-pipefish",
+   "shortbodied pipefish"
+  ]
+ },
+ "rasbora-heteromorpha": {
+  "family": "Cyprinidae",
+  "gbif": 2367610,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 0,
+  "fame": 3,
+  "aliases": [
+   "Purple Harlequin Rasbora",
+   "harlequin"
+  ]
+ },
+ "argyropelecus-olfersii": {
+  "gbif": 2347591,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 13,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Hatchetfish",
+   "Silver hatchetfish"
+  ]
+ },
+ "phractolaemus-ansorgii": {
+  "gbif": 2406400,
+  "diet": "insectivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 18,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "African mudfish",
+   "Blood Fish"
+  ]
+ },
+ "hucho-hucho": {
+  "family": "Salmonidae",
+  "gbif": 2351413,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 38,
+  "fame": 2,
+  "status": "VU",
+  "aliases": [
+   "Danube salmon",
+   "Danube",
+   "Danube Taimen",
+   "Danube trout",
+   "Huchen (Danube salmon)",
+   "danube salmon or huchen"
+  ]
+ },
+ "melanocetus-johnsonii": {
+  "gbif": 2414318,
+  "continents": [
+   "North America"
+  ],
+  "diet": "piscivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 29,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Humpback blackdevil",
+   "Johnson's anglerfish",
+   "Blackdevil",
+   "Johnson's black anglerfish",
+   "angler fish"
+  ]
+ },
+ "pseudochondrostoma-polylepis": {
+  "gbif": 2360367,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 18,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Iberian Straight-Mouth Nase",
+   "Tagus nase"
+  ]
+ },
+ "arnoglossus-imperialis": {
+  "order": "Pleuronectiformes",
+  "gbif": 2408575,
+  "continents": [
+   "Africa",
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Scaldfish",
+   "Trier's Scaldfish"
+  ]
+ },
+ "ctenogobius-phenacus": {
+  "order": "Perciformes",
+  "gbif": 4285983,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 5,
+  "fame": 3,
+  "status": "LC"
+ },
+ "stenodus-leucichthys": {
+  "gbif": 2351343,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 34,
+  "fame": 2,
+  "status": "EW",
+  "aliases": [
+   "sheefish",
+   "Beloribitsa",
+   "Belorybitsa",
+   "Caspian Inconnu"
+  ]
+ },
+ "horaglanis-krishnai": {
+  "gbif": 2342408,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "DD",
+  "aliases": [
+   "Cave Catfish"
+  ]
+ },
+ "antigonia-rubescens": {
+  "order": "Perciformes",
+  "gbif": 2389684,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 8,
+  "fame": 3,
+  "aliases": [
+   "Sharpsnout Deepsea Boarfish",
+   "boarfish"
+  ]
+ },
+ "istiophorus-platypterus": {
+  "gbif": 5211984,
+  "diet": "piscivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 38,
+  "fame": 2,
+  "status": "VU",
+  "aliases": [
+   "Atlantic sailfish",
+   "Bayonet-fish",
+   "Pacific Sailfish",
+   "Sailfish",
+   "bayonet fish"
+  ]
+ },
+ "liosomadoras-oncinus": {
+  "gbif": 2344737,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 11,
+  "fame": 3,
+  "status": "LC"
+ },
+ "yuriria-alta": {
+  "gbif": 2363786,
+  "continents": [
+   "North America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 9,
+  "fame": 3,
+  "status": "EN"
+ },
+ "cubanichtys-pengelleyi": {
+  "scientific_name": "Cubanichthys pengelleyi",
+  "genus": "Cubanichthys",
+  "species": "pengelleyi",
+  "gbif": 2348010,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ]
+ },
+ "thalassoma-jansenii": {
+  "order": "Perciformes",
+  "gbif": 2384497,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 10,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Jansen's Wrasse"
+  ]
+ },
+ "chaetodon-nippon": {
+  "gbif": 2385521,
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Blackloin Butterflyfish"
+  ]
+ },
+ "halichoeres-lapillus": {
+  "order": "Perciformes",
+  "gbif": 2384247,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "jewelled wrasse"
+  ]
+ },
+ "zeus-faber": {
+  "gbif": 7744449,
+  "continents": [
+   "Australia",
+   "Europe"
+  ],
+  "diet": "piscivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 53,
+  "fame": 1,
+  "status": "DD",
+  "aliases": [
+   "St Pierre",
+   "Peter's Fish",
+   "Atlantic John Dory",
+   "Doorkeeper's Fish",
+   "Doree",
+   "European john dory"
+  ]
+ },
+ "teixeirichthys-jordani": {
+  "order": "Perciformes",
+  "gbif": 2398978,
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Jordan's damsel",
+   "Spotted Damsel"
+  ]
+ },
+ "brachygobius-kabiliensis": {
+  "order": "Perciformes",
+  "gbif": 2377132,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 9,
+  "fame": 3,
+  "status": "LC"
+ },
+ "hepsetus-odoe": {
+  "gbif": 2352194,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "African Pike",
+   "African Pike Characin",
+   "Dog fish",
+   "Kafue Pike Characin",
+   "pike characid"
+  ]
+ },
+ "bathycallionymus-kaianus": {
+  "order": "Perciformes",
+  "gbif": 2386766,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 9,
+  "fame": 3
+ },
+ "uranoscopus-kaianus": {
+  "order": "Perciformes",
+  "gbif": 2394356,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 7,
+  "fame": 3
+ },
+ "bangana-dero": {
+  "gbif": 2361395,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 13,
+  "fame": 3,
+  "status": "LC"
+ },
+ "chiloglanis-kalambo": {
+  "gbif": 2344251,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "VU",
+  "aliases": [
+   "Kalombo Suckermouth"
+  ]
+ },
+ "rasbora-kalbarensis": {
+  "family": "Cyprinidae",
+  "gbif": 2359622,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 9,
+  "fame": 3,
+  "status": "LC"
+ },
+ "melanotaenia-kamaka": {
+  "order": "Atheriniformes",
+  "gbif": 2411713,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 9,
+  "fame": 3,
+  "status": "LC"
+ },
+ "phoxocampus-tetrophthalmus": {
+  "family": "Syngnathidae",
+  "gbif": 2333365,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 9,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Trunk-barred pipefish"
+  ]
+ },
+ "bagrus-meridionalis": {
+  "gbif": 5201739,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 16,
+  "fame": 3,
+  "status": "CR",
+  "aliases": [
+   "Kampango",
+   "Kampoyo Catfish"
+  ]
+ },
+ "scomberomorus-plurineatus": {
+  "family": "Scombridae",
+  "order": "Perciformes",
+  "gbif": 2374308,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "piscivore",
+  "habitat": [
+   "marine"
+  ],
+  "aliases": [
+   "Kanadi seerfish",
+   "Queen Mackerel"
+  ]
+ },
+ "phenacobius-teretulus": {
+  "gbif": 2363797,
+  "continents": [
+   "North America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 9,
+  "fame": 3,
+  "status": "LC"
+ },
+ "osteochilichthys-brevidorsalis": {
+  "gbif": 2364456,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 9,
+  "fame": 3,
+  "status": "LC"
+ },
+ "omobranchus-woodi": {
+  "gbif": 2396134,
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 9,
+  "fame": 3,
+  "status": "LC"
+ },
+ "brachyistius-frenatus": {
+  "order": "Perciformes",
+  "gbif": 2389277,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 11,
+  "fame": 3,
+  "status": "DD",
+  "aliases": [
+   "Kelp Surfperch"
+  ]
+ },
+ "heteroclinus-eckloniae": {
+  "gbif": 2380200,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 8,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Weedfish"
+  ]
+ },
+ "etheostoma-spilotum": {
+  "gbif": 7542142,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 5,
+  "fame": 3,
+  "status": "NT",
+  "aliases": [
+   "Cumberland Plateau darter",
+   "Arrow Darter"
+  ]
+ },
+ "coelorinchus-kermadecus": {
+  "family": "Macrouridae",
+  "gbif": 2416150,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 10,
+  "fame": 3,
+  "aliases": [
+   "Kermadec Whiptail"
+  ]
+ },
+ "paraschistura-kessleri": {
+  "family": "Nemacheilidae",
+  "gbif": 5962845,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 10,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Pishin Lora Loach"
+  ]
+ },
+ "drombus-key": {
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "gbif": 2376757,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 7,
+  "fame": 3,
+  "status": "LC"
+ },
+ "ahlia-egmontis": {
+  "gbif": 2404878,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 10,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Worm Eel"
+  ]
+ },
+ "cleithracara-maronii": {
+  "family": "Cichlidae",
+  "order": "Perciformes",
+  "gbif": 2373115,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 23,
+  "fame": 3
+ },
+ "laeops-natalensis": {
+  "order": "Pleuronectiformes",
+  "gbif": 2408492,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 8,
+  "fame": 3,
+  "status": "DD"
+ },
+ "parapsilorhyncus-tentaculatus": {
+  "scientific_name": "Parapsilorhynchus tentaculatus",
+  "genus": "Parapsilorhynchus",
+  "species": "tentaculatus",
+  "gbif": 2359279,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ]
+ },
+ "gymnothorax-favagineus": {
+  "family": "Muraenidae",
+  "gbif": 2404048,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 24,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "tessellate moray",
+   "leopard moray",
+   "leopard moray eel",
+   "honeycomb moray",
+   "Black-blotched Moray",
+   "Black-blotched Reef-eel"
+  ]
+ },
+ "elops-saurus": {
+  "gbif": 5203145,
+  "continents": [
+   "Central America",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Ladyfish, Tenpounder",
+   "Long john",
+   "Northern Ladyfish",
+   "Ten-pounder",
+   "Tenpounder"
+  ]
+ },
+ "micropterus-salmoides": {
+  "gbif": 2394563,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 37,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "largemouth",
+   "bigmouth bass",
+   "big-mouth bass",
+   "large-mouth bass",
+   "widemouth bass",
+   "black bass"
+  ]
+ },
+ "phycodurus-eques": {
+  "gbif": 2332986,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 48,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Glauert's Sea-dragon",
+   "Glauerts Seadragon",
+   "Leafy Sea-dragon",
+   "leafy seadragon"
+  ]
+ },
+ "phycodurus-eques-leafy-seadragon": {
+  "gbif": 2332986,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 48,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Glauert's Sea-dragon",
+   "Glauerts Seadragon",
+   "Leafy Sea-dragon"
+  ]
+ },
+ "ammodytes-tobianus": {
+  "order": "Perciformes",
+  "gbif": 2389991,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 30,
+  "fame": 2,
+  "status": "DD",
+  "aliases": [
+   "Small Sandeel",
+   "Lesser Sand Lance",
+   "Sand Lance",
+   "Sand-eel",
+   "Sandeel",
+   "Small sand-eel, Sand-eel"
+  ]
+ },
+ "macrognathus-aculeatus": {
+  "gbif": 5204062,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "One-stripe Spinyeel",
+   "elephant trunk fish"
+  ]
+ },
+ "lepisosteus-osseus": {
+  "gbif": 2346701,
+  "continents": [
+   "North America"
+  ],
+  "diet": "piscivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 24,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Billy Gar",
+   "Champy",
+   "Garfish",
+   "Long-nosed Gar",
+   "Longnose Garpike",
+   "Needlenose Gar"
+  ]
+ },
+ "macroramphosus-scolopax": {
+  "gbif": 2333513,
+  "continents": [
+   "Asia",
+   "Australia",
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 25,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Bellowfish",
+   "Bellows-fish",
+   "Common Bellows-fish",
+   "Common Bellowsfish",
+   "Common Snipefish",
+   "Long Nosed Snipefish"
+  ]
+ },
+ "cyclopterus-lumpus": {
+  "gbif": 5962255,
+  "continents": [
+   "Europe",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 39,
+  "fame": 2,
+  "aliases": [
+   "lumpfish",
+   "Hen-fish",
+   "Kiark-varrey",
+   "Lump",
+   "Lumpfish(=lumpsucker)",
+   "Lumpfish, Lumpsucker"
+  ]
+ },
+ "nomeus-gronovii": {
+  "order": "Perciformes",
+  "gbif": 2381886,
+  "continents": [
+   "Africa",
+   "Australia",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Blue-bottle fish"
+  ]
+ },
+ "carnegiella-strigata": {
+  "order": "Characiformes",
+  "gbif": 5204610,
+  "continents": [
+   "South America"
+  ],
+  "diet": "insectivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 25,
+  "fame": 3
+ },
+ "myctophum-affine": {
+  "gbif": 2405853,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Lantern fish",
+   "Metallic lantern fish"
+  ]
+ },
+ "chanos-chanos": {
+  "order": "Gonorynchiformes",
+  "gbif": 2406374,
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 53,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Bandang",
+   "Bangos",
+   "Bukkariba",
+   "Buruna",
+   "Giant Herring",
+   "Milk-fish"
+  ]
+ },
+ "hiodon-tergisus": {
+  "gbif": 2402318,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "River Whitefish",
+   "Slicker",
+   "White Shad",
+   "Freshwater Herring",
+   "Moon-eye",
+   "Notch-finned Hiodon"
+  ]
+ },
+ "zanclus-cornutus": {
+  "gbif": 2374663,
+  "continents": [
+   "Asia",
+   "Australia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 39,
+  "fame": 2,
+  "status": "LC"
+ },
+ "polypterus-weeksii": {
+  "gbif": 2346594,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC"
+ },
+ "ipnops-murrayi": {
+  "order": "Aulopiformes",
+  "gbif": 2401319,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 7,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "grideye fish"
+  ]
+ },
+ "esox-masquinongy": {
+  "gbif": 2346634,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 32,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Esox nobilior",
+   "maskinonge",
+   "Oswego bass",
+   "lunge",
+   "musky",
+   "Allegheny River Pike"
+  ]
+ },
+ "platax-orbicularis": {
+  "order": "Perciformes",
+  "gbif": 2394300,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia",
+   "North America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "orbicular batfish",
+   "Circular Batfish",
+   "Circular Spadefish Batfish",
+   "Cooper Batfish",
+   "Narrow-banded Batfish",
+   "Narrowbanded Batfish"
+  ]
+ },
+ "hypsophrys-nicaraguensis": {
+  "order": "Perciformes",
+  "gbif": 2370817,
+  "continents": [
+   "North America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Butterfly Cichlid",
+   "Macaw Cichlid",
+   "Moga",
+   "Nickie",
+   "Parrot Cichlid"
+  ]
+ },
+ "tetraodon-lineatus": {
+  "family": "Tetraodontidae",
+  "gbif": 5213591,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Coral Butterfly",
+   "Freshwater Puffer Fish",
+   "Globe Or Puffer Fish",
+   "Stripped Puffer"
+  ]
+ },
+ "pungitius-pungitius": {
+  "gbif": 5739510,
+  "continents": [
+   "Europe",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 34,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Barnstickle",
+   "Barnystickle",
+   "Barnytickle",
+   "Branchy",
+   "Branstickle",
+   "Doctor"
+  ]
+ },
+ "lophotus-capellei": {
+  "gbif": 5212554,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 11,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "North Pacific unicornfish",
+   "Schlegel's lophotid fish",
+   "Unicornfish",
+   "crestfish"
+  ]
+ },
+ "benthalbella-dentata": {
+  "gbif": 2401437,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 10,
+  "fame": 3,
+  "status": "LC"
+ },
+ "esox-lucius": {
+  "gbif": 2346633,
+  "continents": [
+   "Europe",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 95,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "true pike",
+   "haked",
+   "hacot",
+   "ged",
+   "luce",
+   "wolf"
+  ]
+ },
+ "mola-mola": {
+  "gbif": 5213725,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 69,
+  "fame": 1,
+  "status": "VU",
+  "aliases": [
+   "common mola",
+   "Sunfish",
+   "Common sunfish",
+   "Giant Sunfish",
+   "Headfish",
+   "Mola Ocean Sunfish"
+  ]
+ },
+ "enoplosus-armatus": {
+  "order": "Perciformes",
+  "gbif": 2391990,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 24,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Angelfish",
+   "Bastard Dory",
+   "Double Scalare",
+   "Long-spined Chaetodon",
+   "Moonlighter",
+   "Zebra Fish"
+  ]
+ },
+ "macrourus-berglax": {
+  "gbif": 5215147,
+  "continents": [
+   "Europe",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 14,
+  "fame": 3,
+  "aliases": [
+   "Onion eye",
+   "Roughhead grenadier",
+   "grenadier",
+   "rat-tail",
+   "rough rat-tail",
+   "roughead greanadier"
+  ]
+ },
+ "lampris-guttatus": {
+  "gbif": 2400463,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 39,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Arokura",
+   "Cravo",
+   "Glacefish",
+   "Glancefish",
+   "Gudlax",
+   "Jerusalem haddock"
+  ]
+ },
+ "plectorhinchus-orientalis": {
+  "order": "Perciformes",
+  "gbif": 2382755,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 9,
+  "fame": 3,
+  "aliases": [
+   "Plectorhynchus orientalis",
+   "Indian Ocean Oriental Sweetlips",
+   "Oriental Blubber-lips",
+   "Oriental sweeplips"
+  ]
+ },
+ "microctenopoma-ansorgii": {
+  "order": "Perciformes",
+  "gbif": 2391639,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Orange Ctenopoma",
+   "Ornate Climbing perch",
+   "Pretty Ctenopoma",
+   "Rainbow Ctenopoma"
+  ]
+ },
+ "megalops-cyprinoides": {
+  "gbif": 5203127,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 28,
+  "fame": 2,
+  "status": "DD",
+  "aliases": [
+   "Indo-Pacific tarpon",
+   "Indopacific Tarpon",
+   "Ox-eye Tarpon",
+   "Oxeye Herring"
+  ]
+ },
+ "spicara-smaris": {
+  "order": "Perciformes",
+  "gbif": 2393236,
+  "continents": [
+   "Asia",
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 27,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "pickarel",
+   "Deep-body Pickarel"
+  ]
+ },
+ "pimelodus-pictus": {
+  "gbif": 2338912,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 19,
+  "fame": 3,
+  "aliases": [
+   "Pictus",
+   "Spotted Pimelodus"
+  ]
+ },
+ "naucrates-ductor": {
+  "gbif": 2391379,
+  "continents": [
+   "Africa",
+   "Australia",
+   "Europe",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 45,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "pilot fish",
+   "Pilot",
+   "Rudderfish",
+   "Sucker",
+   "pilot-fish"
+  ]
+ },
+ "monocentris-japonica": {
+  "gbif": 2356699,
+  "continents": [
+   "Africa",
+   "Asia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 24,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Japanese Pineapple Fish",
+   "Japanese pineconefish",
+   "Pineconefish"
+  ]
+ },
+ "oncorhynchus-gorbuscha": {
+  "family": "Salmonidae",
+  "gbif": 5204037,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 47,
+  "fame": 1,
+  "aliases": [
+   "humpback salmon",
+   "humpie",
+   "Humpy",
+   "Pink",
+   "Pink Salmon (Gorbuscha Salmon)",
+   "humpback"
+  ]
+ },
+ "pygocentrus-nattereri": {
+  "gbif": 2352479,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 38,
+  "fame": 2,
+  "aliases": [
+   "red piranha",
+   "Serrasalmus nattereri",
+   "Batman crested loach",
+   "Red pirai",
+   "Red-bellied Piranha",
+   "Redbelly Piranha"
+  ]
+ },
+ "porichthys-notatus": {
+  "gbif": 2350817,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Bullhead",
+   "Plainfin Frogfish",
+   "Singing fish"
+  ]
+ },
+ "coregonu-lavaretus": {
+  "scientific_name": "Coregonus lavaretus",
+  "genus": "Coregonus",
+  "species": "lavaretus",
+  "gbif": 2351211,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "aliases": [
+   "Bourget Whitefish",
+   "Common whitefish",
+   "Common whitefish, Powan",
+   "European whitefish",
+   "Houting",
+   "Lake Chud whitefish"
+  ]
+ },
+ "lepomis-gibbosus": {
+  "order": "Perciformes",
+  "gbif": 2394486,
+  "continents": [
+   "Europe",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 35,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Common sunfish",
+   "Pond-Perch",
+   "Pumkinseed",
+   "Pumpkinseed (Sun Perch, Sun Bass)",
+   "Pumpkinseed Sunfish",
+   "Punky"
+  ]
+ },
+ "pomatoschistus-quagga": {
+  "order": "Perciformes",
+  "gbif": 2379270,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 19,
+  "fame": 3,
+  "status": "LC"
+ },
+ "malacanthus-brevirostris": {
+  "family": "Malacanthidae",
+  "order": "Perciformes",
+  "gbif": 2389876,
+  "continents": [
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 11,
+  "fame": 3,
+  "aliases": [
+   "Banded Blanquillo",
+   "False Whiting",
+   "Flag-tail Blanquillo",
+   "Flagtail Blanquillo",
+   "Flagtail Tilefish",
+   "Shortnose Tilefish, Quakerfish"
+  ]
+ },
+ "pterois-radiata": {
+  "gbif": 2334440,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Clearfin Lionfish",
+   "Tailbar Lionfish",
+   "Radiata Lionfish",
+   "Radial Firefish, Clearfin turkeyfish",
+   "clearfin turkeyfish",
+   "whitefin lionfish"
+  ]
+ },
+ "oncorhynchus-mykiss": {
+  "gbif": 5204019,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 73,
+  "fame": 1,
+  "aliases": [
+   "lake trout",
+   "rainbow",
+   "silver trout",
+   "steelhead",
+   "brook trout",
+   "Golden rainbow trout"
+  ]
+ },
+ "sciaenops-ocellatus": {
+  "order": "Perciformes",
+  "gbif": 2400222,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 23,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Drum",
+   "Redfish",
+   "Spotted Bass",
+   "channel bass"
+  ]
+ },
+ "equetus-lanceolatus": {
+  "gbif": 2399845,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 18,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "donkey fish",
+   "Jack-knifefish",
+   "jackknife fish",
+   "jackknife-fish",
+   "Drum",
+   "Equetus"
+  ]
+ },
+ "serrasalmus-rhombeus": {
+  "family": "Serrasalmidae",
+  "gbif": 2354124,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 22,
+  "fame": 3,
+  "aliases": [
+   "Black Piranha",
+   "Caribe amarillo",
+   "Jet Black Piranha",
+   "Redeye piranha, Black piranha",
+   "Rhombeus Piranha",
+   "White Piranha"
+  ]
+ },
+ "acanthurus-achilles": {
+  "order": "Perciformes",
+  "gbif": 5209178,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "herbivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 26,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Achilles Surgeonfish",
+   "Achilles Tang",
+   "Pacific Achilles Tang",
+   "Red-spotted Surgeonfish",
+   "Redblotch Surgeonfish",
+   "redspot surgeonfish"
+  ]
+ },
+ "erpetoichthys-calabaricus": {
+  "gbif": 2346564,
+  "continents": [
+   "Africa"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 31,
+  "fame": 2,
+  "status": "NT",
+  "aliases": [
+   "Reed",
+   "Sailfin",
+   "ropefish",
+   "snakefish",
+   "Snake Fish"
+  ]
+ },
+ "botia-lohachata": {
+  "gbif": 2368026,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Pakistani loach",
+   "Reticulated Loach",
+   "Y-Loach"
+  ]
+ },
+ "trachipterus-trachypterus": {
+  "gbif": 2400496,
+  "continents": [
+   "Africa",
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Dealfish",
+   "Mediterranean dealfish",
+   "Mediterranean dealfish, Ribbon fish",
+   "Peregrine Ribbon Fish",
+   "ribbonfish"
+  ]
+ },
+ "rhinomuraena-quaesita": {
+  "family": "Muraenidae",
+  "gbif": 2404128,
+  "continents": [
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 30,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Bernis eel",
+   "Leaf-nosed moray eel",
+   "Black Leaf-nosed Moray",
+   "Black Leafnosed Moray Eel",
+   "Black Ribbon Eel",
+   "Leaf-nosed Moray"
+  ]
+ },
+ "doryrhamphus-dactyliophorus": {
+  "family": "Syngnathidae",
+  "gbif": 2332776,
+  "continents": [
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 1,
+  "fame": 3,
+  "aliases": [
+   "Banded pipefish"
+  ]
+ },
+ "gasteropelecus-sternicla": {
+  "order": "Characiformes",
+  "gbif": 2355737,
+  "continents": [
+   "South America"
+  ],
+  "diet": "insectivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 20,
+  "fame": 3,
+  "aliases": [
+   "Silver hatchetfish",
+   "common hatchetfish"
+  ]
+ },
+ "nematistius-pectoralis": {
+  "order": "Perciformes",
+  "gbif": 2369683,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 23,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Rooster Tail"
+  ]
+ },
+ "etrumeus-teres": {
+  "order": "Clupeiformes",
+  "gbif": 2413189,
+  "continents": [
+   "Asia",
+   "Australia",
+   "North America"
+  ],
+  "diet": "filter-feeder",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 8,
+  "fame": 3,
+  "aliases": [
+   "Atlantic Round Herring",
+   "California Round Herring",
+   "East Coast Roundherring",
+   "Herring",
+   "Japanese Herring",
+   "Makiawa"
+  ]
+ },
+ "gramma-loreto": {
+  "order": "Perciformes",
+  "gbif": 2380558,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 25,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Fairy basslet"
+  ]
+ },
+ "terranatos-dolichopterus": {
+  "family": "Rivulidae",
+  "gbif": 2349312,
+  "diet": "insectivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 13,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Saberfin Killifish",
+   "sabre fin",
+   "sabre fin killie"
+  ]
+ },
+ "anoplopoma-fimbria": {
+  "order": "Scorpaeniformes",
+  "gbif": 2335062,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 25,
+  "fame": 3,
+  "aliases": [
+   "blue cod",
+   "Alaskan Black Cod",
+   "Black cod",
+   "Bluefish",
+   "Candlefish",
+   "Coal cod"
+  ]
+ },
+ "stomias-boa": {
+  "family": "Stomiidae",
+  "gbif": 2346868,
+  "continents": [
+   "Africa",
+   "Europe",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 12,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Boa Scaly Dragonfish",
+   "Boa dragonfish, Scaly dragonfish",
+   "boa dragonfish"
+  ]
+ },
+ "pseudanthias-squamipinnis": {
+  "family": "Serranidae",
+  "order": "Perciformes",
+  "gbif": 2387652,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 30,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Goldie",
+   "Lyretail anthias",
+   "Lyretail coralfish",
+   "Lyretail fairy basslet",
+   "Orange basslet",
+   "Orange fairy basslet"
+  ]
+ },
+ "salmo-trutta-trutta": {
+  "family": "Salmonidae",
+  "gbif": 8215487,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 25,
+  "fame": 3,
+  "aliases": [
+   "Brown trout",
+   "Brownie",
+   "German Brown",
+   "Loch Leven Trout",
+   "Sea trout, Brown trout",
+   "Spotted Trout"
+  ]
+ },
+ "ophisurus-serpens": {
+  "family": "Ophichthidae",
+  "gbif": 5961049,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 18,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Eel",
+   "Giant Snake Eel",
+   "Sand Snake-eel",
+   "Snake Eel",
+   "Snipe Eel",
+   "sand snake eel"
+  ]
+ },
+ "fodiator-acutus": {
+  "gbif": 2368643,
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 9,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Sharpchin Flyingfish"
+  ]
+ },
+ "myoxocephalus-scorpius": {
+  "gbif": 2333785,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 26,
+  "fame": 3,
+  "aliases": [
+   "Arctic Sculpin",
+   "Bull-rout",
+   "Bullhead",
+   "European sculpin",
+   "Father-lasher",
+   "Goat Sculpin"
+  ]
+ },
+ "aeoliscus-strigatus": {
+  "family": "Centriscidae",
+  "gbif": 2333562,
+  "continents": [
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "DD",
+  "aliases": [
+   "Canif",
+   "Coral Shrimpfish",
+   "Hinged Shrimpfish",
+   "Jointed Razor-fish",
+   "Jointed Razorfish",
+   "razorfish"
+  ]
+ },
+ "betta-splendens": {
+  "gbif": 2393998,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 65,
+  "fame": 1,
+  "status": "VU",
+  "aliases": [
+   "Macropodus pugnax",
+   "Chinese Fighting Fish",
+   "Crowntail Betta",
+   "Fighting Betta",
+   "Halfmoon Betta",
+   "Japanese Fighting Fish"
+  ]
+ },
+ "pampus-argenteus": {
+  "order": "Perciformes",
+  "gbif": 2397682,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 31,
+  "fame": 2,
+  "aliases": [
+   "White Pomfret",
+   "Korean pomfret"
+  ]
+ },
+ "distichodus-sexfasciatus": {
+  "gbif": 2355920,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Six-banded Distichodus",
+   "banded distichodus"
+  ]
+ },
+ "katsuwonus-pelamis": {
+  "family": "Scombridae",
+  "order": "Perciformes",
+  "gbif": 2374191,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "piscivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 60,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "Aku",
+   "Arctic bonito",
+   "Atlantic bonito"
+  ]
+ },
+ "simenchelys-parasitica": {
+  "gbif": 2402878,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 13,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Parasitic eel",
+   "Pug-nosed eel",
+   "Slime eel",
+   "Snub-nose Parasitic Eel",
+   "pugnose eel",
+   "snub-nosed eel"
+  ]
+ },
+ "oncorhynchus-nerka": {
+  "gbif": 5204039,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 42,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "red salmon",
+   "kokanee",
+   "kokanee salmon",
+   "blueback salmon",
+   "blue-back",
+   "blueback"
+  ]
+ },
+ "sardinops-sagax": {
+  "family": "Clupeidae",
+  "gbif": 2412583,
+  "continents": [
+   "North America"
+  ],
+  "diet": "filter-feeder",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 28,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Pacific sardine",
+   "Australian Pilchard",
+   "Australian Sardine",
+   "Bloater",
+   "Blue Bait",
+   "Blue Pilchard"
+  ],
+  "notes": "Sardinops is a genus of sardines of the family Alosidae. It is found in the Indo-Pacific, East Pacific, Southeastern Atlantic, and southwestern Indian oceans."
+ },
+ "coelorinchus-australis": {
+  "gbif": 2416070,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 10,
+  "fame": 3,
+  "aliases": [
+   "Javelin",
+   "Rugose Whiptail",
+   "Southern Whip-tail"
+  ]
+ },
+ "sardinella-aurita": {
+  "family": "Clupeidae",
+  "gbif": 2412864,
+  "diet": "filter-feeder",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 29,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Bang",
+   "Black Sprat",
+   "Blacksprot",
+   "Brazilian sardinella",
+   "False Sardine",
+   "Fry-dry"
+  ]
+ },
+ "puntius-lateristriga": {
+  "gbif": 2364073,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 24,
+  "fame": 3,
+  "aliases": [
+   "Barbodes lateristriga",
+   "T-barb"
+  ]
+ },
+ "beryx-splendens": {
+  "gbif": 2356612,
+  "continents": [
+   "Africa",
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Alfonsin",
+   "Golden Eye Perch",
+   "Lowe's Beryx",
+   "Lowes Berix",
+   "Slender Beryx",
+   "Slender alfonsino"
+  ]
+ },
+ "anomalops-katoptron": {
+  "order": "Beryciformes",
+  "gbif": 5204701,
+  "continents": [
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Great flashlightfish",
+   "Indian flashlightfish",
+   "Lantern eye fish",
+   "Splitfin flashlightfish",
+   "Two-fin Flashlightfish",
+   "Twofin Flashlightfish"
+  ]
+ },
+ "heteroconger-hassi": {
+  "family": "Congridae",
+  "gbif": 2403157,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Black spotted garden eel",
+   "Garden Eel",
+   "Spotted Garden-eel"
+  ]
+ },
+ "megalechis-thoracata": {
+  "family": "Callichthyidae",
+  "gbif": 2342524,
+  "continents": [
+   "South America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 18,
+  "fame": 3
+ },
+ "bouengerella-maculata": {
+  "scientific_name": "Boulengerella maculata",
+  "genus": "Boulengerella",
+  "species": "maculata",
+  "gbif": 2355955,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ]
+ },
+ "scatophagus-argus": {
+  "order": "Perciformes",
+  "gbif": 2394736,
+  "continents": [
+   "Asia",
+   "Australia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 28,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Butter Fish",
+   "Common Scat",
+   "Leopard Scat",
+   "Mia Mia",
+   "Mia-mia",
+   "Spotted Butt"
+  ]
+ },
+ "copella-arnoldi": {
+  "order": "Characiformes",
+  "gbif": 2355707,
+  "continents": [
+   "South America"
+  ],
+  "diet": "insectivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 22,
+  "fame": 3,
+  "aliases": [
+   "Splash Tetra",
+   "Spraying Tetra",
+   "jumping characin"
+  ]
+ },
+ "halieutaea-stellata": {
+  "gbif": 10465853,
+  "continents": [
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 18,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Batfish",
+   "Minipizza Batfish",
+   "Round Batfish",
+   "Starry Seabat",
+   "stellate seabat"
+  ]
+ },
+ "acipenser-stellatus": {
+  "order": "Acipenseriformes",
+  "gbif": 2402159,
+  "continents": [
+   "Asia",
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 42,
+  "fame": 2,
+  "status": "CR",
+  "aliases": [
+   "Sevruga",
+   "Star sturgeon",
+   "Starry sturgeon"
+  ]
+ },
+ "heteropneustes-fossilis": {
+  "gbif": 5202532,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 23,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Asian Stinging Catfish",
+   "Fossil Cat"
+  ]
+ },
+ "barbatula-barbatula": {
+  "family": "Nemacheilidae",
+  "gbif": 5204862,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 39,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Bearded stone loach",
+   "European Stone Loach",
+   "Siberian stone loach",
+   "groundling"
+  ]
+ },
+ "synanceia-verrucosa": {
+  "gbif": 5201174,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "piscivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 37,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Reef Stonefish"
+  ]
+ },
+ "polyxmia-nobilis": {
+  "continents": [
+   "Europe",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "aliases": [
+   "Animals",
+   "Animal"
+  ]
+ },
+ "morone-saxatalis": {
+  "order": "Perciformes",
+  "gbif": 2394612,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "aliases": [
+   "Atlantic Striped Bass",
+   "Linesider",
+   "Maryland Bass Hybrid",
+   "Palmetto Bass Hybrid",
+   "Paradise Bass Hybrid",
+   "Roccus"
+  ]
+ },
+ "plotosus-lineatus": {
+  "gbif": 7965247,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 30,
+  "fame": 2,
+  "aliases": [
+   "Striped catfish",
+   "Striped eel catfish"
+  ]
+ },
+ "anableps-anableps": {
+  "order": "Cyprinodontiformes",
+  "gbif": 2350683,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Four-eyed",
+   "Four-eyed fish",
+   "Largescale foureyes, Four-eyes",
+   "four-eyes",
+   "foureyed fish",
+   "largescale foureyes"
+  ]
+ },
+ "liparis-liparis": {
+  "gbif": 5712338,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Common Sea Snail",
+   "Ringbug",
+   "Striped seasnail, Sea-snail",
+   "Unctuous Sucker",
+   "sea snail",
+   "sea-snail"
+  ]
+ },
+ "microcanthus-strigatus": {
+  "order": "Perciformes",
+  "gbif": 2381246,
+  "continents": [
+   "Asia",
+   "Australia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Convict fish",
+   "Eastern stripey",
+   "Footballer",
+   "Western Stripey"
+  ]
+ },
+ "paralichthys-dentatus": {
+  "order": "Pleuronectiformes",
+  "gbif": 2408866,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 15,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "fluke",
+   "Flounder",
+   "Gulf Flounder",
+   "northern fluke"
+  ]
+ },
+ "saccopharynx-ampullaceus": {
+  "family": "Saccopharyngidae",
+  "gbif": 2415367,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 18,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Flask Gulper",
+   "Gulper",
+   "Gulper Eel",
+   "Taillight Gulper",
+   "pelican-fish"
+  ]
+ },
+ "monopterus-albus": {
+  "gbif": 5204081,
+  "continents": [
+   "Asia",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 32,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Asian swamp eel",
+   "Rice eel",
+   "White ricefield eel",
+   "Belut",
+   "Lai",
+   "Pa lai"
+  ]
+ },
+ "raniceps-raninus": {
+  "gbif": 5214962,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 24,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Lesser forkbeard",
+   "Tadpole-fish",
+   "Tommy Noddy",
+   "Trifurcated hake",
+   "lesser fork-beard"
+  ]
+ },
+ "megalops-atlanticus": {
+  "gbif": 5203123,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 30,
+  "fame": 2,
+  "status": "VU",
+  "aliases": [
+   "Silver king",
+   "Atlantic Tarpon",
+   "Silverfish"
+  ],
+  "notes": "The Atlantic tarpon is a ray-finned fish that inhabits coastal waters, estuaries, lagoons, and rivers."
+ },
+ "lactoria-fornasini": {
+  "family": "Ostraciidae",
+  "gbif": 2408112,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 25,
+  "fame": 3,
+  "aliases": [
+   "Backspine Cowfish",
+   "Cofferfish",
+   "Spiny-backed Cow-fish",
+   "Thornback Boxfish",
+   "Thornback Cow",
+   "Thorny-back Cow-fish"
+  ]
+ },
+ "albula-nemoptera": {
+  "family": "Albulidae",
+  "gbif": 5204105,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 9,
+  "fame": 3,
+  "status": "DD",
+  "aliases": [
+   "Caribbean Bonefish",
+   "shafted bonefish"
+  ]
+ },
+ "chaetodon-auriga": {
+  "gbif": 2385390,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 24,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Cross-stripe Butterfly",
+   "Diagonal Butterflyfish",
+   "Thread-fin Butterfly-fish",
+   "Threadfin",
+   "Threadfin Butterfly",
+   "Threadfin Coralfish"
+  ]
+ },
+ "iriatherina-werneri": {
+  "order": "Atheriniformes",
+  "gbif": 2411742,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 20,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Papuan Threadfin Rainbowfish",
+   "Threadfin Rainbow Fish"
+  ]
+ },
+ "triodon-macropterus": {
+  "order": "Tetraodontiformes",
+  "gbif": 5213390,
+  "continents": [
+   "Africa",
+   "Asia",
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 25,
+  "fame": 3,
+  "aliases": [
+   "Black-spot Keeled Pufferfish",
+   "Three-tooth Puffer",
+   "Threetooth puffer"
+  ]
+ },
+ "gasterosteus-aculeatus": {
+  "gbif": 4286327,
+  "continents": [
+   "Europe",
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 59,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "jack sharp",
+   "threespine stickleback",
+   "threespined stickleback",
+   "banstickle",
+   "barnystickle",
+   "barnytickle"
+  ]
+ },
+ "hoplias-malabaricus": {
+  "order": "Characiformes",
+  "gbif": 2352230,
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 18,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Tiger Characin",
+   "Trahira, Common wolf fish",
+   "tigerfish"
+  ]
+ },
+ "balantiocheilos-melanopterus": {
+  "gbif": 2363816,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 36,
+  "fame": 2,
+  "status": "VU",
+  "aliases": [
+   "tricolor shark",
+   "silver shark",
+   "shark minnow",
+   "parmička žraločí",
+   "Bala Shark"
+  ]
+ },
+ "percopsis-omiscomaycus": {
+  "gbif": 2401709,
+  "continents": [
+   "North America"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 13,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Trout-perch",
+   "Sand Minnow",
+   "troutperch",
+   "Silver Chub"
+  ]
+ },
+ "diplodus-vulgaris": {
+  "order": "Perciformes",
+  "gbif": 5210979,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 31,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Common two-bandedd sea bream",
+   "Blacktail Bream",
+   "Common two-banded seabream",
+   "Two-banded Seabream",
+   "two banded sea bream"
+  ]
+ },
+ "cyclothone-microdon": {
+  "gbif": 2347448,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 17,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Bristlemouth",
+   "Scaled Eye-nosed Fish",
+   "Small-Toothed Bristlemouth",
+   "Small-toothed Lantern Fish",
+   "Small-toothed Lantern-fish",
+   "Small-toothed Portholefish"
+  ]
+ },
+ "barbourisia-rufa": {
+  "gbif": 2351705,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 21,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Red whalefish",
+   "red velvet whalefish",
+   "Redvelvet Whalefish"
+  ]
+ },
+ "zoarces-viviparus": {
+  "gbif": 2381013,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 29,
+  "fame": 2,
+  "aliases": [
+   "European Eelpout",
+   "European eelpout, Eelpout",
+   "Viviparous eelpout",
+   "eelpout",
+   "eelpout, viviparous blenny",
+   "mutton-fish"
+  ]
+ },
+ "silurus-glanis": {
+  "order": "Siluriformes",
+  "gbif": 2337607,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 83,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "sheatfish",
+   "Danube Catfish",
+   "European Catfish",
+   "Sheat",
+   "Som catfish"
+  ]
+ },
+ "tanichthys-albonubes": {
+  "order": "Cypriniformes",
+  "gbif": 5207572,
+  "continents": [
+   "Asia",
+   "Australia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "DD",
+  "aliases": [
+   "Mountain Minnow",
+   "White cloud mountain minnow"
+  ]
+ },
+ "ostracion-meleagris": {
+  "family": "Ostraciidae",
+  "gbif": 8262148,
+  "continents": [
+   "Asia",
+   "Australia",
+   "North America"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 22,
+  "fame": 3,
+  "aliases": [
+   "ホワイトスポットハコフグ",
+   "Black Box-fish",
+   "Black Boxfish",
+   "Blue-spotted Boxfish",
+   "Ornate Boxfish",
+   "Spotted Boxfish"
+  ]
+ },
+ "zebrasoma-flavescens": {
+  "order": "Perciformes",
+  "gbif": 2379869,
+  "continents": [
+   "Australia"
+  ],
+  "diet": "herbivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 33,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Lemon Sailfin",
+   "Somber Surgeonfish",
+   "Yellow Sailfin Tang"
+  ]
+ },
+ "cryptocentrus-cinctus": {
+  "family": "Gobiidae",
+  "order": "Perciformes",
+  "gbif": 5209054,
+  "continents": [
+   "Asia",
+   "Australia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater",
+   "marine"
+  ],
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Banded Prawn Goby",
+   "Banded Shrimpgoby",
+   "Yellow Prawn-goby",
+   "Yellow Shrimp Goby",
+   "Yellow Shrimp-goby"
+  ]
+ },
+ "xenotilapia-papilio": {
+  "order": "Perciformes",
+  "gbif": 2369802,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 14,
+  "fame": 3,
+  "aliases": [
+   "Tanganyikan butterfly cichlid"
+  ]
+ },
+ "opistognathus-aurifrons": {
+  "order": "Perciformes",
+  "gbif": 2391774,
+  "diet": "carnivore",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 14,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Jack in the box"
+  ]
+ },
+ "botia-almorhae": {
+  "gbif": 2368023,
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 22,
+  "fame": 3,
+  "status": "LC",
+  "aliases": [
+   "Almorha Loach",
+   "Pakistani Loach",
+   "Yoyo"
+  ]
+ },
+ "danio-rerio": {
+  "gbif": 9797255,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "omnivore",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 52,
+  "fame": 1,
+  "status": "LC",
+  "aliases": [
+   "zebrafish",
+   "zebra fish"
+  ]
+ }
+}

@@ -1,0 +1,153 @@
+{
+ "mytilus-edulis": {
+  "gbif": 8288896,
+  "continents": [
+   "Europe",
+   "North America"
+  ],
+  "diet": "filter-feeder",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 46,
+  "fame": 1,
+  "aliases": [
+   "mussel",
+   "blue mussel",
+   "Bay Mussel",
+   "Common Blue Mussel",
+   "Edible Blue Mussel"
+  ]
+ },
+ "pholas-dactylus": {
+  "gbif": 2288792,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "filter-feeder",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 18,
+  "fame": 3
+ },
+ "margaritana-margaritifera": {
+  "gbif": 7911174,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "filter-feeder",
+  "habitat": [
+   "freshwater"
+  ],
+  "aliases": [
+   "Eastern Pearlshell",
+   "Scottish pearl mussel"
+  ]
+ },
+ "panopea-generosa": {
+  "gbif": 5189532,
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 29,
+  "fame": 2,
+  "aliases": [
+   "Pacific geoduck",
+   "太平洋潛泥蛤 (象拔蚌)"
+  ]
+ },
+ "nucula-nucleus": {
+  "gbif": 2285583,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "filter-feeder",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 9,
+  "fame": 3,
+  "aliases": [
+   "common nut clam",
+   "nuclear nut clam"
+  ]
+ },
+ "mya-arenaria": {
+  "gbif": 7791733,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "filter-feeder",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 27,
+  "fame": 3,
+  "aliases": [
+   "Ipswich clam",
+   "Softshell clam",
+   "Piss clam",
+   "Piss-clam",
+   "Steamer clam",
+   "Soft clam"
+  ]
+ },
+ "acanthocardia-aculeata": {
+  "gbif": 2286548,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "filter-feeder",
+  "habitat": [
+   "marine"
+  ],
+  "sitelinks": 16,
+  "fame": 3
+ },
+ "anodonta-cygnea": {
+  "gbif": 4374774,
+  "continents": [
+   "Europe"
+  ],
+  "diet": "filter-feeder",
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 28,
+  "fame": 2,
+  "status": "LC"
+ },
+ "penicillus-javanus": {
+  "gbif": 7725785,
+  "continents": [
+   "Asia"
+  ],
+  "diet": "filter-feeder",
+  "habitat": [
+   "marine"
+  ],
+  "aliases": [
+   "clam",
+   "common watering pot",
+   "watering pot shell"
+  ]
+ },
+ "dreissena-polymorpha": {
+  "gbif": 2287072,
+  "continents": [
+   "Europe",
+   "North America"
+  ],
+  "habitat": [
+   "freshwater"
+  ],
+  "sitelinks": 36,
+  "fame": 2,
+  "status": "LC",
+  "aliases": [
+   "Wandering Mussel",
+   "many-shaped dreissena"
+  ]
+ }
+}
