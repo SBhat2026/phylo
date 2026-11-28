@@ -27,13 +27,14 @@ for (const a of animals) orderCount[a.order] = (orderCount[a.order] || 0) + 1;
 const RANKS = ['kingdom', 'phylum', 'class', 'order', 'family', 'genus', 'species'];
 for (const a of animals) {
   // fame is derived from the legacy hand-curated EASY set + tier until Wikidata sitelinks are ingested.
-  a.fame = easy.has(a.common_name) || a.tier === 1 ? 1 : a.tier === 2 ? 2 : 3;
+  if (a.sitelinks == null) a.fame = easy.has(a.common_name) || a.tier === 1 ? 1 : a.tier === 2 ? 2 : 3; // sitelinks-derived fame (from data fixes) wins
   a.isolation = (orderCount[a.order] || 1) - 1;
 }
 
+const oldPar = new Map(JSON.parse(readFileSync(join(root, 'data/pool.json'), 'utf8')).map((p) => [p.id, p.par]));
 const pool = animals
   .filter((a) => a.fame <= 2 && RANKS.every((r) => a[r]) && (a.notes || '').length >= 60)
-  .map((a) => ({ id: a.id, fame: a.fame, isolation: a.isolation, cls: a.class, order: a.order }));
+  .map((a) => ({ id: a.id, fame: a.fame, isolation: a.isolation, cls: a.class, order: a.order, ...(oldPar.has(a.id) ? { par: oldPar.get(a.id) } : {}) }));
 
 writeFileSync(join(root, 'animals.json'), JSON.stringify(animals));
 writeFileSync(join(root, 'data/pool.json'), JSON.stringify(pool));

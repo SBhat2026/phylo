@@ -12,3 +12,8 @@ Licenses checked 2026-11-28 (figshare API `license` field / Wikidata policy). Ra
 
 Fetch (repeatable): figshare article ids above via `https://api.figshare.com/v2/articles/<id>` -> `files[].download_url` into `data/cache/traits/` (EltonTraits `MamFuncDat.txt`, `BirdFuncDat.txt`; AmphiBIO zip).
 Attribution: contains data from Wikidata (CC0), EltonTraits (CC0) and AmphiBIO (CC BY 4.0, Oliveira et al. 2017).
+
+## GBIF Backbone Taxonomy (correction)
+- License: **CC BY 4.0** (not CC0). Attribution: GBIF Secretariat, GBIF Backbone Taxonomy, https://doi.org/10.15468/39omei.
+- Fields used: `gbif` key, rank validation (family/order fixes), vernacular `aliases`, `continents`.
+- Not used: AnAge (license unverifiable); IUCN API; TimeTree; FishBase.
