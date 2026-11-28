@@ -1,0 +1,1 @@
+pool 1330 avg par 11.55 naive win rate 43.8% par>8: 981

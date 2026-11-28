@@ -1,0 +1,7128 @@
+{
+  "orycteropus-afer": {
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "proteles-cristata": {
+    "mass_kg": 8.139,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "cephalophus-spadix": {
+    "diet": "herbivore",
+    "mass_kg": 56,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "melanerpes-formicivorus": {
+    "diet": "granivore",
+    "mass_kg": 0.07962,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "pygoscelis-adeliae": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "cephalophus-adersi": {
+    "diet": "herbivore",
+    "mass_kg": 9.25,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "atherurus-africanus": {
+    "diet": "herbivore",
+    "mass_kg": 1.934,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "pyxicephalus-adspersus": {
+    "diet": "carnivore",
+    "mass_kg": 1.4,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "loxodonta-africana": {
+    "mass_kg": 3940,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "aviceda-cuculoides": {
+    "diet": "omnivore",
+    "mass_kg": 0.277,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "podica-senegalensis": {
+    "diet": "omnivore",
+    "mass_kg": 0.599,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "loxodonta-cyclotis": {
+    "diet": "herbivore",
+    "mass_kg": 4750,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "actophilornis-africanus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "trichechus-senegalensis": {
+    "diet": "herbivore",
+    "mass_kg": 454,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "hildebrandtia-ornata": {
+    "activity": "nocturnal"
+  },
+  "nandinia-binotata": {
+    "mass_kg": 2,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "cypsiurus-parvus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "myosciurus-pumilio": {
+    "diet": "herbivore",
+    "mass_kg": 0.165,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "poecilogale-albinucha": {
+    "diet": "carnivore",
+    "mass_kg": 0.34,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "gyps-africanus": {
+    "diet": "scavenger",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "lycaon-pictus": {
+    "mass_kg": 22.05,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "psittacula-eupatria": {
+    "diet": "herbivore",
+    "mass_kg": 0.214,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "galago-alleni": {
+    "diet": "nectarivore",
+    "mass_kg": 0.26,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "allenopithecus-nigroviridis": {
+    "diet": "insectivore",
+    "mass_kg": 4.75,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "pyrrhocorax-graculus": {
+    "diet": "insectivore",
+    "mass_kg": 0.211,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "marmota-marmota": {
+    "diet": "herbivore",
+    "mass_kg": 2.01,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "tachymarptis-melba": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "inia-geoffrensis": {
+    "diet": "piscivore",
+    "mass_kg": 129.3,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "trichechus-inunguis": {
+    "diet": "herbivore",
+    "mass_kg": 480,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "taxidea-taxus": {
+    "mass_kg": 7.108,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "botaurus-lentiginosus": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "ursus-americanus": {
+    "mass_kg": 99.95,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "cinclus-mexicanus": {
+    "diet": "insectivore",
+    "mass_kg": 0.05668,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "vampyrum-spectrum": {
+    "mass_kg": 0.1676,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "martes-americana": {
+    "mass_kg": 1.25,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "ochotona-princeps": {
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "turdus-migratorius": {
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "neurotrichus-gibbsii": {
+    "diet": "insectivore",
+    "mass_kg": 0.0089,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "cinnyricinclus-leucogaster": {
+    "diet": "frugivore",
+    "mass_kg": 0.044,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "synthliboramphus-antiquus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "vultur-gryphus": {
+    "diet": "scavenger",
+    "mass_kg": 11.24,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "phoenicoparrus-andinus": {
+    "diet": "herbivore",
+    "mass_kg": 4.9,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "conepatus-chinga": {
+    "diet": "insectivore",
+    "mass_kg": 1.918,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "genetta-angolensis": {
+    "mass_kg": 1.65,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "arctocebus-calabarensis": {
+    "mass_kg": 0.21,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "anhinga-anhinga": {
+    "diet": "piscivore",
+    "mass_kg": 1.235,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "lepus-alleni": {
+    "diet": "herbivore",
+    "mass_kg": 3.685,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "ammotragus-lervia": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "salamandrina-terdigitata": {
+    "activity": "cathemeral"
+  },
+  "turdoides-squamiceps": {
+    "diet": "insectivore",
+    "mass_kg": 0.07288,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "aneides-lugubris": {
+    "diet": "insectivore"
+  },
+  "vulpes-lagopus": {
+    "diet": "carnivore",
+    "mass_kg": 3.584,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "lepus-arcticus": {
+    "diet": "herbivore",
+    "mass_kg": 4.405,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "gavia-arctica": {
+    "diet": "piscivore",
+    "mass_kg": 2.251,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "astrapia-nigra": {
+    "diet": "insectivore",
+    "mass_kg": 0.19,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "pericrocotus-divaricatus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "cypsiurus-balasiensis": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "terpsiphone-paradisi": {
+    "diet": "insectivore",
+    "mass_kg": 0.01923,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "lepus-capensis": {
+    "mass_kg": 3.262,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "elephas-maximus": {
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "catopuma-temminckii": {
+    "mass_kg": 11.5,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "fratercula-arctica": {
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "lagenorhynchus-acutus": {
+    "diet": "piscivore",
+    "mass_kg": 182,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "alectura-lathami": {
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "litoria-dayi": {
+    "mass_kg": 0.00233,
+    "size": "tiny"
+  },
+  "aegotheles-cristatus": {
+    "diet": "insectivore",
+    "mass_kg": 0.04278,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "hydromys-chrysogaster": {
+    "diet": "insectivore",
+    "mass_kg": 0.4798,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "daubentonia-madagascariensis": {
+    "diet": "omnivore",
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "cyanopica-cyanus": {
+    "diet": "insectivore",
+    "mass_kg": 0.09591,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "babyrousa-babyrussa": {
+    "mass_kg": 100,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "camelus-bactrianus": {
+    "mass_kg": 690,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "berardius-bairdii": {
+    "diet": "insectivore",
+    "mass_kg": 11380,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "haliaeetus-leucocephalus": {
+    "diet": "carnivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "cacajao-calvus": {
+    "diet": "frugivore",
+    "mass_kg": 5.796,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "icterus-galbula": {
+    "diet": "insectivore",
+    "mass_kg": 0.03283,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "coereba-flaveola": {
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "oceanodroma-castro": {
+    "diet": "insectivore",
+    "mass_kg": 0.04614,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "cephalophus-zebra": {
+    "diet": "herbivore",
+    "mass_kg": 17.5,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "lacedo-pulchella": {
+    "diet": "insectivore",
+    "mass_kg": 0.04727,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "prionodon-linsang": {
+    "mass_kg": 0.7,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "hemigalus-derbyanus": {
+    "mass_kg": 2.322,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "phrynomantis-bifasciatus": {
+    "diet": "insectivore",
+    "activity": "nocturnal"
+  },
+  "coracina-striata": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "rucervus-duvaucelii": {
+    "mass_kg": 171.2,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "macaca-sylvanus": {
+    "diet": "herbivore",
+    "mass_kg": 7,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "hyla-gratiosa": {
+    "diet": "insectivore",
+    "activity": "crepuscular"
+  },
+  "tyto-alba": {
+    "diet": "carnivore",
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "thamnophilus-doliatus": {
+    "diet": "insectivore",
+    "mass_kg": 0.02703,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "turnix-suscitator": {
+    "diet": "granivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "micrastur-ruficollis": {
+    "diet": "carnivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "strix-varia": {
+    "mass_kg": 0.7115,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "otocyon-megalotis": {
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "catopuma-badia": {
+    "mass_kg": 2.5,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "anser-fabalis": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "macaca-arctoides": {
+    "mass_kg": 5,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "procnias-averano": {
+    "diet": "frugivore",
+    "mass_kg": 0.1461,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "manacus-manacus": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "erignathus-barbatus": {
+    "diet": "insectivore",
+    "mass_kg": 280,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "martes-foina": {
+    "mass_kg": 1.541,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "dorcatragus-megalotis": {
+    "diet": "herbivore",
+    "mass_kg": 10.25,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "megaceryle-alcyon": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "delphinapterus-leucas": {
+    "diet_text": "Feeds on fish, squid, octopus, and crustaceans",
+    "diet": "piscivore",
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "vulpes-bengalensis": {
+    "mass_kg": 2.726,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "panthera-tigris": {
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "dendrolagus-bennettianus": {
+    "mass_kg": 10.95,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "coendou-bicolor": {
+    "diet": "herbivore",
+    "mass_kg": 4.05,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "ovis-canadensis": {
+    "diet": "herbivore",
+    "mass_kg": 74.64,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "macrotis-lagotis": {
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "arctictis-binturong": {
+    "diet": "omnivore",
+    "mass_kg": 9.875,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "bison-bison": {
+    "diet": "herbivore",
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "aviceda-leuphotes": {
+    "diet": "insectivore",
+    "mass_kg": 0.194,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "colobus-satanas": {
+    "diet": "herbivore",
+    "mass_kg": 4.32,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "balearica-pavonina": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "francolinus-francolinus": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "alouatta-caraya": {
+    "diet": "herbivore",
+    "mass_kg": 5.862,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "milvus-migrans": {
+    "diet": "scavenger",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "melanocorypha-yeltoniensis": {
+    "diet": "granivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "eulemur-macaco": {
+    "diet": "herbivore",
+    "mass_kg": 2.04,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "monasa-atra": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "rattus-rattus": {
+    "mass_kg": 0.2291,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "diceros-bicornis": {
+    "diet": "herbivore",
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "rynchops-niger": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "ateles-paniscus": {
+    "mass_kg": 7.9,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "ciconia-nigra": {
+    "diet": "piscivore",
+    "mass_kg": 2.926,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "coragyps-atratus": {
+    "diet": "scavenger",
+    "mass_kg": 1.882,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "dryocopus-martius": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "ptilinopus-cinctus": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "canis-mesomelas": {
+    "mass_kg": 8.5,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "conopophaga-melanogaster": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "vireo-atricapilla": {
+    "diet": "insectivore",
+    "activity": "diurnal"
+  },
+  "melithreptus-gularis": {
+    "diet": "nectarivore",
+    "mass_kg": 0.01944,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "eremopterix-nigriceps": {
+    "diet": "granivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "coracina-novaehollandiae": {
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "chionis-minor": {
+    "diet": "carnivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "felis-nigripes": {
+    "diet": "carnivore",
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "mustela-nigripes": {
+    "mass_kg": 0.85,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "ateles-geoffroyi": {
+    "diet": "frugivore",
+    "mass_kg": 5.285,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "ardea-melanocephala": {
+    "diet": "carnivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "cygnus-melancoryphus": {
+    "diet": "herbivore",
+    "mass_kg": 4.712,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "dinopium-benghalense": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "caluromysiops-irrupta": {
+    "diet": "herbivore",
+    "mass_kg": 0.25,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "lepus-californicus": {
+    "mass_kg": 2.422,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "cynomys-ludovicianus": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "pheucticus-tibialis": {
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "prunella-atrogularis": {
+    "diet": "insectivore",
+    "mass_kg": 0.0185,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "pteroptochos-tarnii": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "anthracothorax-nigricollis": {
+    "diet": "nectarivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "aegithalos-concinnus": {
+    "diet": "insectivore",
+    "mass_kg": 0.0061,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "antilope-cervicapra": {
+    "mass_kg": 37.5,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "mesoplodon-densirostris": {
+    "diet": "insectivore",
+    "mass_kg": 2300,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "vulpes-cana": {
+    "mass_kg": 0.9369,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "damaliscus-pygargus": {
+    "diet": "herbivore",
+    "mass_kg": 102,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "genetta-tigrina": {
+    "mass_kg": 2.225,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "crossoptilon-auritum": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "parus-caeruleus": {
+    "diet": "insectivore",
+    "mass_kg": 0.0133,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "balaenoptera-musculus": {
+    "diet_text": "Filter feeds on krill",
+    "diet": "filter-feeder",
+    "mass_kg": 190000,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "ara-ararauna": {
+    "diet": "herbivore",
+    "mass_kg": 1.125,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "coracias-cyanogaster": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "loriculus-galgulus": {
+    "diet": "frugivore",
+    "mass_kg": 0.028,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "lepidothrix-coronata": {
+    "diet": "frugivore",
+    "mass_kg": 0.00834,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "momotus-momota": {
+    "diet": "insectivore",
+    "mass_kg": 0.115,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "entomyzon-cyanotis": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "erythrura-trichroa": {
+    "diet": "granivore",
+    "mass_kg": 0.01439,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "sula-nebouxii": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "amazona-aestiva": {
+    "diet": "frugivore",
+    "mass_kg": 0.451,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "megalaima-asiatica": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "luscinia-svecica": {
+    "diet": "insectivore",
+    "mass_kg": 0.01723,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "bulweria-bulwerii": {
+    "diet": "insectivore",
+    "mass_kg": 0.09899,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "cochlearius-cochlearius": {
+    "diet": "insectivore",
+    "mass_kg": 0.6432,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "marmota-bobak": {
+    "diet": "herbivore",
+    "mass_kg": 5.5,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "lynx-rufus": {
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "trichosurus-caninus": {
+    "diet": "herbivore",
+    "mass_kg": 3.5,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "bombycilla-garrulus": {
+    "diet": "frugivore",
+    "mass_kg": 0.05441,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "redunca-redunca": {
+    "mass_kg": 44.05,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "larus-philadelphia": {
+    "diet": "insectivore",
+    "mass_kg": 0.2107,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "tragelaphus-eurycerus": {
+    "diet": "herbivore",
+    "mass_kg": 329,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "polypedates-otilophus": {
+    "diet": "insectivore",
+    "activity": "nocturnal"
+  },
+  "pan-paniscus": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "aegolius-funereus": {
+    "diet": "carnivore",
+    "mass_kg": 0.1372,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "pongo-pygmaeus": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "thomomys-bottae": {
+    "diet": "herbivore",
+    "mass_kg": 0.1148,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "tursiops-truncatus": {
+    "diet": "piscivore",
+    "mass_kg": 175,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "balaena-mysticetus": {
+    "diet_text": "Filter feeds on copepods, krill, and small crustaceans",
+    "diet": "filter-feeder",
+    "mass_kg": 100000,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "dasyprocta-leporina": {
+    "diet": "herbivore",
+    "mass_kg": 3.02,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "tadarida-brasiliensis": {
+    "diet": "insectivore",
+    "mass_kg": 0.01249,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "coendou-prehensilis": {
+    "diet": "herbivore",
+    "mass_kg": 4.4,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "tapirus-terrestris": {
+    "diet": "herbivore",
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "cebus-apella": {
+    "mass_kg": 2.5,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "lepus-europaeus": {
+    "mass_kg": 3.74,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "lichmera-indistincta": {
+    "diet": "nectarivore",
+    "mass_kg": 0.01118,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "hyaena-brunnea": {
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "apteryx-australis": {
+    "diet": "insectivore",
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "eulemur-fulvus": {
+    "diet": "herbivore",
+    "mass_kg": 3.15,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "pelecanus-occidentalis": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "rattus-norvegicus": {
+    "mass_kg": 0.3383,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "geocapromys-brownii": {
+    "diet": "herbivore",
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "phyllomedusa-tarsius": {
+    "diet": "insectivore",
+    "activity": "nocturnal"
+  },
+  "dendrocopos-moluccensis": {
+    "diet": "insectivore",
+    "mass_kg": 0.01615,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "anthreptes-malacensis": {
+    "diet": "insectivore",
+    "mass_kg": 0.01133,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "nilaus-afer": {
+    "diet": "insectivore",
+    "mass_kg": 0.01906,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "treron-waalia": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "sylvilagus-bachmani": {
+    "diet": "herbivore",
+    "mass_kg": 0.6432,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "bettongia-penicillata": {
+    "mass_kg": 1.3,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "phascogale-tapoatafa": {
+    "mass_kg": 0.1935,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "petrogale-penicillata": {
+    "diet": "herbivore",
+    "mass_kg": 7.1,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "micropsitta-pusio": {
+    "diet": "herbivore",
+    "mass_kg": 0.014,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "coeligena-lutetiae": {
+    "diet": "nectarivore",
+    "mass_kg": 0.00729,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "lithobates-catesbeianus": {
+    "diet": "omnivore",
+    "mass_kg": 0.4678,
+    "activity": "cathemeral",
+    "size": "huge"
+  },
+  "peolagus-marjorita": {
+    "diet_text": "Herbivorous",
+    "diet": "herbivore"
+  },
+  "phocoena-spinipinnis": {
+    "diet": "piscivore",
+    "mass_kg": 60,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "melogale-personata": {
+    "mass_kg": 1.702,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "athene-cunicularia": {
+    "diet": "carnivore",
+    "mass_kg": 0.1506,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "cyanoliseus-patagonus": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "speothos-venaticus": {
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "potamochoerus-porcus": {
+    "diet": "herbivore",
+    "mass_kg": 70,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "campylorhynchus-brunneicapillus": {
+    "mass_kg": 0.0389,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "gymnogyps-californianus": {
+    "diet": "scavenger",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "callipepla-californica": {
+    "diet": "granivore",
+    "mass_kg": 0.1657,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "zalophus-californianus": {
+    "mass_kg": 80,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "amietophrynus-superciliaris": {
+    "diet": "insectivore",
+    "activity": "nocturnal"
+  },
+  "wilsonia-canadensis": {
+    "diet": "insectivore",
+    "mass_kg": 0.01004,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "lynx-canadensis": {
+    "mass_kg": 9.373,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "rhinella-marina": {
+    "diet": "carnivore",
+    "mass_kg": 0.1062,
+    "activity": "cathemeral",
+    "size": "large"
+  },
+  "aonyx-capensis": {
+    "mass_kg": 19,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "bathyergus-suillus": {
+    "diet": "herbivore",
+    "mass_kg": 0.625,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "daption-capense": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "trachypithecus-pileatus": {
+    "diet": "herbivore",
+    "mass_kg": 11.45,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "perissocephalus-tricolor": {
+    "diet": "frugivore",
+    "mass_kg": 0.3389,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "hydrochoerus-hydrochaeris": {
+    "diet_text": "Grazes on grasses, aquatic plants, and fruit",
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "caracal-caracal": {
+    "mass_kg": 13.75,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "trichechus-manatus": {
+    "mass_kg": 433.3,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "rangifer-tarandus": {
+    "diet": "herbivore",
+    "mass_kg": 86.03,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "merops-nubicus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "phalcoboenus-carunculatus": {
+    "diet": "omnivore",
+    "mass_kg": 0.991,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "osteocephalus-oophagus": {
+    "activity": "crepuscular"
+  },
+  "casuarius-casuarius": {
+    "diet_text": "Eats fallen fruit, fungi, small vertebrates, and insects",
+    "diet": "insectivore"
+  },
+  "felis-catus": {
+    "mass_kg": 2.885,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "bubulcus-ibis": {
+    "mass_kg": 0.3659,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "typhlonectes-compressicauda": {
+    "diet": "insectivore",
+    "mass_kg": 0.6,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "leptopterus-chabert": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "papio-ursinus": {
+    "diet": "herbivore",
+    "mass_kg": 17.73,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "catagonus-wagneri": {
+    "diet": "herbivore",
+    "mass_kg": 35.57,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "rupicapra-rupicapra": {
+    "diet": "herbivore",
+    "mass_kg": 26.1,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "ramphastos-vitellinus": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "acinonyx-jubatus": {
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "aphelocephala-pectoralis": {
+    "diet": "insectivore",
+    "mass_kg": 0.009,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "pomatostomus-ruficeps": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "francolinus-castaneicollis": {
+    "diet": "insectivore",
+    "mass_kg": 0.7915,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "phoenicopterus-chilensis": {
+    "diet": "insectivore",
+    "mass_kg": 2.277,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "chaetura-pelagica": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "pan-troglodytes": {
+    "diet": "frugivore",
+    "mass_kg": 42.5,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "chinchilla-lanigera": {
+    "diet": "herbivore",
+    "mass_kg": 0.417,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "abrocoma-cinerea": {
+    "diet": "herbivore",
+    "mass_kg": 0.25,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "felis-bieti": {
+    "diet": "carnivore",
+    "mass_kg": 5.5,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "egretta-eulophotes": {
+    "diet": "insectivore",
+    "mass_kg": 0.4618,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "melogale-moschata": {
+    "mass_kg": 0.8053,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "andrias-davidianus": {
+    "mass_kg": 4.1,
+    "size": "huge"
+  },
+  "rhinopithecus-roxellana": {
+    "mass_kg": 13.46,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "hydropotes-inermis": {
+    "diet": "herbivore",
+    "mass_kg": 14,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "batis-molitor": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "aegypius-monachus": {
+    "diet": "scavenger",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "nucifraga-columbiana": {
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "neofelis-nebulosa": {
+    "diet": "carnivore",
+    "mass_kg": 19.68,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "microhierax-caerulescens": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "coeligena-torquata": {
+    "diet": "nectarivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "pecari-tajacu": {
+    "diet": "herbivore",
+    "mass_kg": 21.27,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "myioborus-torquatus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "incilius-alvarius": {
+    "diet": "insectivore",
+    "mass_kg": 0.2377,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "sarkidiornis-melanotos": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "cephalorhynchus-commersonii": {
+    "diet": "piscivore",
+    "mass_kg": 72.4,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "buteogallus-anthracinus": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "geospiza-scandens": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "cuculus-canorus": {
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "pelecanoides-urinatrix": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "delphinus-delphis": {
+    "diet": "insectivore",
+    "mass_kg": 80,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "somateria-mollissima": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "taurotragus-oryx": {
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "tringa-nebularia": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "alcelaphus-buselaphus": {
+    "mass_kg": 171,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "upupa-epops": {
+    "diet": "insectivore",
+    "mass_kg": 0.06693,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "falco-tinnunculus": {
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "alcedo-atthis": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "eudynamys-scolopaceus": {
+    "diet": "frugivore",
+    "mass_kg": 0.1949,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "gavia-immer": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "callithrix-jacchus": {
+    "diet": "herbivore",
+    "mass_kg": 0.292,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "smilisca-baudinii": {
+    "activity": "nocturnal"
+  },
+  "uria-aalge": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "lissotriton-vulgaris": {
+    "diet": "carnivore",
+    "mass_kg": 0.0031,
+    "activity": "cathemeral",
+    "size": "tiny"
+  },
+  "didelphis-marsupialis": {
+    "mass_kg": 1.091,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "paradoxurus-hermaphroditus": {
+    "mass_kg": 3.157,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "pelodytes-punctatus": {
+    "diet": "insectivore",
+    "mass_kg": 0.00303,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "nyctidromus-albicollis": {
+    "diet": "insectivore",
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "planigale-maculata": {
+    "mass_kg": 0.011,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "aythya-ferina": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "phalaenoptilus-nuttallii": {
+    "diet": "insectivore",
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "phocoena-phocoena": {
+    "diet": "piscivore",
+    "mass_kg": 52.5,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "nyctibius-griseus": {
+    "diet": "insectivore",
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "pseudocheirus-peregrinus": {
+    "mass_kg": 0.9,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "phoca-vitulina": {
+    "diet": "piscivore",
+    "mass_kg": 100,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "gallinago-gallinago": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "saimiri-sciureus": {
+    "diet_text": "Frugivore, insectivore",
+    "diet": "insectivore",
+    "mass_kg": 0.7432,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "apus-apus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "sterna-hirundo": {
+    "mass_kg": 0.1292,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "tupaia-glis": {
+    "diet": "insectivore",
+    "mass_kg": 0.1698,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "desmodus-rotundus": {
+    "diet": "carnivore",
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "vombatus-ursinus": {
+    "mass_kg": 26,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "lagothrix-lagotricha": {
+    "diet": "frugivore",
+    "mass_kg": 6.3,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "geothlypis-trichas": {
+    "diet": "insectivore",
+    "mass_kg": 0.00954,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "dryotriorchis-spectabilis": {
+    "diet": "carnivore",
+    "mass_kg": 0.697,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "eleutherodactylus-coqui": {
+    "diet": "insectivore",
+    "activity": "nocturnal"
+  },
+  "crex-crex": {
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "vulpes-corsac": {
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "discoglossus-montalentii": {
+    "diet": "insectivore",
+    "activity": "cathemeral"
+  },
+  "spalacopus-cyanus": {
+    "mass_kg": 0.1275,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "branta-canadensis": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "saguinus-oedipus": {
+    "diet": "omnivore",
+    "mass_kg": 0.43,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "canis-latrans": {
+    "diet": "carnivore",
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "myocastor-coypus": {
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "dromas-ardeola": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "cerdocyon-thous": {
+    "mass_kg": 5.24,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "aethia-cristatella": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "nipponia-nippon": {
+    "diet": "piscivore",
+    "mass_kg": 1.9,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "hystrix-cristata": {
+    "diet": "herbivore",
+    "mass_kg": 16.25,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "spilornis-cheela": {
+    "diet": "carnivore",
+    "mass_kg": 0.5977,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "parus-cristatus": {
+    "diet": "insectivore",
+    "mass_kg": 0.01104,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "epthianura-tricolor": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "haematoderus-militaris": {
+    "diet": "frugivore",
+    "mass_kg": 0.227,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "prionochilus-percussus": {
+    "diet": "frugivore",
+    "mass_kg": 0.006,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "gorilla-gorilla": {
+    "diet": "herbivore",
+    "mass_kg": 131.6,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "harpyhaliaetus-coronatus": {
+    "diet": "carnivore",
+    "mass_kg": 2.95,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "stephanoaetus-coronatus": {
+    "diet": "carnivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "notaden-bennettii": {
+    "mass_kg": 0.01729,
+    "size": "medium"
+  },
+  "amazona-leucocephala": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "solenodon-cubanus": {
+    "diet": "omnivore",
+    "mass_kg": 0.65,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "todus-multicolor": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "leptosomus-discolor": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "pteroglossus-beauharnaesii": {
+    "diet": "frugivore",
+    "mass_kg": 0.2159,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "calidris-ferruginea": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "ziphius-cavirostris": {
+    "diet": "insectivore",
+    "mass_kg": 4775,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "litoria-gracilenta": {
+    "mass_kg": 0.0037,
+    "size": "tiny"
+  },
+  "ovis-dalli": {
+    "diet": "herbivore",
+    "mass_kg": 55.65,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "phocoenoides-dalli": {
+    "diet": "piscivore",
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "pelecanus-crispus": {
+    "diet": "piscivore",
+    "mass_kg": 9.512,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "anhinga-melanogaster": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "rhinoderma-darwinii-darwin-s-mouthbreeder": {
+    "diet": "insectivore",
+    "mass_kg": 0.03,
+    "activity": "cathemeral",
+    "size": "medium"
+  },
+  "petromus-typicus": {
+    "diet": "herbivore",
+    "mass_kg": 0.224,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "myotis-daubentonii": {
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "peromyscus-maniculatus": {
+    "diet": "insectivore",
+    "mass_kg": 0.02128,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "octodon-degus": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "capromys-pilorides": {
+    "diet": "herbivore",
+    "mass_kg": 5.65,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "grus-virgo": {
+    "diet": "granivore",
+    "mass_kg": 2.417,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "neotis-denhami": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "dipodomys-deserti": {
+    "diet": "herbivore",
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "cuon-alpinus": {
+    "diet": "carnivore",
+    "mass_kg": 14.17,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "hipposideros-diadema": {
+    "diet": "insectivore",
+    "mass_kg": 0.04376,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "propithecus-diadema": {
+    "diet": "herbivore",
+    "mass_kg": 7.5,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "cercopithecus-diana": {
+    "diet": "frugivore",
+    "mass_kg": 4.175,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "ammodorcas-clarkei": {
+    "mass_kg": 28.05,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "chrysococcyx-caprius": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "canis-lupus": {
+    "diet": "carnivore",
+    "mass_kg": 32.18,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "eurystomus-orientalis": {
+    "diet": "insectivore",
+    "mass_kg": 0.143,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "bos-taurus": {
+    "mass_kg": 900,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "ovis-aries": {
+    "mass_kg": 50,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "chiasmocleis-ventrimaculata": {
+    "diet": "insectivore",
+    "activity": "nocturnal"
+  },
+  "phalacrocorax-auritus": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "francolinus-bicalcaratus": {
+    "diet": "herbivore",
+    "mass_kg": 0.4395,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "camelus-dromedarius": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "dugong-dugon": {
+    "diet": "herbivore",
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "leptodactylus-gracilis": {
+    "diet": "insectivore",
+    "activity": "diurnal"
+  },
+  "salamandrella-keyserlingii": {
+    "mass_kg": 0.0069,
+    "size": "small"
+  },
+  "podiceps-nigricollis": {
+    "diet": "insectivore",
+    "mass_kg": 0.4124,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "limnodynastes-dumerilii": {
+    "mass_kg": 0.01531,
+    "size": "medium"
+  },
+  "tamias-striatus": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "sylvilagus-floridanus": {
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "heleophryne-orientalis": {
+    "activity": "cathemeral"
+  },
+  "macropus-giganteus": {
+    "diet": "herbivore",
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "conepatus-leuconotus": {
+    "diet": "insectivore",
+    "mass_kg": 3.5,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "gorilla-beringei": {
+    "diet": "herbivore",
+    "mass_kg": 149.3,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "sturnella-magna": {
+    "diet": "insectivore",
+    "mass_kg": 0.09176,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "vidua-paradisaea": {
+    "diet": "granivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "dasyurus-viverrinus": {
+    "mass_kg": 1.09,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "platycercus-eximius": {
+    "diet": "herbivore",
+    "mass_kg": 0.104,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "megascops-asio": {
+    "diet": "insectivore",
+    "mass_kg": 0.18,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "nyctimene-robinsoni": {
+    "mass_kg": 0.04948,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "psophodes-olivaceus": {
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "neotoma-floridana": {
+    "diet": "herbivore",
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "ameerega-bilinguis": {
+    "diet": "insectivore",
+    "mass_kg": 0.00115,
+    "size": "tiny"
+  },
+  "caenolestes-fuliginosus": {
+    "diet": "insectivore",
+    "mass_kg": 0.0278,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "rousettus-aegyptiacus": {
+    "diet": "frugivore",
+    "mass_kg": 0.1322,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "nycteris-thebaica": {
+    "mass_kg": 0.00981,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "eudromia-elegans": {
+    "mass_kg": 0.7029,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "nectogale-elegans": {
+    "diet": "piscivore",
+    "mass_kg": 0.0325,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "chalcophaps-indica": {
+    "diet": "herbivore",
+    "mass_kg": 0.1365,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "aulacorhynchus-prasinus": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "aptenodytes-forsteri": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "dromaius-novaehollandiae": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "ensatina-eschscholtzii": {
+    "mass_kg": 0.061,
+    "size": "large"
+  },
+  "pelophylax-epeiroticus": {
+    "mass_kg": 0.05902,
+    "size": "large"
+  },
+  "mustela-erminea": {
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "canis-simensis": {
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "meles-meles": {
+    "mass_kg": 13,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "castor-fiber": {
+    "diet": "herbivore",
+    "mass_kg": 19,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "botaurus-stellaris": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "sorex-araneus": {
+    "mass_kg": 0.01,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "numenius-arquata": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "gyps-fulvus": {
+    "diet": "scavenger",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "lynx-lynx": {
+    "diet": "carnivore",
+    "mass_kg": 17.95,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "haematopus-ostralegus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "remiz-pendulinus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "glaucidium-passerinum": {
+    "diet": "carnivore",
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "sciurus-vulgaris": {
+    "mass_kg": 0.333,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "accipiter-nisus": {
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "platalea-leucorodia": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "certhia-familiaris": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "merops-apiaster": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "ursus-arctos": {
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "rana-temporaria": {
+    "diet": "insectivore",
+    "mass_kg": 0.0476,
+    "activity": "cathemeral",
+    "size": "medium"
+  },
+  "salamandra-salamandra": {
+    "diet": "insectivore",
+    "mass_kg": 0.0358,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "tadarida-teniotis": {
+    "diet": "insectivore",
+    "mass_kg": 0.02704,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "carduelis-carduelis": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "cricetus-cricetus": {
+    "diet": "herbivore",
+    "mass_kg": 0.51,
+    "size": "small"
+  },
+  "pernis-apivorus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "mustela-lutreola": {
+    "diet": "carnivore",
+    "mass_kg": 0.44,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "talpa-europaea": {
+    "mass_kg": 0.077,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "caprimulgus-europaeus": {
+    "diet": "insectivore",
+    "mass_kg": 0.067,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "lutra-lutra": {
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "oryctolagus-cuniculus": {
+    "mass_kg": 1.832,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "erithacus-rubecula": {
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "coracias-garrulus": {
+    "diet": "insectivore",
+    "mass_kg": 0.146,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "phalacrocorax-aristotelis": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "spermophilus-citellus": {
+    "mass_kg": 0.29,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "hyla-arborea": {
+    "diet": "insectivore",
+    "mass_kg": 0.0095,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "ciconia-ciconia": {
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "gerygone-palpebrosa": {
+    "diet": "insectivore",
+    "mass_kg": 0.0074,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "eupleres-goudotii": {
+    "mass_kg": 3,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "dama-dama": {
+    "diet": "herbivore",
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "pseudorca-crassidens": {
+    "diet": "insectivore",
+    "mass_kg": 1360,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "fossa-fossana": {
+    "mass_kg": 1.5,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "sminthopsis-crassicaudata": {
+    "mass_kg": 0.015,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "notomys-cervinus": {
+    "diet": "herbivore",
+    "mass_kg": 0.035,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "acrobates-pygmaeus": {
+    "diet": "insectivore",
+    "mass_kg": 0.012,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "buteo-regalis": {
+    "diet": "carnivore",
+    "mass_kg": 1.437,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "lophornis-chalybeus": {
+    "diet": "nectarivore",
+    "mass_kg": 0.003,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "avocettula-recurvirostris": {
+    "diet": "nectarivore",
+    "mass_kg": 0.0042,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "balaenoptera-physalus": {
+    "diet": "insectivore",
+    "mass_kg": 70000,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "neophocaena-phocaenoides": {
+    "diet": "piscivore",
+    "mass_kg": 32.5,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "agapornis-fischeri": {
+    "diet": "granivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "prionailurus-viverrinus": {
+    "mass_kg": 9.14,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "prionailurus-planiceps": {
+    "mass_kg": 6.75,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "hyalinobatrachium-fleischmanni": {
+    "diet": "insectivore",
+    "activity": "nocturnal"
+  },
+  "macronous-ptilosus": {
+    "diet": "insectivore",
+    "mass_kg": 0.018,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "dryomys-nitedula": {
+    "diet": "herbivore",
+    "mass_kg": 0.0336,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "phaner-furcifer": {
+    "diet": "nectarivore",
+    "mass_kg": 0.4,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "thalurania-furcata": {
+    "diet": "nectarivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "cryptoprocta-ferox": {
+    "diet_text": "Preys on lemurs, birds, and small mammals",
+    "diet": "carnivore",
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "tetracerus-quadricornis": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "atelerix-albiventris": {
+    "diet": "carnivore",
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "anaxyrus-fowleri": {
+    "diet": "insectivore",
+    "mass_kg": 0.0349,
+    "size": "medium"
+  },
+  "pontoporia-blainvillei": {
+    "diet": "piscivore",
+    "mass_kg": 40.5,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "stictonetta-naevosa": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "lophornis-magnificus": {
+    "diet": "insectivore",
+    "mass_kg": 0.0027,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "chlamydosaurus-kingii": {
+    "diet_text": "Eats insects, spiders, small lizards, and rodents",
+    "diet": "insectivore"
+  },
+  "cruziohyla-craspedopus": {
+    "activity": "nocturnal"
+  },
+  "buteo-galapagoensis": {
+    "diet": "carnivore",
+    "mass_kg": 1.137,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "spheniscus-mendiculus": {
+    "mass_kg": 1.922,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "epomophorus-gambianus": {
+    "diet": "frugivore",
+    "mass_kg": 0.1289,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "heliosciurus-gambianus": {
+    "diet": "omnivore",
+    "mass_kg": 0.295,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "platanista-gangetica": {
+    "diet": "insectivore",
+    "mass_kg": 115,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "eliomys-quercinus": {
+    "diet": "omnivore",
+    "mass_kg": 0.115,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "bos-frontalis": {
+    "diet": "herbivore",
+    "mass_kg": 800,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "theropithecus-gelada": {
+    "diet": "herbivore",
+    "mass_kg": 17.05,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "oryx-gazella": {
+    "diet": "herbivore",
+    "mass_kg": 169,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "pygoscelis-papua": {
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "panopea-generosa": {
+    "diet_text": "Filter feeder on phytoplankton and detritus",
+    "diet": "filter-feeder"
+  },
+  "saguinus-geoffroyi": {
+    "diet": "omnivore",
+    "mass_kg": 0.4865,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "litocranius-walleri": {
+    "diet": "herbivore",
+    "mass_kg": 38,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "myrmecophaga-tridactyla": {
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "priodontes-maximus": {
+    "diet": "insectivore",
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "limnodynastes-interioris": {
+    "mass_kg": 0.03645,
+    "size": "medium"
+  },
+  "oreomanes-fraseri": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "molothrus-oryzivorus": {
+    "diet": "herbivore",
+    "mass_kg": 0.1818,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "taurotragus-derbianus": {
+    "mass_kg": 680,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "manis-gigantea": {
+    "diet": "insectivore",
+    "mass_kg": 33,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "hylochoerus-meinertzhageni": {
+    "mass_kg": 188.5,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "patagona-gigas": {
+    "diet": "nectarivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "megaceryle-maxima": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "pteronura-brasiliensis": {
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "potamogale-velox": {
+    "mass_kg": 0.66,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "ailuropoda-melanoleuca": {
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "cricetomys-gambianus": {
+    "mass_kg": 1.271,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "mitsukurina-owstoni": {
+    "diet_text": "Eats fish, squid, and crustaceans",
+    "diet": "piscivore"
+  },
+  "regulus-regulus": {
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "prionodura-newtoniana": {
+    "diet": "frugivore",
+    "mass_kg": 0.0783,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "aquila-chrysaetos": {
+    "diet": "carnivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "mesocricetus-auratus": {
+    "diet": "herbivore",
+    "mass_kg": 0.105,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "leontopithecus-rosalia": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "phyllobates-terribilis": {
+    "diet": "insectivore",
+    "activity": "diurnal"
+  },
+  "chioglossa-lusitanica": {
+    "diet": "insectivore",
+    "mass_kg": 0.0042,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "mesembriomys-macrurus": {
+    "diet": "nectarivore",
+    "mass_kg": 0.267,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "leontopithecus-chrysomelas": {
+    "diet": "insectivore",
+    "mass_kg": 0.5728,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "pipra-erythrocephala": {
+    "diet": "frugivore",
+    "mass_kg": 0.01343,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "tangara-larvata": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "campethera-abingoni": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "vermivora-chrysoptera": {
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "ardea-goliath": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "dendrolagus-goodfellowi": {
+    "diet": "frugivore",
+    "mass_kg": 8.025,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "erythrura-gouldiae": {
+    "diet": "granivore",
+    "mass_kg": 0.0138,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "dendromus-melanotis": {
+    "diet": "omnivore",
+    "mass_kg": 0.00906,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "philander-opossum": {
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "urocyon-cinereoargenteus": {
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "ardea-cinerea": {
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "hypocolius-ampelinus": {
+    "diet": "frugivore",
+    "mass_kg": 0.0533,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "procellaria-cinerea": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "halichoerus-grypus": {
+    "diet": "piscivore",
+    "mass_kg": 157.7,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "colluricincla-harmonica": {
+    "diet": "insectivore",
+    "mass_kg": 0.0658,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "eschrichtius-robustus": {
+    "diet": "insectivore",
+    "mass_kg": 28500,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "andigena-hypoglauca": {
+    "diet": "frugivore",
+    "mass_kg": 0.3128,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "thinocorus-orbignyianus": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "leptotila-plumbeiceps": {
+    "diet": "granivore",
+    "mass_kg": 0.17,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "paradoxornis-gularis": {
+    "diet": "granivore",
+    "mass_kg": 0.029,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "pseudonigrita-arnaudi": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "picus-canus": {
+    "diet": "insectivore",
+    "mass_kg": 0.137,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "aramides-cajanea": {
+    "diet": "insectivore",
+    "mass_kg": 0.397,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "psophia-crepitans": {
+    "diet": "frugivore",
+    "mass_kg": 1.026,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "argusianus-argus": {
+    "diet": "frugivore",
+    "mass_kg": 1.96,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "larus-marinus": {
+    "diet": "omnivore",
+    "mass_kg": 1.65,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "ardea-herodias": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "corythaeola-cristata": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "chlamydera-nuchalis": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "otis-tarda": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "phalacrocorax-carbo": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "crax-rubra": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "rhombomys-opimus": {
+    "diet": "herbivore",
+    "mass_kg": 0.144,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "strix-nebulosa": {
+    "diet": "carnivore",
+    "mass_kg": 1.062,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "podiceps-major": {
+    "diet": "piscivore",
+    "mass_kg": 1.646,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "buceros-bicornis": {
+    "mass_kg": 2.791,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "bubo-virginianus": {
+    "mass_kg": 1.576,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "pitangus-sulphuratus": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "gastrophryne-olivacea": {
+    "diet": "insectivore",
+    "mass_kg": 0.004,
+    "activity": "cathemeral",
+    "size": "tiny"
+  },
+  "clamator-glandarius": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "pelecanus-onocrotalus": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "bandicota-indica": {
+    "diet": "herbivore",
+    "mass_kg": 0.72,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "hapalochlaena-lunulata": {
+    "diet_text": "Eats crabs, shrimp, and small fish",
+    "diet": "piscivore"
+  },
+  "noctilio-leporinus": {
+    "diet": "insectivore",
+    "mass_kg": 0.05832,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "thryonomys-swinderianus": {
+    "diet": "herbivore",
+    "mass_kg": 3.18,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "phoenicopterus-roseus": {
+    "diet": "insectivore",
+    "mass_kg": 3.032,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "petauroides-volans": {
+    "diet": "herbivore",
+    "mass_kg": 1.3,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "indicator-indicator": {
+    "diet": "nectarivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "alaemon-alaudipes": {
+    "diet": "insectivore",
+    "mass_kg": 0.04372,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "rhinolophus-ferrumequinum": {
+    "mass_kg": 0.02106,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "tragelaphus-strepsiceros": {
+    "diet": "herbivore",
+    "mass_kg": 213.5,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "rhinopoma-microphyllum": {
+    "mass_kg": 0.02787,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "dicrurus-paradiseus": {
+    "diet": "insectivore",
+    "mass_kg": 0.08582,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "geococcyx-californianus": {
+    "diet": "carnivore",
+    "mass_kg": 0.376,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "calandrella-brachydactyla": {
+    "diet": "insectivore",
+    "mass_kg": 0.02106,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "siren-lacertina": {
+    "diet": "carnivore",
+    "mass_kg": 1,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "leporillus-conditor": {
+    "mass_kg": 0.35,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "tinamus-major": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "picus-flavinucha": {
+    "diet": "insectivore",
+    "mass_kg": 0.1768,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "litoria-aurea": {
+    "diet": "insectivore",
+    "mass_kg": 0.05,
+    "activity": "cathemeral",
+    "size": "large"
+  },
+  "calyptomena-viridis": {
+    "diet": "frugivore",
+    "mass_kg": 0.0585,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "phaethornis-guy": {
+    "diet": "nectarivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "chlorophanes-spiza": {
+    "diet": "frugivore",
+    "mass_kg": 0.019,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "chloroceryle-americana": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "picus-viridis": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "eulampis-holosericeus": {
+    "diet": "nectarivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "equus-grevyi": {
+    "diet": "herbivore",
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "galictis-vittata": {
+    "mass_kg": 3.2,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "pezoporus-wallicus": {
+    "diet": "granivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "geocolaptes-olivaceus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "sciurus-stramineus": {
+    "diet": "granivore",
+    "mass_kg": 0.4333,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "madoqua-guentheri": {
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "rupicola-rupicola": {
+    "diet": "frugivore",
+    "mass_kg": 0.1946,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "phocoena-sinus": {
+    "diet": "piscivore",
+    "mass_kg": 42.5,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "ctenodactylus-gundi": {
+    "diet": "herbivore",
+    "mass_kg": 0.289,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "parascalops-breweri": {
+    "diet": "insectivore",
+    "mass_kg": 0.051,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "papio-hamadryas": {
+    "mass_kg": 21.25,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "scopus-umbretta": {
+    "diet": "omnivore",
+    "mass_kg": 0.472,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "semnopithecus-entellus": {
+    "diet": "herbivore",
+    "mass_kg": 11.53,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "atelopus-varius": {
+    "diet": "insectivore",
+    "activity": "diurnal"
+  },
+  "coturnix-delegorguei": {
+    "diet": "granivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "pagophilus-groenlandicus": {
+    "diet": "piscivore",
+    "mass_kg": 132.3,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "harpia-harpyja": {
+    "diet_text": "Preys on sloths, monkeys, and large lizards",
+    "diet": "carnivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "tauraco-hartlaubi": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "micromys-minutus": {
+    "diet": "herbivore",
+    "mass_kg": 0.006,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "cryptobranchus-alleganiensis": {
+    "diet": "carnivore",
+    "mass_kg": 0.365,
+    "size": "huge"
+  },
+  "numida-meleagris": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "pseudochirulus-herbertensis": {
+    "diet": "herbivore",
+    "mass_kg": 1.098,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "larus-argentatus": {
+    "diet": "omnivore",
+    "mass_kg": 1.091,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "chimarrogale-himalayica": {
+    "diet": "insectivore",
+    "mass_kg": 0.03475,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "hippopotamus-amphibius": {
+    "diet": "herbivore",
+    "mass_kg": 1417,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "plagiodontia-aedium": {
+    "diet": "herbivore",
+    "mass_kg": 1.267,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "sigmodon-hispidus": {
+    "diet": "insectivore",
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "caprolagus-hispidus": {
+    "diet": "herbivore",
+    "mass_kg": 2.497,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "lasiurus-cinereus": {
+    "diet": "insectivore",
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "marmota-caligata": {
+    "diet": "herbivore",
+    "mass_kg": 7.23,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "leiopelma-hochstetteri": {
+    "diet": "insectivore",
+    "activity": "nocturnal"
+  },
+  "arctonyx-collaris": {
+    "mass_kg": 6.356,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "craseonycteris-thonglongyai": {
+    "diet": "insectivore",
+    "mass_kg": 0.00215,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "ectophylla-alba": {
+    "diet": "frugivore",
+    "mass_kg": 0.00576,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "mellivora-capensis": {
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "tarsipes-rostratus": {
+    "mass_kg": 0.009,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "podiceps-gallardoi": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "cystophora-cristata": {
+    "mass_kg": 288.3,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "mephitis-macroura": {
+    "mass_kg": 0.8013,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "necrosyrtes-monachus": {
+    "diet": "scavenger",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "melidora-macrorrhina": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "chondrohierax-uncinatus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "fulica-cornuta": {
+    "diet": "herbivore",
+    "mass_kg": 2.11,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "podiceps-auritus": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "eremophila-alpestris": {
+    "diet": "insectivore",
+    "mass_kg": 0.03333,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "sundasciurus-hippurus": {
+    "diet": "frugivore",
+    "mass_kg": 0.4063,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "amblysomus-hottentotus": {
+    "diet": "insectivore",
+    "mass_kg": 0.0526,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "chlamydotis-undulata": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "mus-musculus": {
+    "diet": "herbivore",
+    "mass_kg": 0.01625,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "suncus-murinus": {
+    "diet": "insectivore",
+    "mass_kg": 0.06071,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "homo-sapiens": {
+    "diet": "frugivore",
+    "mass_kg": 58.54,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "megaptera-novaeangliae": {
+    "diet_text": "Filter feeds on krill and small fish",
+    "diet": "filter-feeder",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "anodorhynchus-hyacinthinus": {
+    "diet": "frugivore",
+    "mass_kg": 1.331,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "hypogastrura-sp": {
+    "activity": "diurnal"
+  },
+  "lynx-pardinus": {
+    "diet": "carnivore",
+    "mass_kg": 9.4,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "alytes-cisternasii": {
+    "diet": "insectivore",
+    "mass_kg": 0.0061,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "vestiaria-coccinea": {
+    "mass_kg": 0.01822,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "desmognathus-imitator": {
+    "diet": "insectivore",
+    "activity": "cathemeral"
+  },
+  "aepyceros-melampus": {
+    "mass_kg": 52.5,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "speleomantes-imperialis": {
+    "diet": "carnivore",
+    "mass_kg": 0.00392,
+    "activity": "cathemeral",
+    "size": "tiny"
+  },
+  "phalacrocorax-atriceps": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "campephilus-imperialis": {
+    "diet": "insectivore",
+    "mass_kg": 0.2733,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "atlantisia-rogersi": {
+    "diet": "insectivore",
+    "mass_kg": 0.03927,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "larosterna-inca": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "hoplobatrachus-tigerinus": {
+    "diet": "omnivore",
+    "mass_kg": 0.6,
+    "size": "huge"
+  },
+  "pteropus-giganteus": {
+    "diet": "frugivore",
+    "mass_kg": 0.8042,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "ratufa-indica": {
+    "mass_kg": 1.06,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "euphlyctis-hexadactylus": {
+    "diet": "herbivore",
+    "mass_kg": 0.3,
+    "size": "huge"
+  },
+  "muntiacus-muntjak": {
+    "mass_kg": 15.93,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "caprimulgus-asiaticus": {
+    "diet": "insectivore",
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "pavo-cristatus": {
+    "mass_kg": 4.155,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "hystrix-indica": {
+    "diet": "herbivore",
+    "mass_kg": 12.44,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "rhinoceros-unicornis": {
+    "mass_kg": 1602,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "moschiola-meminna": {
+    "diet": "herbivore",
+    "mass_kg": 2.938,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "indri-indri": {
+    "mass_kg": 8,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "oxyuranus-microlepidotus": {
+    "diet_text": "Preys on small mammals, particularly long-haired rats",
+    "diet": "carnivore"
+  },
+  "orcaella-brevirostris": {
+    "diet": "piscivore",
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "speleomantes-italicus": {
+    "diet": "carnivore",
+    "mass_kg": 0.00288,
+    "activity": "cathemeral",
+    "size": "tiny"
+  },
+  "triturus-carnifex": {
+    "diet": "carnivore",
+    "mass_kg": 0.0184,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "campephilus-principalis": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "jabiru-mycteria": {
+    "diet": "piscivore",
+    "mass_kg": 5.996,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "lymnocryptes-minimus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "buteo-rufofuscus": {
+    "diet": "carnivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "spheniscus-demersus": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "francolinus-jacksoni": {
+    "diet": "herbivore",
+    "mass_kg": 1.097,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "clamator-jacobinus": {
+    "diet": "insectivore",
+    "mass_kg": 0.07937,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "panthera-onca": {
+    "diet": "carnivore",
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "corvus-jamaicensis": {
+    "diet": "frugivore",
+    "mass_kg": 0.338,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "onychodactylus-japonicus": {
+    "mass_kg": 0.0063,
+    "size": "small"
+  },
+  "phalacrocorax-capillatus": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "glirulus-japonicus": {
+    "diet": "omnivore",
+    "mass_kg": 0.06299,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "cynops-pyrrhogaster": {
+    "mass_kg": 0.0067,
+    "size": "small"
+  },
+  "andrias-japonicus": {
+    "diet_text": "Preys on fish, crayfish, frogs, and insects",
+    "diet": "piscivore",
+    "mass_kg": 26,
+    "size": "huge"
+  },
+  "macaca-fuscata": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "martes-melampus": {
+    "mass_kg": 1,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "capricornis-crispus": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "sciurus-lis": {
+    "diet": "granivore",
+    "mass_kg": 0.2643,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "padda-oryzivora": {
+    "diet": "granivore",
+    "mass_kg": 0.0248,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "polypedates-leucomystax": {
+    "mass_kg": 0.0072,
+    "size": "small"
+  },
+  "rhinoceros-sondaicus": {
+    "diet": "herbivore",
+    "mass_kg": 1750,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "crocidura-jenkinsi": {
+    "diet": "insectivore",
+    "mass_kg": 0.0126,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "paradoxurus-jerdoni": {
+    "diet": "omnivore",
+    "mass_kg": 2.781,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "habromys-simulatus": {
+    "diet": "insectivore",
+    "mass_kg": 0.04,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "felis-chaus": {
+    "diet": "carnivore",
+    "mass_kg": 7.393,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "acridotheres-fuscus": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "rhynochetos-jubatus": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "nestor-notabilis": {
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "ramphastos-sulfuratus": {
+    "mass_kg": 0.4097,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "gerbilliscus-kempi": {
+    "diet": "herbivore",
+    "mass_kg": 0.1008,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "giraffa-camelopardalis": {
+    "diet": "herbivore",
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "sterna-virgata": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "equus-kiang": {
+    "diet": "herbivore",
+    "mass_kg": 275,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "meristogenys-kinabaluensis": {
+    "activity": "nocturnal"
+  },
+  "charadrius-vociferus": {
+    "mass_kg": 0.09644,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "colobus-polykomos": {
+    "diet": "herbivore",
+    "mass_kg": 9.917,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "somateria-spectabilis": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "pteridophora-alberti": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "aptenodytes-patagonicus": {
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "sarcoramphus-papa": {
+    "diet": "scavenger",
+    "mass_kg": 3.4,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "potos-flavus": {
+    "mass_kg": 3,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "oreotragus-oreotragus": {
+    "mass_kg": 13,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "hylobates-klossii": {
+    "diet": "frugivore",
+    "mass_kg": 5.8,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "tauraco-corythaix": {
+    "diet": "frugivore",
+    "mass_kg": 0.308,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "phascolarctos-cinereus": {
+    "mass_kg": 10.25,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "ardeotis-kori": {
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "bos-sauveli": {
+    "diet": "herbivore",
+    "mass_kg": 800,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "neobatrachus-kunapalari": {
+    "mass_kg": 0.01136,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "tylototriton-kweichowensis": {
+    "activity": "crepuscular"
+  },
+  "liothyrella-neozelandica": {
+    "diet_text": "Filter feeder",
+    "diet": "filter-feeder"
+  },
+  "hylobates-lar": {
+    "diet": "frugivore",
+    "mass_kg": 4.892,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "rhizomys-sumatrensis": {
+    "diet": "herbivore",
+    "mass_kg": 1.625,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "herpestes-ichneumon": {
+    "mass_kg": 5.175,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "chaetophractus-villosus": {
+    "mass_kg": 4.54,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "myotis-myotis": {
+    "diet": "insectivore",
+    "mass_kg": 0.02479,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "tupaia-tana": {
+    "mass_kg": 0.1978,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "phaetusa-simplex": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "ochotona-macrotis": {
+    "mass_kg": 0.26,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "herpetotheres-cachinnans": {
+    "diet": "carnivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "dacelo-novaeguineae": {
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "phoebastria-immutabilis": {
+    "diet": "insectivore",
+    "mass_kg": 3.146,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "gymnobelideus-leadbeateri": {
+    "diet": "insectivore",
+    "mass_kg": 0.127,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "macroglossus-minimus": {
+    "mass_kg": 0.01637,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "mustela-nivalis": {
+    "diet": "carnivore",
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "hemibelideus-lemuroides": {
+    "diet": "herbivore",
+    "mass_kg": 0.9525,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "panthera-pardus": {
+    "mass_kg": 52.04,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "prionailurus-bengalensis": {
+    "diet": "carnivore",
+    "mass_kg": 3.3,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "hydrurga-leptonyx": {
+    "mass_kg": 360,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "galago-senegalensis": {
+    "mass_kg": 0.2277,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "jaculus-jaculus": {
+    "diet": "herbivore",
+    "mass_kg": 0.05655,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "chlamyphorus-truncatus": {
+    "mass_kg": 0.0443,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "fregata-ariel": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "indicator-minor": {
+    "diet": "nectarivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "tragelaphus-imberbis": {
+    "mass_kg": 81.58,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "tragulus-javanicus": {
+    "diet": "herbivore",
+    "mass_kg": 2.775,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "hylomys-suillus": {
+    "diet": "insectivore",
+    "mass_kg": 0.06583,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "rhea-pennata": {
+    "mass_kg": 23.9,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "meliphaga-lewinii": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "cittura-cyanotis": {
+    "diet": "insectivore",
+    "mass_kg": 0.147,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "aramus-guarauna": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "panthera-leo": {
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "macaca-silenus": {
+    "diet": "herbivore",
+    "mass_kg": 4.75,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "ixobrychus-minutus": {
+    "diet": "insectivore",
+    "mass_kg": 0.09949,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "porzana-parva": {
+    "diet": "insectivore",
+    "mass_kg": 0.0497,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "tachybaptus-ruficollis": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "eudyptula-minor": {
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "mazama-rufina": {
+    "diet": "herbivore",
+    "mass_kg": 26,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "apteryx-owenii": {
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "calidris-minuta": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "apus-affinis": {
+    "diet": "insectivore",
+    "mass_kg": 0.02257,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "sterna-albifrons": {
+    "diet": "piscivore",
+    "mass_kg": 0.057,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "lutreolina-crassicaudata": {
+    "mass_kg": 0.5373,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "kaupifalco-monogrammicus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "globicephala-melas": {
+    "diet": "insectivore",
+    "mass_kg": 800,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "potorous-tridactylus": {
+    "diet": "herbivore",
+    "mass_kg": 1.1,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "psarisomus-dalhousiae": {
+    "diet": "insectivore",
+    "mass_kg": 0.067,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "uratelornis-chimaera": {
+    "diet": "insectivore",
+    "mass_kg": 0.226,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "stercorarius-longicaudus": {
+    "diet": "carnivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "caprimulgus-climacurus": {
+    "diet": "insectivore",
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "chaetodipus-formosus": {
+    "diet": "granivore",
+    "mass_kg": 0.01945,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "trichys-fasciculata": {
+    "diet": "herbivore",
+    "mass_kg": 1.655,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "mustela-frenata": {
+    "diet": "carnivore",
+    "mass_kg": 0.147,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "crateromys-schadenbergi": {
+    "diet": "frugivore",
+    "mass_kg": 1.05,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "eudyptes-chrysolophus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "oxyura-maccoa": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "alectroenas-madagascariensis": {
+    "diet": "frugivore",
+    "mass_kg": 0.173,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "mantella-madagascariensis": {
+    "diet": "insectivore",
+    "activity": "diurnal"
+  },
+  "treron-australis": {
+    "diet": "frugivore",
+    "mass_kg": 0.229,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "heterixalus-madagascariensis": {
+    "activity": "nocturnal"
+  },
+  "motacilla-flaviventris": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "spheniscus-magellanicus": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "tachyeres-pteneres": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "cicinnurus-magnificus": {
+    "diet": "insectivore",
+    "mass_kg": 0.0898,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "ptiloris-magnificus": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "anseranas-semipalmata": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "grallina-cyanoleuca": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "capricornis-sumatraensis": {
+    "diet": "herbivore",
+    "mass_kg": 110.9,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "eupetes-macrocerus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "viverra-tangalunga": {
+    "mass_kg": 6.885,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "megophrys-nasuta": {
+    "diet": "carnivore",
+    "activity": "nocturnal"
+  },
+  "hystrix-brachyura": {
+    "diet": "herbivore",
+    "mass_kg": 8.45,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "tapirus-indicus": {
+    "diet": "herbivore",
+    "mass_kg": 296.3,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "kaloula-pulchra": {
+    "diet": "insectivore",
+    "activity": "nocturnal"
+  },
+  "mustela-nudipes": {
+    "mass_kg": 0.5,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "anas-platyrhynchos": {
+    "diet": "omnivore",
+    "mass_kg": 0.8434,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "mandrillus-sphinx": {
+    "diet": "herbivore",
+    "mass_kg": 18.25,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "bradypus-torquatus": {
+    "diet": "herbivore",
+    "mass_kg": 3.9,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "alouatta-palliata": {
+    "mass_kg": 7.275,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "puffinus-puffinus": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "pardofelis-marmorata": {
+    "diet": "carnivore",
+    "mass_kg": 2.854,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "limnodynastes-convexiusculus": {
+    "diet": "carnivore",
+    "mass_kg": 0.00996,
+    "size": "small"
+  },
+  "triturus-marmoratus": {
+    "diet": "insectivore",
+    "mass_kg": 0.0098,
+    "activity": "cathemeral",
+    "size": "small"
+  },
+  "epipedobates-boulengeri": {
+    "diet": "insectivore"
+  },
+  "vormela-peregusna": {
+    "mass_kg": 0.4504,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "hyperolius-marmoratus": {
+    "diet": "insectivore"
+  },
+  "leopardus-wiedii": {
+    "diet": "carnivore",
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "capra-falconeri": {
+    "diet": "herbivore",
+    "mass_kg": 41,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "xenopus-borealis": {
+    "activity": "nocturnal"
+  },
+  "blastocerus-dichotomus": {
+    "diet": "herbivore",
+    "mass_kg": 86.67,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "oryzomys-palustris": {
+    "diet": "herbivore",
+    "mass_kg": 0.05388,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "cistothorus-palustris": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "polemaetus-bellicosus": {
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "paguma-larvata": {
+    "mass_kg": 4.3,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "pseudonestor-xanthophrys": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "taphozous-mauritianus": {
+    "diet": "insectivore",
+    "mass_kg": 0.02735,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "plectrophenax-hyperboreus": {
+    "diet": "herbivore",
+    "mass_kg": 0.0545,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "zapus-hudsonius": {
+    "diet": "granivore",
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "monachus-monachus": {
+    "diet": "piscivore",
+    "mass_kg": 292.5,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "suricata-suricatta": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "peponocephala-electra": {
+    "diet": "piscivore",
+    "mass_kg": 206,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "ichthyophis-bannanicus": {
+    "diet": "carnivore",
+    "mass_kg": 0.0527,
+    "size": "large"
+  },
+  "aplonis-metallica": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "rhinophrynus-dorsalis": {
+    "diet": "insectivore",
+    "mass_kg": 0.09,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "spea-multiplicata": {
+    "diet": "insectivore",
+    "activity": "nocturnal"
+  },
+  "liomys-irroratus": {
+    "diet": "granivore",
+    "mass_kg": 0.05,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "syrmaticus-mikado": {
+    "diet": "herbivore",
+    "mass_kg": 1.149,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "ara-militaris": {
+    "diet": "frugivore",
+    "mass_kg": 1.134,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "thaumoctopus-mimicus": {
+    "diet_text": "Eats small fish, crabs, and worms",
+    "diet": "piscivore"
+  },
+  "podogymnura-truei": {
+    "diet": "insectivore",
+    "mass_kg": 0.114,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "dicaeum-hirundinaceum": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "cercopithecus-mona": {
+    "diet": "frugivore",
+    "mass_kg": 4.208,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "equus-hemionus": {
+    "diet": "herbivore",
+    "mass_kg": 240,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "eulemur-mongoz": {
+    "diet": "nectarivore",
+    "mass_kg": 1.6,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "dromiciops-gliroides": {
+    "mass_kg": 0.0223,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "myiopsitta-monachus": {
+    "diet": "herbivore",
+    "mass_kg": 0.12,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "echinosorex-gymnura": {
+    "mass_kg": 0.957,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "alces-alces": {
+    "diet": "herbivore",
+    "mass_kg": 357,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "bubalus-quarlesi": {
+    "diet": "herbivore",
+    "mass_kg": 150,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "aplodontia-rufa": {
+    "diet": "herbivore",
+    "mass_kg": 1.004,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "oreamnos-americanus": {
+    "mass_kg": 72.5,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "burramys-parvus": {
+    "diet": "omnivore",
+    "mass_kg": 0.0415,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "redunca-fulvorufula": {
+    "mass_kg": 29.5,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "equus-zebra": {
+    "diet": "herbivore",
+    "mass_kg": 287,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "zenaida-macroura": {
+    "diet": "granivore",
+    "mass_kg": 0.1189,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "necturus-maculosus": {
+    "diet": "carnivore",
+    "mass_kg": 0.2201,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "xenopus-muelleri": {
+    "diet": "carnivore"
+  },
+  "dermatonotus-muelleri": {
+    "diet": "insectivore",
+    "activity": "nocturnal"
+  },
+  "odocoileus-hemionus": {
+    "diet": "herbivore",
+    "mass_kg": 54.21,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "dasycercus-cristicauda": {
+    "mass_kg": 0.1,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "cairina-moschata": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "biziura-lobata": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "ovibos-moschatus": {
+    "diet": "herbivore",
+    "mass_kg": 340.5,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "ondatra-zibethicus": {
+    "mass_kg": 1.066,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "hypsiprymnodon-moschatus": {
+    "mass_kg": 0.52,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "cygnus-olor": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "petrogale-concinna": {
+    "diet": "herbivore",
+    "mass_kg": 1.4,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "heterocephalus-glaber": {
+    "diet": "herbivore",
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "oena-capensis": {
+    "diet": "granivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "apaloderma-narina": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "mungotictis-decemlineata": {
+    "mass_kg": 0.65,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "monodon-monoceros": {
+    "diet_text": "Eats Arctic cod, Greenland halibut, and squid",
+    "diet": "piscivore",
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "leptopelis-natalensis": {
+    "mass_kg": 0.0047,
+    "size": "small"
+  },
+  "hadromophryne-natalensis": {
+    "diet": "insectivore",
+    "activity": "nocturnal"
+  },
+  "mastomys-natalensis": {
+    "diet": "insectivore",
+    "mass_kg": 0.05454,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "sula-granti": {
+    "diet": "piscivore",
+    "mass_kg": 1.732,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "phalacrocorax-brasilianus": {
+    "diet": "piscivore",
+    "mass_kg": 1.239,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "corvus-moneduloides": {
+    "diet": "omnivore",
+    "mass_kg": 0.2774,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "arctocephalus-forsteri": {
+    "mass_kg": 101.3,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "poliocephalus-rufopectus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "mystacina-tuberculata": {
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "arvicanthis-niloticus": {
+    "diet": "herbivore",
+    "mass_kg": 0.1069,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "boselaphus-tragocamelus": {
+    "diet": "herbivore",
+    "mass_kg": 169,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "hemitragus-hylocrius": {
+    "diet": "herbivore",
+    "mass_kg": 75,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "dasypus-novemcinctus": {
+    "mass_kg": 4.204,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "nyctalus-noctula": {
+    "mass_kg": 0.028,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "pitta-versicolor": {
+    "diet": "insectivore",
+    "mass_kg": 0.08894,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "atrichornis-clamosus": {
+    "diet": "insectivore",
+    "mass_kg": 0.04215,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "erethizon-dorsatum": {
+    "diet": "herbivore",
+    "mass_kg": 7.085,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "hyperoodon-ampullatus": {
+    "diet": "insectivore",
+    "mass_kg": 5800,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "cardinalis-cardinalis": {
+    "mass_kg": 0.04264,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "casuarius-unappendiculatus": {
+    "diet": "frugivore",
+    "mass_kg": 46.07,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "desmognathus-fuscus": {
+    "diet": "insectivore"
+  },
+  "glaucomys-sabrinus": {
+    "diet": "herbivore",
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "fulmarus-glacialis": {
+    "mass_kg": 0.6119,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "callorhinus-ursinus": {
+    "diet": "piscivore",
+    "mass_kg": 45.13,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "morus-bassanus": {
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "bucorvus-abyssinicus": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "asio-otus": {
+    "diet": "carnivore",
+    "mass_kg": 0.2966,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "mimus-polyglottos": {
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "bassaricyon-gabbii": {
+    "mass_kg": 1.25,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "parula-americana": {
+    "diet": "insectivore",
+    "mass_kg": 0.00784,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "ochotona-alpina": {
+    "diet": "herbivore",
+    "mass_kg": 0.15,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "pudu-mephistophiles": {
+    "diet": "herbivore",
+    "mass_kg": 9.6,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "dasyurus-hallucatus": {
+    "mass_kg": 0.525,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "eubalaena-glacialis": {
+    "diet": "insectivore",
+    "mass_kg": 23000,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "aegolius-acadicus": {
+    "diet": "carnivore",
+    "mass_kg": 0.1007,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "drymodes-superciliaris": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "blarina-brevicauda": {
+    "mass_kg": 0.028,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "jynx-torquilla": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "lemmus-lemmus": {
+    "diet": "herbivore",
+    "mass_kg": 0.0475,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "platypelis-milloti": {
+    "diet": "insectivore",
+    "activity": "nocturnal"
+  },
+  "myrmecobius-fasciatus": {
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "leopardus-pardalis": {
+    "diet": "carnivore",
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "cephalophus-ogilbyi": {
+    "diet": "herbivore",
+    "mass_kg": 20,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "okapia-johnstoni": {
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "papio-anubis": {
+    "diet": "omnivore",
+    "mass_kg": 17.73,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "procolobus-verus": {
+    "diet": "herbivore",
+    "mass_kg": 4,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "xenopipo-uniformis": {
+    "diet": "frugivore",
+    "mass_kg": 0.01786,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "alytes-obstetricans": {
+    "diet": "insectivore",
+    "mass_kg": 0.0134,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "proteus-anguinus": {
+    "diet": "insectivore",
+    "mass_kg": 0.017,
+    "activity": "cathemeral",
+    "size": "medium"
+  },
+  "cinclodes-olrogi": {
+    "diet": "insectivore",
+    "mass_kg": 0.028,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "larus-atlanticus": {
+    "diet": "insectivore",
+    "mass_kg": 0.8424,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "leopardus-tigrinus": {
+    "diet": "carnivore",
+    "mass_kg": 2.25,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "epthianura-aurifrons": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "rhinonicteris-aurantia": {
+    "diet": "insectivore",
+    "mass_kg": 0.00877,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "chlorochrysa-calliparaea": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "orcinus-orca": {
+    "diet_text": "Preys on fish, seals, sea lions, and other whales",
+    "diet": "piscivore",
+    "mass_kg": 4300,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "ourebia-ourebi": {
+    "mass_kg": 17.25,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "ceyx-erithaca": {
+    "diet": "insectivore",
+    "mass_kg": 0.01779,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "otus-sunia": {
+    "diet": "insectivore",
+    "mass_kg": 0.07809,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "picumnus-pumilus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "linurgus-olivaceus": {
+    "diet": "granivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "pseudacris-ornata": {
+    "activity": "nocturnal"
+  },
+  "spizaetus-ornatus": {
+    "diet": "carnivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "ceratophrys-ornata": {
+    "diet": "carnivore"
+  },
+  "microhyla-ornata": {
+    "diet": "insectivore",
+    "mass_kg": 0.00165,
+    "size": "tiny"
+  },
+  "pandion-haliaetus": {
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "struthio-camelus": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "seiurus-aurocapilla": {
+    "diet": "insectivore",
+    "mass_kg": 0.0188,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "dinomys-branickii": {
+    "diet": "herbivore",
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "lagenorhynchus-obliquidens": {
+    "diet": "piscivore",
+    "mass_kg": 120,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "phyllomedusa-sauvagii": {
+    "mass_kg": 0.0717,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "vulpes-pallida": {
+    "mass_kg": 2.8,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "bradypus-tridactylus": {
+    "diet": "herbivore",
+    "mass_kg": 3.85,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "glossophaga-soricina": {
+    "diet": "omnivore",
+    "mass_kg": 0.00943,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "syrrhaptes-paradoxus": {
+    "diet": "granivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "gypohierax-angolensis": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "dulus-dominicus": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "ozotoceros-bezoarticus": {
+    "diet": "herbivore",
+    "mass_kg": 40,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "lycalopex-gymnocercus": {
+    "mass_kg": 4.543,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "galbula-dea": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "tangara-chilensis": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "pseudis-paradoxa": {
+    "mass_kg": 0.07,
+    "size": "large"
+  },
+  "macropus-parma": {
+    "mass_kg": 4.5,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "conepatus-humboldtii": {
+    "diet": "insectivore",
+    "mass_kg": 0.328,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "lestodelphys-halli": {
+    "mass_kg": 0.076,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "lyncodon-patagonicus": {
+    "mass_kg": 0.225,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "erythrocebus-patas": {
+    "diet": "herbivore",
+    "mass_kg": 8.09,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "anomalurus-pelii": {
+    "diet": "herbivore",
+    "mass_kg": 1.77,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "phalacrocorax-pelagicus": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "ptilocercus-lowii": {
+    "diet": "omnivore",
+    "mass_kg": 0.04188,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "elaphurus-davidianus": {
+    "diet": "herbivore",
+    "mass_kg": 149,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "falco-peregrinus": {
+    "diet": "carnivore",
+    "mass_kg": 0.76,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "hippocamelus-antisensis": {
+    "diet": "herbivore",
+    "mass_kg": 68.6,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "lagidium-peruanum": {
+    "mass_kg": 1.22,
+    "size": "small"
+  },
+  "psittrichas-fulgidus": {
+    "diet": "frugivore",
+    "mass_kg": 0.865,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "cynocephalus-volans": {
+    "diet": "herbivore",
+    "mass_kg": 1.25,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "axis-calamianensis": {
+    "diet": "herbivore",
+    "mass_kg": 40.5,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "carlito-syrichta": {
+    "diet_text": "Preys on insects, lizards, and small vertebrates",
+    "diet": "insectivore"
+  },
+  "urogale-everetti": {
+    "diet": "insectivore",
+    "mass_kg": 0.35,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "diplomesodon-pulchellum": {
+    "diet": "insectivore",
+    "mass_kg": 0.011,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "recurvirostra-avosetta": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "certhionyx-variegatus": {
+    "diet": "nectarivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "ceryle-rudis": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "macaca-nemestrina": {
+    "diet": "frugivore",
+    "mass_kg": 6.296,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "dryocopus-pileatus": {
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "vidua-macroura": {
+    "diet": "granivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "martes-martes": {
+    "diet": "carnivore",
+    "mass_kg": 1.3,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "geomys-bursarius": {
+    "diet": "herbivore",
+    "mass_kg": 0.2037,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "lagostomus-maximus": {
+    "diet": "herbivore",
+    "mass_kg": 4.648,
+    "size": "medium"
+  },
+  "ornithorhynchus-anatinus": {
+    "diet": "insectivore",
+    "mass_kg": 1.484,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "psittacula-cyanocephala": {
+    "diet": "frugivore",
+    "mass_kg": 0.06599,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "ursus-maritimus": {
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "mustela-putorius": {
+    "diet": "carnivore",
+    "mass_kg": 0.9154,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "perodicticus-potto": {
+    "diet": "frugivore",
+    "mass_kg": 1.1,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "mysateles-prehensilis": {
+    "diet": "herbivore",
+    "mass_kg": 0.9267,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "callosciurus-prevostii": {
+    "diet": "herbivore",
+    "mass_kg": 0.3615,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "nasalis-larvatus": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "antilocapra-americana": {
+    "diet": "herbivore",
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "protonotaria-citrea": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "puma-concolor": {
+    "mass_kg": 51.6,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "ardea-purpurea": {
+    "diet": "carnivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "hexaprotodon-liberiensis": {
+    "mass_kg": 235,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "sus-salvanius": {
+    "diet": "herbivore",
+    "mass_kg": 7.718,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "feresa-attenuata": {
+    "diet": "piscivore",
+    "mass_kg": 170,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "callithrix-pygmaea": {
+    "diet": "nectarivore",
+    "mass_kg": 0.125,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "brachylagus-idahoensis": {
+    "diet": "herbivore",
+    "mass_kg": 0.4213,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "caperea-marginata": {
+    "diet": "insectivore",
+    "mass_kg": 32000,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "kogia-breviceps": {
+    "diet": "insectivore",
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "galemys-pyrenaicus": {
+    "mass_kg": 0.06017,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "crinia-georgiana": {
+    "mass_kg": 0.00308,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "equus-quagga": {
+    "diet": "herbivore",
+    "mass_kg": 400,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "ortyxelos-meiffrenii": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "proechimys-guairae": {
+    "diet": "herbivore",
+    "mass_kg": 0.4,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "eudromia-formosa": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "oxymycterus-hucucha": {
+    "diet": "insectivore",
+    "mass_kg": 0.068,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "cratogeomys-neglectus": {
+    "diet": "herbivore",
+    "mass_kg": 0.3025,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "setonix-brachyurus": {
+    "mass_kg": 3.25,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "procyon-lotor": {
+    "diet": "omnivore",
+    "mass_kg": 5.525,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "nyctereutes-procyonoides": {
+    "diet": "omnivore",
+    "mass_kg": 4.04,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "mazama-americana": {
+    "diet": "herbivore",
+    "mass_kg": 22.8,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "paraxerus-palliatus": {
+    "diet": "herbivore",
+    "mass_kg": 0.3093,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "vulpes-vulpes": {
+    "diet": "carnivore",
+    "mass_kg": 5.476,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "alouatta-seniculus": {
+    "diet": "herbivore",
+    "mass_kg": 6.146,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "ailurus-fulgens": {
+    "diet": "herbivore",
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "scaphiophryne-gottlebei": {
+    "diet": "insectivore",
+    "mass_kg": 0.007,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "pygathrix-nemaeus": {
+    "mass_kg": 8.31,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "pseudophryne-australis": {
+    "mass_kg": 0.00099,
+    "size": "tiny"
+  },
+  "cercopithecus-erythrotis": {
+    "diet": "frugivore",
+    "mass_kg": 3.918,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "agalychnis-callidryas": {
+    "mass_kg": 0.012,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "cephalophus-rufilatus": {
+    "mass_kg": 12,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "kassina-maculata": {
+    "diet": "insectivore"
+  },
+  "notophthalmus-viridescens": {
+    "diet": "carnivore",
+    "mass_kg": 0.0039,
+    "size": "tiny"
+  },
+  "lepilemur-ruficaudatus": {
+    "mass_kg": 0.7,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "cercopithecus-ascanius": {
+    "diet": "frugivore",
+    "mass_kg": 3.55,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "pharomachrus-mocinno": {
+    "mass_kg": 0.2025,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "macaca-mulatta": {
+    "mass_kg": 3.713,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "lemur-catta": {
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "galidia-elegans": {
+    "mass_kg": 0.8,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "siphonops-annulatus": {
+    "diet": "insectivore",
+    "activity": "nocturnal"
+  },
+  "pusa-hispida": {
+    "diet": "piscivore",
+    "mass_kg": 70.96,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "bassariscus-astutus": {
+    "diet": "frugivore",
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "grampus-griseus": {
+    "diet": "insectivore",
+    "mass_kg": 387.5,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "procavia-capensis": {
+    "diet": "herbivore",
+    "mass_kg": 3.03,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "capreolus-capreolus": {
+    "diet": "herbivore",
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "cervus-elaphus": {
+    "diet": "herbivore",
+    "mass_kg": 165,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "pachyramphus-aglaiae": {
+    "diet": "insectivore",
+    "mass_kg": 0.02969,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "steno-bredanensis": {
+    "diet": "piscivore",
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "ochotona-roylei": {
+    "diet": "herbivore",
+    "mass_kg": 0.26,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "varecia-variegata": {
+    "diet": "frugivore",
+    "mass_kg": 3.85,
+    "size": "medium"
+  },
+  "elephantulus-rufescens": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "desmana-moschata": {
+    "diet": "insectivore",
+    "mass_kg": 0.383,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "prionailurus-rubiginosus": {
+    "diet": "carnivore",
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "martes-zibellina": {
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "threskiornis-aethiopicus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "philesturnus-carunculatus": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "ictonyx-libyca": {
+    "diet": "carnivore",
+    "mass_kg": 2.063,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "saiga-tatarica": {
+    "diet": "herbivore",
+    "mass_kg": 29,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "felis-margarita": {
+    "diet": "carnivore",
+    "mass_kg": 2.525,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "sterna-sandvicensis": {
+    "diet": "piscivore",
+    "mass_kg": 0.1998,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "pseudoryx-nghetinhensis": {
+    "diet": "herbivore",
+    "mass_kg": 97.84,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "ptilonorhynchus-violaceus": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "wyulda-squamicaudata": {
+    "diet": "herbivore",
+    "mass_kg": 1.675,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "ara-macao": {
+    "diet": "herbivore",
+    "mass_kg": 1.015,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "pericrocotus-flammeus": {
+    "diet": "insectivore",
+    "mass_kg": 0.0233,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "piranga-olivacea": {
+    "diet": "insectivore",
+    "mass_kg": 0.0282,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "hydrolaetare-schmidti": {
+    "activity": "cathemeral"
+  },
+  "tyrannus-forficatus": {
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "chelictinia-riocourii": {
+    "diet": "insectivore",
+    "mass_kg": 0.11,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "aphrodita-aculeata": {
+    "diet_text": "Detritivore",
+    "diet": "scavenger"
+  },
+  "enhydra-lutris": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "sagittarius-serpentarius": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "acrocephalus-schoenobaenus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "balaenoptera-borealis": {
+    "diet": "insectivore",
+    "mass_kg": 20000,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "poicephalus-senegalus": {
+    "diet": "herbivore",
+    "mass_kg": 0.147,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "eptesicus-serotinus": {
+    "diet": "insectivore",
+    "mass_kg": 0.02286,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "oxyruncus-cristatus": {
+    "diet": "frugivore",
+    "mass_kg": 0.042,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "molothrus-bonariensis": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "balaeniceps-rex": {
+    "diet": "piscivore",
+    "mass_kg": 5.941,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "tachyglossus-aculeatus": {
+    "diet_text": "Feeds on ants, termites, and earthworms",
+    "diet": "insectivore"
+  },
+  "asio-flammeus": {
+    "diet": "carnivore",
+    "mass_kg": 0.3226,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "tachyglossus-aculeatus-short-nosed-echidna": {
+    "diet": "insectivore",
+    "mass_kg": 3.025,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "nesokia-indica": {
+    "diet": "herbivore",
+    "mass_kg": 0.1781,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "circaetus-gallicus": {
+    "diet": "carnivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "neotetracus-sinensis": {
+    "diet": "insectivore",
+    "mass_kg": 0.2901,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "ovis-nivicola": {
+    "diet": "herbivore",
+    "mass_kg": 90,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "dicrostonyx-torquatus": {
+    "diet": "herbivore",
+    "mass_kg": 0.085,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "pteromys-volans": {
+    "diet": "herbivore",
+    "mass_kg": 0.1437,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "moschus-moschiferus": {
+    "diet": "herbivore",
+    "mass_kg": 13,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "luscinia-calliope": {
+    "diet": "insectivore",
+    "mass_kg": 0.0185,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "mustela-sibirica": {
+    "diet": "carnivore",
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "canis-adustus": {
+    "diet": "omnivore",
+    "mass_kg": 10.25,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "cyclopes-didactylus": {
+    "diet": "insectivore",
+    "mass_kg": 0.3295,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "zosterops-lateralis": {
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "heleophryne-rosei": {
+    "diet": "insectivore"
+  },
+  "plethodon-glutinosus": {
+    "mass_kg": 0.065,
+    "size": "large"
+  },
+  "melursus-ursinus": {
+    "diet": "insectivore",
+    "mass_kg": 93.13,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "nycticebus-coucang": {
+    "diet": "omnivore",
+    "mass_kg": 0.8035,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "atelocynus-microtis": {
+    "diet": "carnivore",
+    "mass_kg": 7.75,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "crotophaga-ani": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "rostrhamus-sociabilis": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "eudyptes-robustus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "uncia-uncia": {
+    "diet": "carnivore",
+    "mass_kg": 44.17,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "philetairus-socius": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "sterna-fuscata": {
+    "diet": "piscivore",
+    "mass_kg": 0.1857,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "arctocephalus-pusillus": {
+    "mass_kg": 178.5,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "leptodactylus-pentadactylus": {
+    "diet": "omnivore",
+    "mass_kg": 0.415,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "hippocamelus-bisulcus": {
+    "diet": "herbivore",
+    "mass_kg": 70,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "isoodon-obesulus": {
+    "diet": "insectivore",
+    "mass_kg": 0.775,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "casuarius-casuarius-southern-cassowary": {
+    "diet": "frugivore",
+    "mass_kg": 44,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "mirounga-leonina": {
+    "diet": "insectivore",
+    "mass_kg": 1600,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "glaucomys-volans": {
+    "diet": "herbivore",
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "phloeomys-cumingi": {
+    "diet": "herbivore",
+    "mass_kg": 1.946,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "lasiorhinus-latifrons": {
+    "diet": "herbivore",
+    "mass_kg": 25.5,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "vanellus-chilensis": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "notoryctes-typhlops": {
+    "mass_kg": 0.055,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "cabassous-unicinctus": {
+    "diet": "insectivore",
+    "mass_kg": 4.8,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "euoticus-elegantulus": {
+    "diet": "nectarivore",
+    "mass_kg": 0.3,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "pudu-puda": {
+    "diet": "herbivore",
+    "mass_kg": 9.75,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "euplectes-orix": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "chauna-torquata": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "monodelphis-dimidiata": {
+    "diet": "omnivore",
+    "mass_kg": 0.058,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "tolypeutes-matacus": {
+    "diet": "insectivore",
+    "mass_kg": 1.2,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "dendrohyrax-arboreus": {
+    "diet": "herbivore",
+    "mass_kg": 2.95,
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "mesoplodon-bidens": {
+    "diet": "insectivore",
+    "mass_kg": 3400,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "capra-pyrenaica": {
+    "diet": "herbivore",
+    "mass_kg": 50,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "colius-striatus": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "tremarctos-ornatus": {
+    "diet": "frugivore",
+    "mass_kg": 140,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "lagorchestes-conspicillatus": {
+    "diet": "herbivore",
+    "mass_kg": 3.05,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "pulsatrix-perspicillata": {
+    "diet": "carnivore",
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "pectinator-spekei": {
+    "diet": "herbivore",
+    "mass_kg": 0.16,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "physeter-catodon": {
+    "mass_kg": 14030,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "stenella-longirostris": {
+    "diet": "insectivore",
+    "mass_kg": 50.5,
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "echymipera-kalubu": {
+    "diet": "insectivore",
+    "mass_kg": 0.7822,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "spiziapteryx-circumcincta": {
+    "diet": "carnivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "saroglossa-spiloptera": {
+    "diet": "herbivore",
+    "mass_kg": 0.0475,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "euderma-maculatum": {
+    "diet": "insectivore",
+    "mass_kg": 0.01566,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "spilocuscus-maculatus": {
+    "diet": "herbivore",
+    "mass_kg": 5.107,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "eurostopodus-argus": {
+    "diet": "insectivore",
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "pardalotus-punctatus": {
+    "diet": "insectivore",
+    "mass_kg": 0.0087,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "bucco-tamatia": {
+    "diet": "insectivore",
+    "mass_kg": 0.0355,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "tringa-erythropus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "spilogale-putorius": {
+    "mass_kg": 0.341,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "hemisus-guttatus": {
+    "diet": "insectivore",
+    "activity": "nocturnal"
+  },
+  "spermophilus-suslicus": {
+    "diet": "herbivore",
+    "mass_kg": 0.252,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "dasyurus-maculatus": {
+    "mass_kg": 5.5,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "antidorcas-marsupialis": {
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "pedetes-capensis": {
+    "diet": "herbivore",
+    "mass_kg": 3.155,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "macrodipteryx-longipennis": {
+    "diet": "insectivore",
+    "mass_kg": 0.048,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "condylura-cristata": {
+    "diet": "insectivore",
+    "mass_kg": 0.084,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "raphicerus-campestris": {
+    "diet": "herbivore",
+    "mass_kg": 10.5,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "eumetopias-jubatus": {
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "ochotona-pusilla": {
+    "diet": "herbivore",
+    "mass_kg": 0.1425,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "mustela-eversmanii": {
+    "diet": "carnivore",
+    "mass_kg": 1.684,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "eidolon-helvum": {
+    "diet": "frugivore",
+    "mass_kg": 0.2533,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "vidua-fischeri": {
+    "diet": "granivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "oophaga-pumilio": {
+    "diet": "insectivore",
+    "activity": "diurnal"
+  },
+  "hylopezus-perspicillatus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "microperoryctes-longicauda": {
+    "diet": "insectivore",
+    "mass_kg": 0.538,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "stenella-coeruleoalba": {
+    "diet": "insectivore",
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "lemniscomys-striatus": {
+    "diet": "herbivore",
+    "mass_kg": 0.03813,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "conepatus-semistriatus": {
+    "diet": "insectivore",
+    "mass_kg": 1.2,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "hyaena-hyaena": {
+    "diet": "scavenger",
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "mephitis-mephitis": {
+    "diet": "omnivore",
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "echinoprocta-rufescens": {
+    "diet": "herbivore",
+    "mass_kg": 0.8318,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "monias-benschi": {
+    "diet": "insectivore",
+    "mass_kg": 0.1379,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "myzopoda-aurita": {
+    "diet": "omnivore",
+    "mass_kg": 0.0091,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "petaurus-breviceps": {
+    "mass_kg": 0.1063,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "macrogalidia-musschenbroekii": {
+    "diet": "carnivore",
+    "mass_kg": 4,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "myiodynastes-luteiventris": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "hemiphractus-proboscideus": {
+    "diet": "carnivore",
+    "activity": "cathemeral"
+  },
+  "pongo-abelii": {
+    "mass_kg": 39.7,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "hystrix-sumatrae": {
+    "diet": "herbivore",
+    "mass_kg": 3.26,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "nesolagus-netscheri": {
+    "diet": "herbivore",
+    "mass_kg": 1.5,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "dicerorhinus-sumatrensis": {
+    "diet": "frugivore",
+    "mass_kg": 1267,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "helarctos-malayanus": {
+    "diet": "insectivore",
+    "mass_kg": 46.5,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "eurypyga-helias": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "manis-javanica": {
+    "diet_text": "Feeds on ants and termites",
+    "diet": "insectivore",
+    "mass_kg": 5.15,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "mydaus-javanensis": {
+    "diet": "insectivore",
+    "mass_kg": 2.5,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "malurus-cyaneus": {
+    "diet": "insectivore",
+    "mass_kg": 0.01033,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "menura-novaehollandiae": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "ceratophrys-cornuta": {
+    "diet": "carnivore",
+    "mass_kg": 0.13,
+    "activity": "cathemeral",
+    "size": "large"
+  },
+  "pipa-pipa": {
+    "diet": "carnivore",
+    "mass_kg": 0.2,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "tersina-viridis": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "vulpes-velox": {
+    "activity": "crepuscular",
+    "size": "medium"
+  },
+  "ensifera-ensifera": {
+    "diet": "nectarivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "pelobates-syriacus": {
+    "diet": "insectivore",
+    "activity": "cathemeral"
+  },
+  "ascaphus-truei": {
+    "diet": "insectivore",
+    "activity": "nocturnal"
+  },
+  "tenrec-ecaudatus": {
+    "mass_kg": 0.868,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "capricornis-swinhoei": {
+    "diet": "herbivore",
+    "mass_kg": 69.09,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "porphyrio-hochstetteri": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "budorcas-taxicolor": {
+    "diet": "herbivore",
+    "mass_kg": 302,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "bubalus-mindorensis": {
+    "diet": "herbivore",
+    "mass_kg": 233.3,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "sarcophilus-harrisii": {
+    "mass_kg": 10,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "sciurus-aberti": {
+    "diet": "granivore",
+    "mass_kg": 0.624,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "aquila-rapax": {
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "podargus-strigoides": {
+    "diet": "insectivore",
+    "mass_kg": 0.308,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "eira-barbara": {
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "rhynchopsitta-pachyrhyncha": {
+    "diet": "granivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "spermophilus-tridecemlineatus": {
+    "diet": "herbivore",
+    "mass_kg": 0.1317,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "arctogalidia-trivirgata": {
+    "diet": "carnivore",
+    "mass_kg": 2.25,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "monodelphis-americana": {
+    "diet": "omnivore",
+    "mass_kg": 0.0195,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "procnias-tricarunculatus": {
+    "diet": "frugivore",
+    "mass_kg": 0.21,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "vulpes-ferrilata": {
+    "diet": "carnivore",
+    "mass_kg": 5,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "ambystoma-tigrinum": {
+    "diet": "carnivore",
+    "mass_kg": 0.079,
+    "size": "large"
+  },
+  "ramphastos-toco": {
+    "diet": "frugivore",
+    "mass_kg": 0.618,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "dyscophus-antongilii": {
+    "diet": "insectivore",
+    "mass_kg": 0.105,
+    "size": "large"
+  },
+  "damaliscus-lunatus": {
+    "diet": "herbivore",
+    "mass_kg": 136,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "merganetta-armata": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "mannophryne-trinitatis": {
+    "mass_kg": 0.02,
+    "size": "medium"
+  },
+  "heteromys-anomalus": {
+    "diet": "herbivore",
+    "mass_kg": 0.07,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "diomedea-dabbenena": {
+    "mass_kg": 6.961,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "polioptila-plumbea": {
+    "mass_kg": 0.006,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "peltophryne-peltocephala": {
+    "activity": "nocturnal"
+  },
+  "sotalia-fluviatilis": {
+    "diet": "piscivore",
+    "mass_kg": 60,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "lophornis-ornatus": {
+    "diet": "insectivore",
+    "mass_kg": 0.0023,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "aythya-fuligula": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "mitrephanes-phaeocercus": {
+    "diet": "insectivore",
+    "mass_kg": 0.00859,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "fratercula-cirrhata": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "baeolophus-bicolor": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "mantella-expectata": {
+    "diet": "insectivore",
+    "mass_kg": 0.002,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "ochotona-rutila": {
+    "diet": "herbivore",
+    "mass_kg": 0.182,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "cathartes-aura": {
+    "mass_kg": 1.518,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "cotinga-ridgwayi": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "seleucidis-melanoleucus": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "amphiuma-means": {
+    "mass_kg": 0.199,
+    "size": "large"
+  },
+  "crocidura-mutesae": {
+    "diet": "insectivore",
+    "mass_kg": 0.02391,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "crocidura-ultima": {
+    "diet": "insectivore",
+    "mass_kg": 0.016,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "ficedula-superciliaris": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "hoplophryne-uluguruensis": {
+    "diet": "insectivore"
+  },
+  "eumops-underwoodi": {
+    "diet": "insectivore",
+    "mass_kg": 0.0547,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "oecomys-concolor": {
+    "diet": "frugivore",
+    "mass_kg": 0.06155,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "agelasticus-cyanopus": {
+    "diet": "granivore",
+    "mass_kg": 0.03721,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "aphelocoma-unicolor": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "scytalopus-unicolor": {
+    "diet": "insectivore",
+    "mass_kg": 0.01762,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "thamnophilus-unicolor": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "amaurolimnas-concolor": {
+    "diet": "insectivore",
+    "mass_kg": 0.133,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "buteo-hemilasius": {
+    "diet": "carnivore",
+    "mass_kg": 1.359,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "pseudacris-feriarum": {
+    "diet": "insectivore",
+    "activity": "crepuscular"
+  },
+  "strix-uralensis": {
+    "diet": "carnivore",
+    "mass_kg": 0.7806,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "ploceus-nicolli": {
+    "diet": "insectivore",
+    "mass_kg": 0.02983,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "sheppardia-montana": {
+    "diet": "insectivore",
+    "mass_kg": 0.0218,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "murina-ussuriensis": {
+    "diet": "insectivore",
+    "mass_kg": 0.00574,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "crocidura-lasiura": {
+    "diet": "insectivore",
+    "mass_kg": 0.0148,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "cynomys-parvidens": {
+    "diet": "herbivore",
+    "mass_kg": 0.9,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "vampyroteuthis-infernalis-vampire-squid": {
+    "diet_text": "Feeds on marine snow, detritus, and small particles",
+    "diet": "scavenger"
+  },
+  "pteropus-anetianus": {
+    "diet": "frugivore",
+    "mass_kg": 0.426,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "accipiter-novaehollandiae": {
+    "diet": "carnivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "sporophila-corvina": {
+    "diet": "granivore",
+    "activity": "diurnal"
+  },
+  "daphoenositta-chrysoptera": {
+    "diet": "insectivore",
+    "mass_kg": 0.0117,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "lalage-leucomela": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "malurus-lamberti": {
+    "diet": "insectivore",
+    "mass_kg": 0.00804,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "alcippe-variegaticeps": {
+    "diet": "insectivore",
+    "mass_kg": 0.01316,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "sciurus-variegatoides": {
+    "diet": "granivore",
+    "mass_kg": 0.485,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "philepitta-castanea": {
+    "diet": "nectarivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "knipolegus-nigerrimus": {
+    "diet": "insectivore",
+    "mass_kg": 0.0203,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "odontophorus-columbianus": {
+    "diet": "omnivore",
+    "mass_kg": 0.34,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "cestum-veneris": {
+    "diet_text": "Filter feeder",
+    "diet": "filter-feeder"
+  },
+  "scotopelia-bouvieri": {
+    "diet": "omnivore",
+    "mass_kg": 0.637,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "calochaetes-coccineus": {
+    "diet": "insectivore",
+    "mass_kg": 0.0464,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "loriculus-vernalis": {
+    "diet": "frugivore",
+    "mass_kg": 0.0357,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "propithecus-verreauxi": {
+    "diet": "herbivore",
+    "mass_kg": 3.48,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "vicugna-vicugna": {
+    "diet": "herbivore",
+    "mass_kg": 47.5,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "musophaga-violacea": {
+    "diet": "frugivore",
+    "mass_kg": 0.36,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "didelphis-virginiana": {
+    "diet": "omnivore",
+    "mass_kg": 2.195,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "otomys-irroratus": {
+    "diet": "herbivore",
+    "mass_kg": 0.118,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "crocidura-voi": {
+    "diet": "insectivore",
+    "mass_kg": 0.01035,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "romerolagus-diazi": {
+    "diet": "herbivore",
+    "mass_kg": 0.4766,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "petinomys-vordermanni": {
+    "diet": "herbivore",
+    "mass_kg": 0.04039,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "acryllium-vulturinum": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "semioptera-wallacii": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "diomedea-exulans": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "phacochoerus-africanus": {
+    "diet": "herbivore",
+    "mass_kg": 82.5,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "theloderma-asperum": {
+    "activity": "nocturnal"
+  },
+  "hyemoschus-aquaticus": {
+    "diet": "frugivore",
+    "mass_kg": 10.85,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "lepilemur-mustelinus": {
+    "diet": "herbivore",
+    "mass_kg": 0.773,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "leptonychotes-weddellii": {
+    "diet": "piscivore",
+    "mass_kg": 400,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "puffinus-pacificus": {
+    "diet": "piscivore",
+    "mass_kg": 0.388,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "cebus-olivaceus": {
+    "diet": "herbivore",
+    "mass_kg": 2.6,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "capra-caucasica": {
+    "diet": "herbivore",
+    "mass_kg": 55,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "barbastella-barbastellus": {
+    "diet": "insectivore",
+    "mass_kg": 0.00803,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "erinaceus-europaeus": {
+    "diet": "insectivore",
+    "mass_kg": 0.771,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "aechmophorus-occidentalis": {
+    "diet": "piscivore",
+    "mass_kg": 1.137,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "circus-aeruginosus": {
+    "diet": "carnivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "tarsius-bancanus": {
+    "diet": "insectivore",
+    "mass_kg": 0.09425,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "hemiprocne-comata": {
+    "diet": "insectivore",
+    "mass_kg": 0.02063,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "syrigma-sibilatrix": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "crossoptilon-crossoptilon": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "leucopternis-albicollis": {
+    "diet": "carnivore",
+    "mass_kg": 0.7037,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "ceratotherium-simum": {
+    "diet": "herbivore",
+    "mass_kg": 2950,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "litoria-caerulea": {
+    "mass_kg": 0.05,
+    "size": "large"
+  },
+  "atticora-fasciata": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "ctenomys-colburni": {
+    "diet": "herbivore",
+    "mass_kg": 0.4,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "mesitornis-variegatus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "sitta-carolinensis": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "amaurornis-phoenicurus": {
+    "diet": "omnivore",
+    "mass_kg": 0.18,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "sericornis-frontalis": {
+    "diet": "insectivore",
+    "mass_kg": 0.01323,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "brachypteryx-montana": {
+    "diet": "insectivore",
+    "mass_kg": 0.01768,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "artamus-superciliosus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "cinclus-leucocephalus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "lophocebus-albigena": {
+    "diet": "frugivore",
+    "mass_kg": 7.69,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "tigriornis-leucolopha": {
+    "diet": "omnivore",
+    "mass_kg": 0.846,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "penelope-pileata": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "pionus-senilis": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "zonotrichia-leucophrys": {
+    "diet": "granivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "pyrrhura-leucotis": {
+    "diet": "herbivore",
+    "mass_kg": 0.07587,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "larus-leucophthalmus": {
+    "diet": "piscivore",
+    "mass_kg": 0.3289,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "pithecia-pithecia": {
+    "diet": "herbivore",
+    "mass_kg": 1.375,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "dendrocygna-viduata": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "cebus-albifrons": {
+    "mass_kg": 2.629,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "oxyura-leucocephala": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "colius-leucocephalus": {
+    "diet": "frugivore",
+    "mass_kg": 0.03584,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "tayassu-pecari": {
+    "diet": "herbivore",
+    "activity": "crepuscular",
+    "size": "large"
+  },
+  "grus-vipio": {
+    "diet": "herbivore",
+    "mass_kg": 4.663,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "picathartes-gymnocephalus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "corvus-albicollis": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "nasua-narica": {
+    "diet": "frugivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "pogonocichla-stellata": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "odocoileus-virginianus": {
+    "mass_kg": 55.51,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "haliaeetus-albicilla": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "connochaetes-gnou": {
+    "diet": "herbivore",
+    "mass_kg": 180,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "lepus-townsendii": {
+    "diet": "herbivore",
+    "mass_kg": 1.555,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "ichneumia-albicauda": {
+    "diet": "insectivore",
+    "mass_kg": 3.5,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "trogon-viridis": {
+    "diet": "frugivore",
+    "mass_kg": 0.08969,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "cebus-capucinus": {
+    "diet": "herbivore",
+    "mass_kg": 2.733,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "halcyon-smyrnensis": {
+    "diet": "omnivore",
+    "mass_kg": 0.0914,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "rollandia-rolland": {
+    "diet": "piscivore",
+    "mass_kg": 0.3243,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "brotogeris-versicolurus": {
+    "diet": "frugivore",
+    "mass_kg": 0.07153,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "tachycineta-albiventer": {
+    "diet": "insectivore",
+    "mass_kg": 0.0177,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "cygnus-cygnus": {
+    "diet": "herbivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "sus-scrofa": {
+    "diet": "herbivore",
+    "mass_kg": 96.12,
+    "activity": "crepuscular",
+    "size": "huge"
+  },
+  "connochaetes-taurinus": {
+    "mass_kg": 180,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "oceanites-oceanicus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "gulo-gulo": {
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "aix-sponsa": {
+    "diet": "granivore",
+    "mass_kg": 0.6576,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "myopus-schisticolor": {
+    "diet": "herbivore",
+    "mass_kg": 0.025,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "apodemus-sylvaticus": {
+    "diet": "herbivore",
+    "mass_kg": 0.03045,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "mycteria-americana": {
+    "diet": "piscivore",
+    "mass_kg": 2.554,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "graphiurus-murinus": {
+    "diet": "omnivore",
+    "mass_kg": 0.01908,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "avahi-laniger": {
+    "diet": "herbivore",
+    "mass_kg": 0.9,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "brachyteles-arachnoides": {
+    "diet": "herbivore",
+    "mass_kg": 13.5,
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "centurio-senex": {
+    "diet": "frugivore",
+    "mass_kg": 0.02122,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "phyllastrephus-xavieri": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "bos-grunniens": {
+    "diet": "herbivore",
+    "mass_kg": 416.5,
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "chironectes-minimus": {
+    "diet": "insectivore",
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "petaurus-australis": {
+    "diet": "omnivore",
+    "mass_kg": 0.575,
+    "activity": "nocturnal",
+    "size": "small"
+  },
+  "spermophilus-fulvus": {
+    "diet": "herbivore",
+    "mass_kg": 0.596,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "cynictis-penicillata": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "cephalophus-silvicultor": {
+    "diet": "herbivore",
+    "mass_kg": 72.5,
+    "activity": "nocturnal",
+    "size": "huge"
+  },
+  "coccyzus-americanus": {
+    "diet": "insectivore",
+    "mass_kg": 0.064,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "gavia-adamsii": {
+    "diet": "piscivore",
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "agapornis-personatus": {
+    "diet": "granivore",
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "megadyptes-antipodes": {
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "antechinus-flavipes": {
+    "diet": "insectivore",
+    "mass_kg": 0.045,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "petrogale-xanthopus": {
+    "diet": "herbivore",
+    "mass_kg": 8.5,
+    "activity": "nocturnal",
+    "size": "large"
+  },
+  "milvago-chimachima": {
+    "diet": "omnivore",
+    "activity": "diurnal",
+    "size": "large"
+  },
+  "dendrobates-leucomelas": {
+    "diet": "insectivore",
+    "activity": "diurnal"
+  },
+  "thalassarche-chlororhynchos": {
+    "activity": "diurnal",
+    "size": "huge"
+  },
+  "indicator-xanthonotus": {
+    "diet": "insectivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "acanthiza-chrysorrhoa": {
+    "diet": "insectivore",
+    "mass_kg": 0.00929,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "dendroica-coronata": {
+    "mass_kg": 0.01194,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "heterohyrax-brucei": {
+    "diet": "herbivore",
+    "mass_kg": 2.625,
+    "activity": "diurnal",
+    "size": "medium"
+  },
+  "lavia-frons": {
+    "diet": "insectivore",
+    "mass_kg": 0.02393,
+    "activity": "crepuscular",
+    "size": "tiny"
+  },
+  "bombina-variegata": {
+    "diet": "insectivore",
+    "mass_kg": 0.00677,
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "ferminia-cerverai": {
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "geopelia-striata": {
+    "diet": "granivore",
+    "activity": "diurnal",
+    "size": "small"
+  },
+  "taeniopygia-guttata": {
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "dreissena-polymorpha": {
+    "diet_text": "Filter feeder",
+    "diet": "filter-feeder"
+  },
+  "scotonycteris-zenkeri": {
+    "diet": "frugivore",
+    "mass_kg": 0.02083,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "crocidura-zimmeri": {
+    "diet": "insectivore",
+    "mass_kg": 0.0145,
+    "activity": "nocturnal",
+    "size": "tiny"
+  },
+  "cratogeomys-zinseri": {
+    "diet": "herbivore",
+    "mass_kg": 0.15,
+    "activity": "crepuscular",
+    "size": "small"
+  },
+  "cisticola-juncidis": {
+    "diet": "insectivore",
+    "mass_kg": 0.00681,
+    "activity": "diurnal",
+    "size": "tiny"
+  },
+  "ictonyx-striatus": {
+    "mass_kg": 1.3,
+    "activity": "nocturnal",
+    "size": "medium"
+  },
+  "ispidina-picta": {
+    "size": "tiny"
+  },
+  "ambystoma-mexicanum": {
+    "size": "huge"
+  },
+  "esacus-magnirostris": {
+    "size": "huge"
+  },
+  "lyrurus-tetrix": {
+    "size": "huge"
+  },
+  "larvivora-brunnea": {
+    "size": "tiny"
+  },
+  "napothera-macrodactyla": {
+    "size": "small"
+  },
+  "leucogeranus-leucogeranus": {
+    "size": "large"
+  },
+  "anser-caerulescens": {
+    "size": "huge"
+  }
+}

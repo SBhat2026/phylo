@@ -1,0 +1,1 @@
+{ "name": "phylo", "private": true, "type": "module", "scripts": { "test": "node --test tests/engine/", "data": "node tools/build_data.mjs && node tools/make_schedule.mjs" } }

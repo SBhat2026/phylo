@@ -1,0 +1,23 @@
+{
+ "activity|family curated (author synthesis)": 124,
+ "aliases|Wikidata altLabels (CC0) + GBIF vernacular names (CC BY 4.0)": 671,
+ "common_name|trim": 1,
+ "continents|GBIF occurrence continents": 267,
+ "continents|GBIF occurrence continents (wrong value replaced)": 56,
+ "diet|family/genus curated (author synthesis)": 689,
+ "diet|normalized existing": 50,
+ "fame|Wikidata sitelinks bands (provisional)": 687,
+ "family|GBIF family (sub-rank/junk replaced)": 182,
+ "gbif|GBIF match": 740,
+ "genus|GBIF name (typo)": 14,
+ "habitat|family curated (author synthesis)": 435,
+ "mass_kg|Wikidata P2067 (CC0)": 12,
+ "notes|Wikipedia REST summary (CC BY-SA 4.0)": 19,
+ "order|GBIF order (sub-rank/typo replaced)": 84,
+ "order|trim": 1,
+ "scientific_name|GBIF name (typo)": 14,
+ "sitelinks|Wikidata (CC0)": 687,
+ "size|Wikidata P2067 binned per class": 12,
+ "species|GBIF name (typo)": 14,
+ "status|Wikidata P141 (CC0)": 577
+}

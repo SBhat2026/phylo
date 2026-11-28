@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Phylo UI dev harness</title>
+<link rel="stylesheet" href="../styles/tokens.css"><link rel="stylesheet" href="../styles/themes.css">
+<link rel="stylesheet" href="../styles/base.css"><link rel="stylesheet" href="../styles/components.css">
+</head><body style="margin:0"><div id="root"></div>
+<script type="module">
+// Serve from repo root: python3 -m http.server, open /src/ui/dev.html  (?mode=niche, ?theme=dark, ?contrast=1)
+import { loadData, createGame, search } from '../engine/index.js';
+import { mount } from './index.js';
+const q = new URLSearchParams(location.search);
+if (q.get('theme')) document.documentElement.dataset.theme = q.get('theme');
+if (q.get('contrast')) document.documentElement.dataset.contrast = 'high';
+const data = await loadData(undefined, '../../');
+const targetId = q.get('target') || data.animals.find((a) => a.common_name === 'Tiger')?.id || data.animals[0].id;
+const game = createGame({ mode: 'daily', puzzleId: 1, targetId }, data);
+const settings = { theme: q.get('theme') || 'auto', onlyPossible: true };
+const ctx = () => ({ mode: q.get('mode') || 'daily', number: 1, dayLabel: 'Familiar day', settings,
+  classOf: (id) => data.byId.get(id)?.class, end: { fact: { text: 'Sample fact.', src: 'dev' } },
+  archive: [{ dateKey: '2026-12-07', number: 1, status: 'won' }],
+  niche: { round: 2, rounds: 5, filter: { qualities: ['nocturnal', 'mammal', 'Asia'], size: 48 }, results: [{ name: 'Tiger', score: 12 }], status: 'playing' } });
+const apply = (m) => { const r = game.apply(m); ui.renderState(game.state(), { ...ctx(), error: r.ok ? '' : r.error }); };
+const ui = mount(document.getElementById('root'), {
+  onGuess: (id) => apply({ type: 'guess', id }), onProbe: (p) => apply({ type: 'probe', ...p }),
+  onHint: (kind) => apply({ type: 'hint', kind }), onGiveUp: () => apply({ type: 'giveup' }),
+  onMode: (m) => { q.set('mode', m); ui.renderState(game.state(), ctx()); },
+  onSearch: (s) => search(data.search, s), onSetting: (k, v) => { settings[k] = v; if (k === 'theme') document.documentElement.dataset.theme = v; },
+});
+ui.renderState(game.state(), ctx());
+window.__game = game; window.__ui = ui;
+</script></body></html>
