@@ -61,7 +61,7 @@ for (const a of animals) {
   if (r.ambiguous) review.push(`- ${a.id}: scientific name matches several Wikidata items; used ${r.item}`);
   p.wikidata = r.item;
   if (r.status && !a.status) p.status = r.status;
-  if (r.masses.length && !a.mass_kg) p.mass_kg = Math.round(r.masses.sort((x, y) => x - y)[Math.floor(r.masses.length / 2)] * 1000) / 1000;
+  if (r.masses.length && a.mass_kg == null) p.mass_kg = Number(r.masses.sort((x, y) => x - y)[Math.floor(r.masses.length / 2)].toPrecision(4));
   if (r.img && !a.image_file) p.image_file = r.img;
   const al = r.labels.filter((l) => l.toLowerCase() !== a.common_name.toLowerCase());
   if (al.length && !a.aliases) p.aliases = al;
