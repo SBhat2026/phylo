@@ -46,7 +46,7 @@ async function boot() {
     onProbe: ({ key, name }) => act(app.game.apply({ type: 'probe', key, name })),
     onHint: (kind) => act(app.game.apply({ type: 'hint', kind })),
     onGiveUp: () => act(app.game.apply({ type: 'giveup' })),
-    onMode: (m) => (m === 'archive' ? app.mounted?.openModal('archive') : start(m)),
+    onMode: (m) => (m === 'archive' ? app.mounted?.openModal('archive') : start(m === 'daily' ? 'daily' : 'practice')), // niche/closer: no engine support yet
     onArchivePick: (key) => start('archive', key),
     onSearch: (q) => {
       const st = app.game.state();
