@@ -1,0 +1,23 @@
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0F1A14; --paper-2: #17261D; --ink: #EDE8D6; --ink-2: #A9B5A9; --line: #2B3D31;
+    --leaf: #6FBF82; --leaf-ink: #0F1A14; --gold-ink: #E8CB63;
+    --ok: #6FBF82; --partial: #E0B93A; --miss: #8B958B; --unknown: #8B958B;
+    --band-0: #3A3A3A; --band-1: #C25555; --band-2: #D9792F; --band-3: #D2B52A; --band-4: #78B855; --band-5: #4A9AD8;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0F1A14; --paper-2: #17261D; --ink: #EDE8D6; --ink-2: #A9B5A9; --line: #2B3D31;
+  --leaf: #6FBF82; --leaf-ink: #0F1A14; --gold-ink: #E8CB63;
+  --ok: #6FBF82; --partial: #E0B93A; --miss: #8B958B; --unknown: #8B958B;
+  --band-0: #3A3A3A; --band-1: #C25555; --band-2: #D9792F; --band-3: #D2B52A; --band-4: #78B855; --band-5: #4A9AD8;
+}
+/* High contrast: orange / blue like Wordle, plus heavier borders */
+:root[data-contrast="high"] {
+  --ok: #F5793A; --partial: #85C0F9; --miss: #5A5A5A; --ink: #000; --ink-2: #222; --line: #000;
+  --band-1: #6B6B6B; --band-2: #85C0F9; --band-3: #F5793A; --band-4: #F5793A; --band-5: #0B5FA5;
+}
+:root[data-contrast="high"][data-theme="dark"], :root[data-contrast="high"]:not([data-theme="light"]) { --ink: #fff; --ink-2: #eee; --line: #fff; }
+:root[data-contrast="high"] .chip, :root[data-contrast="high"] .gcard { border-width: 2px; border-color: var(--ink); }
+:root[data-motion="reduce"] * { animation-duration: 1ms !important; animation-delay: 0s !important; transition-duration: 1ms !important; }
+@media (prefers-reduced-motion: reduce) { :root:not([data-motion="full"]) * { animation-duration: 1ms !important; animation-delay: 0s !important; transition-duration: 1ms !important; } }

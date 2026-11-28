@@ -1,0 +1,14 @@
+.phylo-ui, .phylo-ui * { box-sizing: border-box; }
+.phylo-ui { font: 16px/1.45 var(--font-ui); color: var(--ink); background: var(--paper); min-height: 100vh; padding-bottom: 4rem; }
+.phylo-ui h1, .phylo-ui h2, .phylo-ui h3, .animal-name { font-family: var(--font-display); font-weight: 600; margin: 0; }
+.phylo-ui button { font: inherit; color: inherit; cursor: pointer; min-height: var(--tap); min-width: var(--tap); }
+.phylo-ui :focus-visible { outline: 3px solid var(--gold); outline-offset: 2px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.hdr { display: flex; align-items: center; gap: .5rem; padding: .5rem 1rem; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--paper); z-index: 5; }
+.hdr h1 { font-size: 1.4rem; flex: 1; }
+.hdr .sub { font-size: .8rem; color: var(--ink-2); display: block; font-family: var(--font-ui); font-weight: 400; }
+.iconbtn { background: none; border: 1px solid transparent; border-radius: 999px; font-size: 1.2rem; }
+.iconbtn:hover { border-color: var(--line); }
+.layout { display: grid; grid-template-columns: 1fr; gap: var(--gap); padding: var(--gap) 1rem; max-width: 1100px; margin: 0 auto; }
+@media (min-width: 900px) { .layout { grid-template-columns: 1fr 1fr; align-items: start; } .tree-panel { order: 2; position: sticky; top: 4rem; } }
+.tagline { color: var(--ink-2); margin: 0 0 .5rem; }

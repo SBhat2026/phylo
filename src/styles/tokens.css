@@ -1,0 +1,12 @@
+/* Phylo design tokens. Band colours are ordered by luminance so they survive grayscale. */
+:root {
+  --paper: #F6F1E4; --paper-2: #EDE6D3; --ink: #1E2A22; --ink-2: #4A5A4F; --line: #D6CCB2;
+  --leaf: #2F6B3F; --leaf-ink: #FFFFFF; --gold: #C9A227; --gold-ink: #6E5710;
+  --band-0: #2B2B2B; --band-1: #A33A3A; --band-2: #C8641F; --band-3: #B89A12; --band-4: #5E9A3C; --band-5: #2E78B5; --band-6: #C9A227;
+  --band-0-ink: #fff; --band-1-ink: #fff; --band-2-ink: #fff; --band-3-ink: #1E2A22; --band-4-ink: #fff; --band-5-ink: #fff; --band-6-ink: #1E2A22;
+  --ok: #2F7D3F; --partial: #B08A00; --miss: #7A7A72; --unknown: #8A8A80;
+  --radius: 12px; --gap: 12px; --tap: 44px;
+  --font-display: Fraunces, "Iowan Old Style", Georgia, serif;
+  --font-ui: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --dur: 600ms;
+}
