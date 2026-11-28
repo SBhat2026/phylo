@@ -88,7 +88,7 @@ async function boot() {
     const target = data.byId.get(app.puzzle.targetId);
     const gs = m?.stats.getStats(app.mode === 'daily' ? 'daily' : app.mode, today) || {};
     return {
-      mode: app.mode, number: app.puzzle.number >= 1 ? app.puzzle.number : null, dayLabel: app.puzzle.dayLabel,
+      modes: ['daily', 'archive', 'practice'], mode: app.mode, number: app.puzzle.number >= 1 ? app.puzzle.number : null, dayLabel: app.puzzle.dayLabel,
       settings: { theme: s.theme, contrast: s.contrast ? 'high' : 'normal', motion: s.motion === 'reduce' ? 'reduce' : 'full', sound: s.sound, hard: s.hard, onlyPossible: s.onlyPossible },
       onboarded: store.get('phylo.v2.onboarded', false), error: app.error,
       classOf: (id) => data.byId.get(id)?.class,
