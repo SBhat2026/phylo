@@ -32,3 +32,11 @@ test('probe card + modal', () => {
   assert.match(renderGuessCard({ kind: 'probe', name: 'Felidae', yes: true }), /Yes, it is inside/);
   assert.match(modalHtml('settings', { settings: { sound: true } }), /role="dialog"/);
 });
+
+import { renderModes, renderHeader } from '../../src/ui/board.js';
+test('modes allow-list and header number', () => {
+  const m = renderModes('daily', ['daily', 'archive', 'practice']);
+  assert.ok(!m.includes('niche') && m.includes('practice'));
+  assert.ok(!renderHeader({ mode: 'daily', number: null }).includes('#'));
+  assert.match(renderHeader({ mode: 'daily', number: 3 }), /Phylo #3/);
+});

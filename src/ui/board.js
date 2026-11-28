@@ -6,10 +6,12 @@ import { renderNiche } from './niche.js';
 
 export const MODES = [['daily', 'Daily'], ['archive', 'Archive'], ['practice', 'Practice'], ['niche', 'Niche'], ['closer', 'Closer?']];
 
-export const renderModes = (mode) => `<nav class="modes" aria-label="Game mode">${MODES.map(([k, l]) => `<button type="button" data-mode="${k}" aria-pressed="${k === mode}">${l}</button>`).join('')}</nav>`;
+// modes: optional allow-list (e.g. ['daily','archive','practice']); default shows all.
+export const renderModes = (mode, modes) => `<nav class="modes" aria-label="Game mode">${MODES.filter(([k]) => !modes || modes.includes(k)).map(([k, l]) => `<button type="button" data-mode="${k}" aria-pressed="${k === mode}">${l}</button>`).join('')}</nav>`;
 
 export function renderHeader(ctx) {
-  const tag = ctx.mode === 'daily' ? `Phylo #${ctx.number ?? ''}` : ctx.mode === 'archive' ? `Archive #${ctx.number ?? ''}` : 'Phylo';
+  const num = ctx.number == null ? '' : ` #${ctx.number}`;
+  const tag = ctx.mode === 'daily' ? `Phylo${num}` : ctx.mode === 'archive' ? `Archive${num}` : 'Phylo';
   return `<h1>Phylo<span class="sub">${tag}${ctx.dayLabel ? ` · <span class="dayline">${ctx.dayLabel}</span>` : ''}</span></h1>`
     + `<button type="button" class="iconbtn" data-open="stats" aria-label="Stats">📊</button>`
     + `<button type="button" class="iconbtn" data-open="howto" aria-label="How to play">?</button>`

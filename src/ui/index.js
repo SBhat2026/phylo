@@ -49,7 +49,7 @@ export function mount(rootEl, handlers) {
     last = { state, ctx };
     document.documentElement.dataset.ui = '1';
     $('.hdr').innerHTML = renderHeader(ctx);
-    $('.modesw').innerHTML = renderModes(ctx.mode);
+    $('.modesw').innerHTML = renderModes(ctx.mode, ctx.modes);
     const empty = !state.rows.length && ctx.mode !== 'niche';
     $('.start').innerHTML = empty && state.status === 'playing' ? renderStartChips() : '';
     const over = state.status !== 'playing';
